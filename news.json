@@ -1,0 +1,313 @@
+{
+ "schema": 1,
+ "edition": {
+  "date": "2026-12-23",
+  "generated_at": "2026-12-23T21:35:00-05:00"
+ },
+ "stories": [
+  {
+   "id": "1223-oil",
+   "kind": "World",
+   "score": 97,
+   "headline": "Tankers attacked near Basra as oil prices fall",
+   "what_is_it": "Drones attacked three oil tankers near Iraq's port of Basra on Wednesday, December 23, an Iraqi security official told Al Jazeera. The official said Iraq could not export oil that day as the attacks intensified.",
+   "what_it_means": "Oil prices still fell, with Brent, a global benchmark, settling 3.5% lower at $90.65 a barrel after President Trump signaled no near-term plan to resume strikes on Iran, Bloomberg reported.",
+   "why_it_matters": "Most Iraqi oil exports normally go through Basra, so a lasting stoppage could tighten supply and move energy prices.",
+   "full_report": [
+    "Iraq's Security Media Cell said the tanker Floria was hit at 1:45 p.m. local time and MT Wildbeast at 3:00 p.m. A third ship, Stella, was struck by two drones around 4:50 p.m. Material damage was reported. At least two tankers were also attacked on Tuesday.",
+    "Oil provides about 90% of Iraqi government revenue. Iraq is the second-largest producer in OPEC, a group of oil-exporting countries. Tankers near Basra had already come under drone attack the previous week.",
+    "Who carried out the attacks has not been confirmed. The Basra Provincial Council said an investigative committee found they were not launched from inside Iraq. Separately, Iran claimed three more tankers caught fire near the Strait of Hormuz on Wednesday. Bloomberg also reported that crude loadings in the Persian Gulf have increased despite the attacks, and U.S. crude stockpiles rose last week.",
+    "Prime Minister Ali al-Zaidi has ordered officials to visit Iran to look into the causes and motives. A second committee, led by the national security adviser, was given 24 hours to report on the attacks. Thin holiday trading could also leave oil prices open to sharp swings."
+   ],
+   "credit": "News from Al Jazeera and Bloomberg, on Rigzone",
+   "links": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/23/drone-attacks-target-three-oil-tankers-near-basra-iraq-halts-oil-exports"
+    },
+    {
+     "name": "Bloomberg, on Rigzone",
+     "url": "https://www.rigzone.com/news/wire/oil_falls_as_trump_eases_iran_strike_fears-23-dec-2026-185394-article/"
+    }
+   ]
+  },
+  {
+   "id": "1223-truce",
+   "kind": "Markets",
+   "score": 94,
+   "headline": "US and China extend trade truce to July 2027",
+   "what_is_it": "The United States and China agreed to extend their trade truce by six months, Treasury Secretary Scott Bessent said on Wednesday, December 23.",
+   "what_it_means": "The deal, which had been due to expire on January 10, now runs through July 10, 2027.",
+   "why_it_matters": "Tensions could still return, because Congress has sent President Trump a bill that would restrict sales of advanced AI chips and chipmaking equipment to China, and Chinese officials have threatened countermeasures if it becomes law.",
+   "full_report": [
+    "Bessent and Trade Representative Jamieson Greer announced the extension in a joint statement. They said it avoids needless disruption to the economy while the government works to rebuild critical industries. It follows last week's Group of 20 summit, where Trump hosted Chinese President Xi Jinping.",
+    "The truce was first announced in October 2025. The U.S. eased some trade limits, while China rolled back some of its curbs on exports of critical minerals and agreed to buy more American farm goods. It has been extended several times to allow more talks.",
+    "The chip bill passed the Senate by unanimous consent and then the House 331 to 0 on Monday, December 21. It includes measures meant to stop chip smuggling and to close a gap that lets China use advanced American chips remotely through data centers abroad. Representative Raja Krishnamoorthi, who co-led one part of it, is urging Trump to sign.",
+    "Trump has not committed to signing or vetoing the bill, and has said it could start a new trade war. His decision is the next thing to watch."
+   ],
+   "credit": "News from Yahoo Finance and the office of Representative Raja Krishnamoorthi",
+   "links": [
+    {
+     "name": "Yahoo Finance",
+     "url": "https://finance.yahoo.com/economy/policy/article/us-china-agree-to-extend-trade-truce-for-another-6-months-treasury-sec-bessent-says-215039753.html"
+    },
+    {
+     "name": "Rep. Krishnamoorthi press release",
+     "url": "https://krishnamoorthi.house.gov/media/press-releases/house-unanimously-passes-bipartisan-export-controls-package-including"
+    }
+   ]
+  },
+  {
+   "id": "1223-inflation",
+   "kind": "Markets",
+   "score": 87,
+   "headline": "US core inflation hits 3.4% as growth holds strong",
+   "what_is_it": "The Bureau of Economic Analysis reported on Wednesday, December 23, that prices in November were 3.8% higher than a year earlier, based on the PCE index, a measure of what consumers pay.",
+   "what_it_means": "Core inflation, which leaves out food and energy, was 3.4%, and a separate report showed the economy grew at a 4.3% annual rate from July through September.",
+   "why_it_matters": "The Federal Reserve closely watches this inflation gauge, and traders see a January interest rate increase as likely, which could raise borrowing costs.",
+   "full_report": [
+    "From October to November, overall prices rose 0.1% and core prices 0.2%. Economists had expected no monthly change overall and a 0.2% core rise, and yearly readings of 3.7% overall and 3.3% core, so both yearly figures came in higher. Consumer spending rose 0.4% for the month, or 0.3% after adjusting for inflation, and personal income rose 0.3%.",
+    "The bureau also said gross domestic product, the total value of goods and services produced, grew faster in the third quarter than the 2.2% annual rate of the second. Investment, consumer spending and government spending drove the gain.",
+    "The growth figure was unchanged from the previous estimate, but the details shifted. Investment and exports were revised up, while consumer spending was revised down. A related measure of private demand, covering consumer spending and business and housing investment, was lowered by 0.3 points to 5.5%.",
+    "Traders put the chance of a Fed rate increase next month at 82.7%, according to CME Group's FedWatch tool, as cited Wednesday. The next inflation and spending report, along with the first estimate of fourth-quarter growth, is due January 28, 2027."
+   ],
+   "credit": "News from the Bureau of Economic Analysis and Yahoo Finance",
+   "links": [
+    {
+     "name": "BEA: income and spending",
+     "url": "https://www.bea.gov/news/2026/personal-income-and-outlays-november-2026"
+    },
+    {
+     "name": "BEA: GDP",
+     "url": "https://www.bea.gov/sites/default/files/2026-12/gdp3q26-3rd.pdf"
+    },
+    {
+     "name": "Yahoo Finance",
+     "url": "https://uk.finance.yahoo.com/news/live/stock-market-today-wednesday-december-23-dow-sp-500-nasdaq-090642629.html"
+    }
+   ]
+  },
+  {
+   "id": "1223-stocks",
+   "kind": "Markets",
+   "score": 74,
+   "headline": "US stocks rise as technology shares rebound",
+   "what_is_it": "US stocks rose on Wednesday, December 23, after falling the day before, with technology companies leading the way.",
+   "what_it_means": "The S&P 500, an index of large American companies, gained 0.8%, while the Nasdaq Composite climbed 1.1%.",
+   "why_it_matters": "The rebound came even as inflation ran hotter than expected and investors weighed a bill to limit chip exports, two issues that could shape interest rates and the outlook for artificial intelligence companies.",
+   "full_report": [
+    "The Dow Jones Industrial Average added 0.6%. Nvidia recovered about 4%, and Anthropic shares jumped nearly 11% after a two-day selloff. SpaceX also gained after recovering both stages of its Starship rocket on Tuesday.",
+    "Congress has passed new limits on chip-related exports to China, and President Trump has signaled some resistance to signing them. Rare earth companies also rallied, with MP Materials up roughly 6% and USA Rare Earth up 7%. That followed reports that China is considering new limits on exports of rare earths, materials used in advanced technology.",
+    "Not all the news was upbeat. Core inflation, which excludes food and energy, reached 3.4% over the year to November, keeping a January rate increase in play. New home sales fell to an annual pace of 562,000, the lowest since September 2022, as buyers struggled with affordability. Mortgage rates are ending the year above 7%.",
+    "Markets close early on Thursday, December 24, and stay shut on Friday, December 25. Investors are also waiting to see whether Trump signs the chip bill."
+   ],
+   "credit": "News from Yahoo Finance",
+   "links": [
+    {
+     "name": "Yahoo Finance",
+     "url": "https://uk.finance.yahoo.com/news/live/stock-market-today-wednesday-december-23-dow-sp-500-nasdaq-090642629.html"
+    }
+   ]
+  },
+  {
+   "id": "1223-ukraine",
+   "kind": "World",
+   "score": 70,
+   "headline": "Deadly strikes hit Ukraine hours before planned Christmas ceasefire",
+   "what_is_it": "Large attacks hit the Ukrainian cities of Kyiv and Zaporizhzhia on Tuesday and Wednesday, December 22 and 23, the United Nations said. RFE/RL reported Russian strikes on Kyiv hours before a planned 48-hour Christmas ceasefire between Russia and Ukraine.",
+   "what_it_means": "At least 20 civilians were reportedly killed and more than 70 injured across Ukraine over one day, the UN aid office said.",
+   "why_it_matters": "The attacks also disrupted power, heating and water in Kyiv, services that people and the government depend on.",
+   "full_report": [
+    "In Kyiv, Russian missiles and drones killed at least seven people on Wednesday, RFE/RL reported. An office of the International Committee of the Red Cross was among the places hit. Emergency crews worked to put out fires.",
+    "The UN aid office, known as OCHA, said children were among the casualties. Homes, a kindergarten and a community center for humanitarian work were damaged, and bridge closures limited people's movement. Fighting also continued in areas near the front line.",
+    "Ukraine's Energy Ministry reported power outages on Wednesday morning in the capital and six regions. The UN's acting humanitarian coordinator in Ukraine, Danielle Bell, said international law requires every feasible precaution to protect civilians and the infrastructure they rely on. The UN and its partners sent emergency teams to Kyiv and Zaporizhzhia to give first aid, repair materials, and legal and emotional support.",
+    "The ceasefire was due to begin later on Wednesday, according to a report published at 7:23 p.m. Central European Time. Whether it takes effect and holds for the full 48 hours is the next thing to watch."
+   ],
+   "credit": "News from UN News and RFE/RL",
+   "links": [
+    {
+     "name": "UN News",
+     "url": "https://news.un.org/en/story/2026/12/1169066"
+    },
+    {
+     "name": "RFE/RL",
+     "url": "https://www.rferl.org/a/ukraine-kyiv-red-cross-russian-strikes/33926710.html"
+    }
+   ]
+  }
+ ],
+ "others": [
+  {
+   "kind": "World",
+   "headline": "Houthis say a Saudi strike killed at least 19 at a camp in Yemen",
+   "source": "the Guardian, on AOL",
+   "url": "https://www.aol.co.uk/articles/yemen-houthis-saudi-strike-kills-030523000.html"
+  },
+  {
+   "kind": "Companies",
+   "headline": "Anthropic shares jump about 11%; a report questions its AI safety controls",
+   "source": "CBC",
+   "url": "https://www.cbc.ca/news/business/anthropic-ai-agents-9.7472971"
+  },
+  {
+   "kind": "Markets",
+   "headline": "New home sales fall to a four-year low",
+   "source": "the US Census Bureau",
+   "url": "https://www.census.gov/construction/nrs/current/index.html"
+  },
+  {
+   "kind": "Companies",
+   "headline": "Fortescue ends its iron ore standoff with China",
+   "source": "Fortescue's stock exchange filing",
+   "url": "https://announcements.asx.com.au/asxpdf/20261224/pdf/078740pvfpg6dc.pdf"
+  },
+  {
+   "kind": "Companies",
+   "headline": "SpaceX catches both halves of Starship on one flight",
+   "source": "Yahoo Finance",
+   "url": "https://finance.yahoo.com/markets/stocks/article/spacex-catches-both-starship-and-super-heavy-booster-in-major-milestone-for-space-industry-200041514.html"
+  }
+ ],
+ "banks": [
+  {
+   "id": "blackrock-1214",
+   "firm": "BlackRock",
+   "date": "2026-12-14",
+   "headline": "Back to favoring US stocks as AI gains spread",
+   "brief": "BlackRock's research arm said on December 14 that it again favors holding more US stocks than usual. It thinks the gains from artificial intelligence are spreading from the companies that build it to the companies that use it. Estimates of what the biggest cloud and tech companies will spend through 2030 have roughly tripled in a year to nearly $6 trillion, but few S&P 500 companies report a real benefit from AI so far.",
+   "relates": "Wednesday's rise in US stocks, led by technology companies, goes the way BlackRock expects, though one day does not prove it right.",
+   "story": "1223-stocks",
+   "url": "https://www.blackrock.com/corporate/insights/blackrock-investment-institute/global-weekly-commentary"
+  },
+  {
+   "id": "jpmorgan-1207",
+   "firm": "JP Morgan",
+   "date": "2026-12-07",
+   "headline": "JP Morgan expects stocks to hold up in 2027",
+   "brief": "JP Morgan's research team said in an outlook dated December 7 that it remains positive on stocks and other riskier investments for 2027, despite changing financial conditions. The bank targets 8,200 for the S&P 500 index in 2027 and, as of that date, expected the Federal Reserve to raise rates to 4.5% to 4.75% by March.",
+   "relates": "Wednesday's hotter inflation report, and traders' strong expectation of a January rate increase, support the bank's view that rates are heading higher.",
+   "story": "1223-inflation",
+   "url": "https://www.jpmorgan.com/insights/global-research/outlook/market-outlook"
+  },
+  {
+   "id": "goldman-1118",
+   "firm": "Goldman Sachs",
+   "date": "2026-11-18",
+   "headline": "Oil should get cheaper through 2027",
+   "brief": "Goldman Sachs said on November 18 that it expects oil prices to ease in 2027. It sees Brent, a global benchmark, averaging $88 a barrel for the year and falling to $78 by early December. Its reason is that Gulf producers have found other routes around the blocked Strait of Hormuz, so supply should outgrow demand. A new escalation with Iran that badly damages oil sites would change that.",
+   "relates": "Brent fell to $90.65 on Wednesday even as tankers were attacked near Basra, which fits Goldman's view. A long halt to Iraqi exports would cut against it.",
+   "story": "1223-oil",
+   "url": "https://www.goldmansachs.com/insights/articles/oil-is-estimated-to-ease-in-2027-as-suppliers-adapt-to-hormuz-disruption"
+  }
+ ],
+ "ahead": {
+  "checked": "2026-12-23",
+  "days": [
+   {
+    "day": "Thu",
+    "date": "Dec 24",
+    "events": [
+     {
+      "title": "Stocks close early",
+      "time": "1:00 PM.",
+      "line": "It's Christmas Eve, so expect a short, quiet day.",
+      "iso": "2026-12-24T13:00-05:00",
+      "source": "https://www.nyse.com/markets/hours-calendars"
+     }
+    ],
+    "from": "2026-12-24",
+    "until": "2026-12-24"
+   },
+   {
+    "day": "Fri",
+    "date": "Dec 25",
+    "events": [
+     {
+      "title": "Markets closed",
+      "time": "All day.",
+      "line": "Christmas Day.",
+      "iso": "2026-12-25",
+      "source": "https://www.nyse.com/markets/hours-calendars"
+     }
+    ],
+    "from": "2026-12-25",
+    "until": "2026-12-25"
+   },
+   {
+    "day": "Mon",
+    "date": "Dec 28, 29",
+    "quiet": "Monday and Tuesday: nothing big planned.",
+    "events": [],
+    "from": "2026-12-28",
+    "until": "2026-12-29"
+   },
+   {
+    "day": "Wed",
+    "date": "Dec 30",
+    "events": [
+     {
+      "title": "Fed meeting notes",
+      "time": "2:00 PM.",
+      "line": "The Fed raised rates on Dec 9. How many officials want to keep going in 2027?",
+      "iso": "2026-12-30T14:00-05:00",
+      "source": "https://www.federalreserve.gov/newsevents/2026-december.htm"
+     }
+    ],
+    "from": "2026-12-30",
+    "until": "2026-12-30"
+   },
+   {
+    "day": "Thu",
+    "date": "Dec 31",
+    "events": [
+     {
+      "title": "New Year truce in Ukraine",
+      "time": "Through Jan 2.",
+      "line": "Russia and Ukraine agreed to pause attacks. Does it hold?",
+      "iso": "2026-12-31",
+      "source": "https://www.axios.com/2026/12/14/ukraine-war-ceasefire-putin-zelensky-trump"
+     }
+    ],
+    "from": "2026-12-31",
+    "until": "2026-12-31"
+   },
+   {
+    "day": "Fri",
+    "date": "Jan 1",
+    "events": [
+     {
+      "title": "Markets closed",
+      "time": "All day.",
+      "line": "New Year's Day.",
+      "iso": "2027-01-01",
+      "source": "https://www.nyse.com/markets/hours-calendars"
+     }
+    ],
+    "from": "2027-01-01",
+    "until": "2027-01-01"
+   }
+  ],
+  "later": [
+   {
+    "date": "Fri, Jan 8",
+    "title": "Jobs report",
+    "time": "8:30 AM",
+    "source": "https://www.bls.gov/schedule/2027/01_sched_list.htm",
+    "iso": "2027-01-08"
+   },
+   {
+    "date": "Wed, Jan 13",
+    "title": "Inflation report",
+    "time": "8:30 AM",
+    "source": "https://www.bls.gov/schedule/2027/01_sched_list.htm",
+    "iso": "2027-01-13"
+   },
+   {
+    "date": "Wed, Jan 27",
+    "title": "Fed rate decision",
+    "source": "https://federalreserve.gov/monetarypolicy/fomccalendars.htm",
+    "iso": "2027-01-27"
+   }
+  ]
+ }
+}

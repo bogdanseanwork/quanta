@@ -1,0 +1,19 @@
+/* The "Color" finish. Every color and texture lives here, so another finish
+   (glass, for example) is a new file with the same names and no layout changes. */
+:root {
+  --page: #211C3A;
+  --on-page: #ffffff;
+  --deep: #1B1530;
+  --on-deep: #ffffff;
+  --quiet: #3A3358;
+  --ink: #1B1530;
+  --selected: #FFE45C;
+  --action: #FF9838;
+  --card: #FFF7EC;
+  --card-line: #EADFCF;
+  --s1: radial-gradient(circle, #FF9DC8 2.4px, transparent 3px) 0 0 / 18px 18px, #FF8FC0;
+  --s2: repeating-linear-gradient(135deg, #FFA552 0 10px, transparent 10px 24px), #FF9838;
+  --s3: repeating-radial-gradient(circle at 100% 0%, #93D8FF 0 9px, transparent 9px 26px), #7FD0FF;
+  --s4: #FFE45C;
+  --s5: #FFF7EC;
+}

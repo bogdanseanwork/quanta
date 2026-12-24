@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Quanta</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="description" content="The news that matters, in 30 seconds a story.">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; font-src 'self'; img-src 'self'; connect-src 'self'; manifest-src 'self'; worker-src 'self'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#211C3A">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Quanta">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icons/icon-180.png">
+<link rel="icon" type="image/png" href="icons/icon-192.png">
+<link rel="preload" href="fonts/gabarito-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="theme-color.css">
+<link rel="stylesheet" href="layout.css">
+</head>
+<body>
+<div class="statusbar" aria-hidden="true"></div>
+<main id="screen" tabindex="-1"><p class="message">Loading the news…</p></main>
+<nav id="tabs" aria-label="Main">
+<a href="#/news"><svg aria-hidden="true" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="4"/><path d="M7 9h10M7 13h10M7 16.5h5"/></svg><span>News</span></a>
+<a href="#/ahead"><svg aria-hidden="true" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="4"/><path d="M8 2.5v5M16 2.5v5M3 11h18"/></svg><span>What to look for</span></a>
+<a href="#/banks"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3.5 9.5L12 4l8.5 5.5zM6 10v7M12 10v7M18 10v7M3.5 20h17"/></svg><span>Banks and funds</span></a>
+</nav>
+<noscript><p class="message">Quanta needs JavaScript turned on.</p></noscript>
+<script src="app.js"></script>
+</body>
+</html>
