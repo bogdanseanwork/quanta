@@ -53,6 +53,8 @@
   --tag: #B08D57;
   --on-tag: #141A17;
   --link: #23503F;
+  --up: #2F6B55;
+  --down: #86642F;
   --button: linear-gradient(180deg, #437D68, #356B58);
   --on-button: #ffffff;
   --button-shadow: inset 0 1px 1px rgba(255, 255, 255, .55), 0 4px 12px rgba(60, 110, 90, .24);
@@ -115,6 +117,8 @@
     --tag: #D6C499;
     --on-tag: #111214;
     --link: #E2D2AC;
+    --up: #DCC594;
+    --down: #B4BAC3;
     --button: repeating-linear-gradient(0deg, rgba(255, 255, 255, .12) 0 1px, transparent 1px 3px), linear-gradient(112deg, #D3D5D8 0%, #E3D3AE 34%, #D8C293 56%, #E6E3DC 82%, #D3D5D8 100%);
     --on-button: #111214;
     --button-shadow: inset 0 1px 0 rgba(255, 255, 255, .4);

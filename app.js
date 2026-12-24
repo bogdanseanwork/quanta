@@ -313,15 +313,16 @@
         part('How stories are picked', 'Each story gets a score for how much it moves markets, how many people it affects, how many trusted outlets cover it and how new it is. Only high scores make "Most important".'),
         part('Who writes the briefs', 'AI writes them from the sources linked in each story. It can get things wrong, so check the source before you act on one. Nothing here is investment advice.'),
         part('Credit', 'Every story names its sources and links to them. Their articles belong to them. Story coverage is counted with open data from the GDELT Project.'),
-        part('Your privacy', "Quanta has no accounts, ads or tracking, and it doesn't collect anything about you. It keeps the latest edition, what you've read and the stories you save on your phone, and nowhere else. Removing the app deletes them.", "GitHub hosts the page and logs visitors' internet addresses for security. Links open other companies' sites, which have their own rules."),
+        part('Your privacy', "Quanta has no accounts, ads or tracking, and it doesn't collect anything about you. It keeps the latest edition, what you've read, the stories you save and your tickers on your phone, and nowhere else. Removing the app deletes them.", "GitHub hosts the page and logs visitors' internet addresses for security. Links open other companies' sites, which have their own rules.", 'The Tickers tab loads its prices from TradingView, so when you open it TradingView sees your internet address and the symbols on your list. It says it keeps the address only briefly and sets no cookies.'),
         el('a', { class: 'pill', href: '#/news' }, 'Back to the news'))),
     ];
   }
+  const tickers = window.quantaTickers({ el, icon, store });
   const aboutLink = () => el('a', { class: 'about-link', href: '#/about' }, 'About and privacy');
 
   function route() {
     const [, page, id] = location.hash.split('/');
-    return { page: ['news', 'story', 'ahead', 'day', 'banks', 'bank', 'saved', 'about'].includes(page) ? page : 'news', id };
+    return { page: ['news', 'story', 'ahead', 'day', 'banks', 'bank', 'saved', 'tickers', 'about'].includes(page) ? page : 'news', id };
   }
   function draw(focusId) {
     if (!data) return;
@@ -334,10 +335,11 @@
       const s = page === 'story' && data.stories.find((x) => x.id === id);
       if (s) { filter = 'All'; openStory(s); }
     }
+    if (tab === 'tickers' && !moved) return; // that tab updates itself, so its prices keep running
     if (tab !== 'saved') removed = null;
     if (moved) clearing = false;
     tabs.forEach((t) => (t.hash === '#/' + (tab === 'saved' ? 'news' : tab) ? t.setAttribute('aria-current', 'page') : t.removeAttribute('aria-current')));
-    screen.replaceChildren(...{ news, ahead, banks, about, saved: savedList }[tab]().filter(Boolean), ...(pending ? [el('button', { type: 'button', class: 'pill ready', click: showPending }, 'New edition ready')] : []));
+    screen.replaceChildren(...{ news, ahead, banks, about, saved: savedList, tickers }[tab]().filter(Boolean), ...(pending ? [el('button', { type: 'button', class: 'pill ready', click: showPending }, 'New edition ready')] : []));
     if (moved) {
       if (lastRoute !== null) screen.focus({ preventScroll: true });
       lastRoute = tab;
