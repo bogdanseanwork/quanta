@@ -2,7 +2,7 @@
  "schema": 1,
  "edition": {
   "date": "2026-12-24",
-  "generated_at": "2026-12-24T15:06:27-05:00"
+  "generated_at": "2026-12-24T17:32:12-05:00"
  },
  "stories": [
   {
@@ -111,6 +111,20 @@
    "headline": "Ukraine and Russia accuse each other of breaking Christmas truce",
    "source": "ABC News",
    "url": "https://abcnews.com/International/ukraine-russia-allege-christmas-ceasefire-violations-truce-begins/story?id=139166162",
+   "tickers": []
+  },
+  {
+   "kind": "World",
+   "headline": "Suicide bombing at Pakistan funeral kills at least 27",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/24/bomb-kills-at-least-10-people-at-funeral-ceremony-in-northwestern-pakistan",
+   "tickers": []
+  },
+  {
+   "kind": "World",
+   "headline": "Storm cuts power to over 250,000 US customers",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/24/raging-storm-leaves-more-than-250000-us-homes-powerless-before-christmas",
    "tickers": []
   },
   {
