@@ -97,6 +97,7 @@
     --s2-soft: #313339;
     --s3-soft: #30343B;
     --s4-soft: #30343B;
+    --topic-bubble: repeating-linear-gradient(0deg, rgba(255, 255, 255, .12) 0 1px, transparent 1px 3px), linear-gradient(112deg, #B9BEC5 0%, #E6E9ED 38%, #B9BEC5 70%, #E6E9ED 100%);
     --topic-button: repeating-linear-gradient(0deg, rgba(255, 255, 255, .12) 0 1px, transparent 1px 3px), linear-gradient(112deg, #D3D5D8 0%, #E3D3AE 34%, #D8C293 56%, #E6E3DC 82%, #D3D5D8 100%);
     --topic-tag: #D6C499;
     --block-shadow: inset 0 0 0 1px rgba(255, 255, 255, .09), inset 0 1px 0 rgba(255, 255, 255, .1);
