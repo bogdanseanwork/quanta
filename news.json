@@ -2,13 +2,43 @@
  "schema": 1,
  "edition": {
   "date": "2026-12-24",
-  "generated_at": "2026-12-24T14:01:27-05:00"
+  "generated_at": "2026-12-24T15:04:54-05:00"
  },
  "stories": [
   {
+   "id": "1224-oil",
+   "kind": "World",
+   "score": 73,
+   "headline": "Tanker attacks off Oman leave two crew missing",
+   "what_is_it": "Tankers were attacked off Oman on Thursday, December 24, and India said at least two Indian crew members were missing and three were injured on one of them.",
+   "what_it_means": "Oil barely moved, with Brent, a global benchmark, settling 15 cents higher at $90.80 a barrel Thursday after falling more than 3% Wednesday.",
+   "why_it_matters": "More attacks on shipping near the Strait of Hormuz could disrupt oil supplies and push energy prices higher.",
+   "full_report": [
+    "India's Foreign Ministry said the Nicaragua-flagged tanker Al Tarf, with 13 Indian crew, came under attack near Oman. At least eight were rescued, and the injured were taken to Omani hospitals. A British agency that monitors shipping reported two attacks on or near tankers off Oman, one causing multiple casualties.",
+    "Separately, Iranian military officials said at least three tankers struck sea mines in the Strait of Hormuz on routes Iran had not approved. Iran has stepped up attacks on such ships, saying this enforces its authority over the strait and counters a US blockade of its ports.",
+    "Iran says normal shipping will not return until the United States meets its conditions to end the war. Oil traders had taken some comfort from President Trump, who said on Tuesday that he had no immediate plan for new action against Iran. US crude stockpiles also rose last week, when analysts had expected a drop.",
+    "Elsewhere in the region, the Houthis, a Yemeni armed group, claimed attacks on Saudi sites. Oil markets are shut Friday for Christmas. Watch for news of the missing crew and any further attacks on ships when trading resumes."
+   ],
+   "credit": "News from Al Jazeera, Reuters and AOL",
+   "links": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/24/two-indian-crew-missing-after-tankers-struck-off-oman-coast"
+    },
+    {
+     "name": "Reuters, on Yahoo Finance",
+     "url": "https://finance.yahoo.com/energy/articles/oil-steadies-trump-eases-iran-121026766.html"
+    },
+    {
+     "name": "AOL",
+     "url": "https://www.aol.com/articles/oil-prices-drop-supply-fears-014338000.html"
+    }
+   ]
+  },
+  {
    "id": "1224-chips",
    "kind": "Markets",
-   "score": 73,
+   "score": 72,
    "headline": "Trump says he will sign China chip export bill",
    "what_is_it": "President Trump told NBC News on Thursday, December 24, that he will sign a bill tightening limits on sales of advanced chips and chipmaking equipment to China, Reuters reported.",
    "what_it_means": "The bill, passed unanimously by Congress, would also require companies to track chips to prevent smuggling.",
@@ -32,32 +62,6 @@
     {
      "name": "Reuters, on Yahoo Finance",
      "url": "https://finance.yahoo.com/energy/articles/exclusive-china-weighs-broader-rare-083943847.html"
-    }
-   ]
-  },
-  {
-   "id": "1224-oil",
-   "kind": "World",
-   "score": 72,
-   "headline": "Tanker attacks off Oman leave two crew missing",
-   "what_is_it": "Tankers were attacked off Oman on Thursday, December 24, and India said at least two Indian crew members were missing and three were injured on one of them.",
-   "what_it_means": "Oil was little changed as of 7:04 a.m. New York time, with Brent, a global benchmark, at $90.59 a barrel after falling more than 3% Wednesday.",
-   "why_it_matters": "More attacks on shipping near the Strait of Hormuz could disrupt oil supplies and push energy prices higher.",
-   "full_report": [
-    "India's Foreign Ministry said the Nicaragua-flagged tanker Al Tarf, with 13 Indian crew, came under attack near Oman. At least eight were rescued, and the injured were taken to Omani hospitals. A British agency that monitors shipping reported two attacks on or near tankers off Oman, one causing multiple casualties.",
-    "Separately, Iranian military officials said at least three tankers struck sea mines in the Strait of Hormuz on routes Iran had not approved. Iran has stepped up attacks on such ships, saying this enforces its authority over the strait and counters a US blockade of its ports.",
-    "Iran says normal shipping will not return until the United States meets its conditions to end the war. Oil traders had taken some comfort from President Trump, who said on Tuesday that he had no immediate plan for new action against Iran. US crude stockpiles also rose last week, when analysts had expected a drop.",
-    "Elsewhere in the region, the Houthis, a Yemeni armed group, claimed attacks on Saudi sites. Oil markets are shut Friday for Christmas. Watch for news of the missing crew and any further attacks on ships when trading resumes."
-   ],
-   "credit": "News from Al Jazeera and Reuters, on Yahoo Finance",
-   "links": [
-    {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/24/two-indian-crew-missing-after-tankers-struck-off-oman-coast"
-    },
-    {
-     "name": "Reuters, on Yahoo Finance",
-     "url": "https://finance.yahoo.com/energy/articles/oil-steadies-trump-eases-iran-121026766.html"
     }
    ]
   },
