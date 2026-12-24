@@ -10,9 +10,25 @@
   let loadedAt = 0;
   let offline = false;
   let filter = 'All';
+  let pending = null; // a newer edition, held back while someone is reading
+  let removed = null; // the last saved story taken off the list, for Undo
+  let clearing = false;
+  let justOpened = null;
+  const openStories = new Set();
   const openReports = new Set();
+  const openSources = new Set();
   let lastRoute = null;
   const scrolls = {};
+
+  // Reading progress and saved stories stay on this device only.
+  const store = {
+    get(key, fallback) { try { return JSON.parse(localStorage.getItem('quanta-' + key)) ?? fallback; } catch { return fallback; } },
+    set(key, value) { try { localStorage.setItem('quanta-' + key, JSON.stringify(value)); return true; } catch { return false; } },
+  };
+  let read = store.get('read', {});
+  let saved = store.get('saved', []);
+  let seen = store.get('seen', {});
+  const smooth = () => (matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth');
 
   // Text always goes in as text, never as HTML, and links must be https.
   function el(tag, props, ...kids) {
@@ -36,6 +52,9 @@
     return svg;
   }
   const arrow = () => icon('M7 17L17 7M9 7h8v8');
+  const next = () => icon('M9 5l7 7-7 7');
+  const tick = () => icon('M5 12.5l5 5L19 7');
+  const flag = () => icon('M7 4h10v16l-5-4-5 4z');
   function outside(url, cls, ...kids) {
     const ok = /^https:\/\//.test(url || '');
     return el(ok ? 'a' : 'span', { class: cls, href: ok && url, target: ok && '_blank', rel: ok && 'noopener noreferrer' }, ...kids);
@@ -45,11 +64,42 @@
   const nyDay = (date) => new Intl.DateTimeFormat('en-CA', { timeZone: NY, year: 'numeric', month: '2-digit', day: '2-digit' }).format(date);
   const plainDay = (iso, opts) => new Intl.DateTimeFormat('en-US', { timeZone: 'UTC', ...opts }).format(new Date(iso + 'T00:00Z'));
 
-  function updated() {
-    const at = new Date(data.edition.generated_at);
+  function stamp(iso) {
+    const at = new Date(iso);
     const time = fmt(at, { hour: 'numeric', minute: '2-digit' });
-    const day = nyDay(at) === nyDay(new Date()) ? '' : fmt(at, { weekday: 'long' }) + ', ';
-    return `Updated ${day}${time}`;
+    return (nyDay(at) === nyDay(new Date()) ? '' : fmt(at, { weekday: 'long' }) + ', ') + time;
+  }
+  // Keep in step with the scheduled task: 9 AM every day, 12:30 PM on weekdays, New York time.
+  function nextEdition() {
+    const now = new Date();
+    const time = fmt(now, { hour: '2-digit', minute: '2-digit', hourCycle: 'h23' });
+    if (time < '09:00') return 'today around 9 AM';
+    const weekend = ['Sat', 'Sun'].includes(fmt(now, { weekday: 'short' }));
+    return !weekend && time < '12:30' ? 'today around 12:30 PM' : 'tomorrow around 9 AM';
+  }
+
+  // What changed: this edition against the one this phone had before it.
+  function noteEdition() {
+    const { generated_at: at } = data.edition;
+    if (seen.cur && new Date(seen.cur.at) >= new Date(at)) return;
+    seen = { prev: seen.cur, cur: { at, ids: data.stories.map((s) => s.id) } };
+    store.set('seen', seen);
+    const keep = new Set([...seen.cur.ids, ...saved.map((x) => x.story.id)]);
+    read = Object.fromEntries(Object.entries(read).filter(([id]) => keep.has(id)));
+    store.set('read', read);
+  }
+  function news4you(s) {
+    if (!seen.prev) return '';
+    if (!seen.prev.ids.includes(s.id)) return 'New';
+    return s.change && new Date(s.change.at) > new Date(seen.prev.at) ? 'Updated' : '';
+  }
+  const version = (s) => s.change?.at || '';
+  const isRead = (s) => read[s.id] === version(s);
+  function openStory(s) {
+    openStories.add(s.id);
+    read[s.id] = version(s);
+    store.set('read', read);
+    justOpened = s.id;
   }
   const offlineNotice = () => offline && el('p', { class: 'notice', role: 'status' }, "You're offline. This is the last edition you loaded.");
 
@@ -57,72 +107,178 @@
     const show = (s) => filter === 'All' || s.kind === filter;
     const stories = data.stories.map((s, i) => ({ ...s, n: i + 1 })).filter(show);
     const others = data.others.filter(show);
+    const words = data.stories.flatMap((s) => [s.what_is_it, s.what_it_means, s.why_it_matters]).join(' ').split(/\s+/).length;
     return [
       el('header', { class: 'top' },
-        el('p', {}, plainDay(data.edition.date, { weekday: 'long', month: 'long', day: 'numeric' }) + '. ' + updated()),
-        el('h1', {}, data.edition.date === nyDay(new Date()) ? "Today's news" : 'Latest news')),
+        el('p', {}, `${plainDay(data.edition.date, { weekday: 'long', month: 'long', day: 'numeric' })}. Updated ${stamp(data.edition.generated_at)}`),
+        el('div', { class: 'row' },
+          el('h1', {}, data.edition.date === nyDay(new Date()) ? "Today's news" : 'Latest news'),
+          el('a', { class: 'pill hero-pill', href: '#/saved' }, flag(), saved.length ? `Saved ${saved.length}` : 'Saved')),
+        data.stories.length > 0 && el('p', {}, `${count(data.stories.length, 'top story', 'top stories')}, about ${Math.max(1, Math.round(words / 25)) * 10} seconds to read`)),
       offlineNotice(),
+      changes(),
       el('div', { class: 'filters', role: 'group', 'aria-label': 'Show' }, KINDS.map((k) =>
         el('button', { type: 'button', id: 'f-' + k, 'aria-pressed': String(k === filter), click: () => { filter = k; draw('f-' + k); } }, k))),
       el('h2', { class: 'label' }, 'Most important'),
       el('div', { class: 'stack' },
         stories.map(storyRow),
         !stories.length && el('p', { class: 'block quiet' }, filter === 'All' ? 'Nothing big enough for the top right now.' : `Nothing big in ${filter} right now.`),
-        el('section', { class: 'block last paper others' },
+        el('section', { class: 'block paper others' },
           el('h2', {}, 'Other stories'),
           others.length ? el('ul', {}, others.map((o) => el('li', {}, outside(o.url, null,
-            el('span', { class: 'grow' }, el('span', { class: 'title' }, o.headline), el('span', { class: 'meta' }, `${o.kind}, news from ${o.source}`)), arrow())))) : el('p', {}, 'No others here.'),
-          el('p', { class: 'small' }, (data.edition.writer === 'backup' ? 'The backup AI wrote this edition. ' : '') + 'AI writes the briefs from the linked sources, so check the source before you act on one. Not investment advice. ', aboutLink()))),
+            el('span', { class: 'grow' }, el('span', { class: 'title' }, o.headline), el('span', { class: 'meta' }, `${o.kind}, news from ${o.source}`)), arrow())))) : el('p', {}, 'No others here.')),
+        caughtUp(),
+        el('p', { class: 'fine' }, (data.edition.writer === 'backup' ? 'The backup AI wrote this edition. ' : '') + 'AI writes the briefs from the linked sources, so check the source before you act on one. Not investment advice. ', aboutLink())),
     ];
   }
-  function storyRow(s) {
-    const open = openReports.has(s.id);
-    const part = (q, a) => el('div', {}, el('h3', {}, q), el('p', {}, a));
-    const toggle = () => {
-      if (open) openReports.delete(s.id); else openReports.add(s.id);
-      draw('more-' + s.id);
-      const block = document.getElementById('s-' + s.id);
-      if (open && block.getBoundingClientRect().top < 0) block.scrollIntoView();
-    };
-    return el('section', { class: `block story r${Math.min(s.n, 5)} s${(s.n - 1) % 4 + 1}`, id: 's-' + s.id },
-      el('div', { class: 'head' },
-        el('span', { class: 'slot' }, el('span', { class: 'bubble' }, String(s.n))),
-        el('div', { class: 'grow' }, el('h2', { class: 'title' }, s.headline), el('p', { class: 'meta' }, `${s.kind}, ${lower(s.credit)}`))),
-      el('div', { class: 'panel' },
-        part('What is it?', s.what_is_it),
-        part('What does it mean?', s.what_it_means),
-        part('Why does it matter?', s.why_it_matters),
-        open && el('div', { class: 'report' }, el('h3', {}, 'Full report'), s.full_report.map((p) => el('p', {}, p)),
-          el('h4', {}, 'Read it at the source'),
-          el('ul', {}, s.links.map((l) => el('li', {}, outside(l.url, null, l.name, arrow()))))),
-        el('button', { type: 'button', class: 'pill tinted', id: 'more-' + s.id, 'aria-expanded': String(open), 'aria-label': `${open ? 'Show less' : 'See more'}: ${s.headline}`, click: toggle }, open ? 'Show less' : 'See more')));
+  const count = (n, one, many) => `${n} ${n === 1 ? one : many}`;
+  function goTo(s) {
+    filter = 'All';
+    openStory(s);
+    draw('h-' + s.id);
+    document.getElementById('s-' + s.id).scrollIntoView({ behavior: smooth() });
   }
-  const lower = (t) => t.replace(/^News/, 'news').replace(/^Research/, 'research');
+  function changes() {
+    if (!seen.prev) return null;
+    const fresh = data.stories.filter((s) => news4you(s) === 'New');
+    const moved = data.stories.filter((s) => news4you(s) === 'Updated');
+    const line = (s, tag, text) => el('li', {}, el('button', { type: 'button', click: () => goTo(s) }, el('span', { class: 'tag' }, tag), el('span', { class: 'grow' }, text), next()));
+    const all = fresh.length && fresh.length === data.stories.length;
+    return el('section', { class: 'block paper changes' },
+      el('h2', {}, 'What changed'),
+      el('p', { class: 'meta' }, `Since the ${stamp(seen.prev.at)} edition you last opened`),
+      all ? el('p', {}, fresh.length === 1 ? 'The top story is new.' : `All ${fresh.length} top stories are new.`)
+        : fresh.length + moved.length ? el('ul', {}, moved.map((s) => line(s, 'Updated', s.change.text)), fresh.map((s) => line(s, 'New', s.headline)))
+          : el('p', {}, 'Nothing big. The top stories are the same.'));
+  }
+  function caughtUp() {
+    const left = data.stories.filter((s) => !isRead(s));
+    if (left.length) {
+      return el('section', { class: 'block paper caught' },
+        el('h2', {}, `${count(left.length, 'story', 'stories')} to go`),
+        el('button', { type: 'button', class: 'pill', click: () => goTo(left[0]) }, el('span', {}, 'Next: ' + left[0].headline), next()));
+    }
+    return el('section', { class: 'block s1 caught done' },
+      el('span', { class: 'bubble', 'aria-hidden': 'true' }, tick()),
+      el('div', { class: 'grow' }, el('h2', {}, "You're caught up"), el('p', {}, `Next edition ${nextEdition()}, New York time.`)));
+  }
 
-  function ahead() {
+  const publisher = (l) => l.name.split(', on ')[0];
+  const site = (url) => { try { return new URL(url).hostname.replace(/^(www|finance)\./, ''); } catch { return ''; } };
+  function toggle(set, id, focus) {
+    if (set.has(id)) set.delete(id); else set.add(id);
+    draw(focus);
+  }
+  function storyRow(s) {
+    const open = openStories.has(s.id);
+    const names = [...new Set(s.links.map(publisher))];
+    const sources = count(names.length, 'source', 'sources');
+    const tag = s.n && (isRead(s) ? 'Read' : news4you(s));
+    const tap = () => {
+      if (!open) openStory(s); else { openStories.delete(s.id); openReports.delete(s.id); openSources.delete(s.id); }
+      draw('h-' + s.id);
+      const box = document.getElementById('s-' + s.id).getBoundingClientRect();
+      const room = innerHeight - 100; // the tab bar covers the rest
+      if (open && box.top < 0) window.scrollBy({ top: box.top - 60 });
+      else if (!open && box.bottom > room) window.scrollBy({ top: Math.min(box.bottom - room, box.top - 60), behavior: smooth() });
+    };
+    return el('section', { class: `block story r${Math.min(s.n || 3, 5)} s${((s.n || 2) - 1) % 4 + 1}`, id: 's-' + s.id },
+      el('div', { class: 'head' },
+        s.n && el('span', { class: 'bubble', 'aria-hidden': 'true' }, String(s.n)),
+        el('div', { class: 'grow' },
+          el('h3', { class: 'title' }, el('button', { type: 'button', class: 'headline', id: 'h-' + s.id, 'aria-expanded': String(open), click: tap }, s.headline)),
+          el('p', { class: 'meta' },
+            el('span', { class: 'marks', 'aria-hidden': 'true' }, names.slice(0, 3).map((n) => el('span', {}, n[0]))),
+            `${s.kind}, ${sources}`,
+            tag && el('span', { class: tag === 'Read' ? 'was-read' : 'tag' }, tag === 'Read' && tick(), tag))),
+        el('span', { class: 'turn' + (open ? ' up' : '') }, icon('M6 9l6 6 6-6'))),
+      open && brief(s, sources));
+  }
+  function brief(s, sources) {
+    const more = openReports.has(s.id);
+    const src = openSources.has(s.id);
+    const kept = saved.some((x) => x.story.id === s.id);
+    const fresh = justOpened === s.id;
+    justOpened = null;
+    const part = (q, a) => el('div', {}, el('h4', {}, q), el('p', {}, a));
+    const views = s.n ? data.banks.filter((b) => b.story === s.id) : [];
+    const dates = s.n ? liveDays().flatMap((d) => d.events.filter((e) => e.story === s.id).map((e) => ({ ...e, d }))) : [];
+    return el('div', { class: 'panel' + (fresh ? ' opening' : '') },
+      s.change && el('p', { class: 'update' }, el('strong', {}, `Update, ${stamp(s.change.at)}: `), s.change.text),
+      part('What is it?', s.what_is_it),
+      part('What does it mean?', s.what_it_means),
+      part('Why does it matter?', s.why_it_matters),
+      el('div', { class: 'actions' },
+        el('button', { type: 'button', class: 'pill', id: 'more-' + s.id, 'aria-expanded': String(more), 'aria-label': `${more ? 'Show less' : 'See more'}: ${s.headline}`, click: () => toggle(openReports, s.id, 'more-' + s.id) }, more ? 'Show less' : 'See more'),
+        el('button', { type: 'button', class: 'pill soft', id: 'src-' + s.id, 'aria-expanded': String(src), 'aria-label': `${sources}: ${s.headline}`, click: () => toggle(openSources, s.id, 'src-' + s.id) }, sources),
+        el('button', { type: 'button', class: 'pill soft', id: 'save-' + s.id, 'aria-pressed': String(kept), 'aria-label': `Save: ${s.headline}`, click: () => keep(s) }, kept ? tick() : flag(), kept ? 'Saved' : 'Save')),
+      src && el('div', { class: 'report' }, el('h4', {}, 'Where this comes from'),
+        el('ul', {}, s.links.map((l) => el('li', {}, outside(l.url, null, el('span', { class: 'grow' }, el('span', {}, l.name), el('span', { class: 'meta' }, site(l.url))), arrow()))))),
+      more && el('div', { class: 'report' }, el('h4', { class: 'big' }, 'Full report'), s.full_report.map((p) => el('p', {}, p)), el('p', { class: 'meta' }, s.credit)),
+      views.length + dates.length > 0 && el('ul', { class: 'linked' },
+        views.map((b) => el('li', {}, el('a', { href: '#/bank/' + b.id }, el('span', { class: 'grow' }, el('span', { class: 'meta' }, `What ${b.firm} thinks`), el('span', {}, b.headline)), next()))),
+        dates.map((e) => el('li', {}, el('a', { href: '#/day/' + e.d.from }, el('span', { class: 'grow' }, el('span', { class: 'meta' }, 'Date to watch'), el('span', {}, `${e.title}, ${e.d.day} ${e.d.date}`)), next())))));
+  }
+
+  function keep(s) {
+    const at = saved.findIndex((x) => x.story.id === s.id);
+    const { n, from, ...story } = s;
+    const before = saved;
+    if (at >= 0) { removed = saved[at]; saved = saved.filter((x, i) => i !== at); } else { removed = null; saved = [{ story, date: from || data.edition.date }, ...saved]; }
+    const ok = store.set('saved', saved);
+    if (!ok) saved = before;
+    draw(route().page === 'saved' ? 'undo' : 'save-' + s.id);
+    if (!ok) document.getElementById('save-' + s.id)?.replaceChildren("Couldn't save");
+  }
+  function savedList() {
+    const undo = () => { saved = [removed, ...saved]; removed = null; store.set('saved', saved); draw('h-' + saved[0].story.id); };
+    const clear = () => { if (clearing) { saved = []; removed = null; store.set('saved', saved); } clearing = !clearing; draw('clear'); };
+    return [
+      el('header', { class: 'top' }, el('p', {}, 'Kept on this phone, even offline'), el('h1', {}, 'Saved')),
+      offlineNotice(),
+      removed && el('div', { class: 'notice', role: 'status' }, 'Removed. ', el('button', { type: 'button', class: 'about-link', id: 'undo', click: undo }, 'Undo')),
+      el('div', { class: 'stack' },
+        !saved.length && el('p', { class: 'block quiet' }, 'Nothing saved yet. Open a story and tap Save to keep it here.'),
+        saved.flatMap((x) => [el('h2', { class: 'when' }, `From ${plainDay(x.date, { weekday: 'long', month: 'long', day: 'numeric' })}`), storyRow({ ...x.story, from: x.date })]),
+        saved.length > 0 && el('p', { class: 'fine' }, 'A saved story stays as it was that day. Its source links need a connection.'),
+        el('div', { class: 'actions pad' },
+          el('a', { class: 'pill', href: '#/news' }, 'Back to the news'),
+          saved.length > 0 && el('button', { type: 'button', class: 'pill soft', id: 'clear', click: clear }, clearing ? 'Tap again to clear all' : 'Clear all'))),
+    ];
+  }
+  function liveDays() {
     const now = new Date();
     const today = nyDay(now);
     const a = data.ahead;
     const live = (e) => (e.iso.length > 10 ? new Date(e.iso) > now : e.iso >= today);
-    const days = a.days.filter((d) => d.until >= today)
+    return a.days.filter((d) => d.until >= today)
       .map((d) => ({ ...d, events: d.events.filter(live) }))
       .filter((d) => d.quiet || d.events.length);
+  }
+  function ahead() {
+    const today = nyDay(new Date());
+    const a = data.ahead;
+    const days = liveDays();
     const later = a.later.filter((e) => e.iso >= today);
     const short = (iso) => plainDay(iso, { month: 'short', day: 'numeric' });
     const range = days.length ? (days[0].from === days.at(-1).until ? short(days[0].from) : `${short(days[0].from)} to ${short(days.at(-1).until)}`) + ', ' : '';
     let look = 0;
-    const order = ['s3', 's2', 's1', 's4'];
+    const order = ['s1', 's2', 's3', 's4'];
+    const eventLinks = (e) => {
+      const n = data.stories.findIndex((s) => s.id === e.story) + 1;
+      return el('p', { class: 'event-links' }, n > 0 && el('a', { href: '#/story/' + e.story }, `See story ${n}`, next()), e.source && outside(e.source, null, site(e.source), arrow()));
+    };
     return [
       el('header', { class: 'top' }, el('p', {}, `${range}New York time`), el('h1', {}, 'What to look for')),
       offlineNotice(),
       el('div', { class: 'stack' },
         !days.length && el('p', { class: 'block quiet' }, 'Nothing big planned in the days we have checked.'),
         days.map((d) => (d.events.length
-          ? el('section', { class: `block day ${order[look++ % 4]}` },
+          ? el('section', { class: `block day ${order[look++ % 4]}`, id: 'd-' + d.from },
             el('h2', {}, d.day, el('span', {}, d.date)),
-            el('div', { class: 'grow' }, d.events.map((e) => el('div', {}, el('h3', {}, e.title), el('p', {}, el('strong', {}, e.time), ' ' + e.line)))))
+            el('div', { class: 'grow' }, d.events.map((e) => el('div', {}, el('h3', {}, e.title), el('p', {}, el('strong', {}, e.time), ' ' + e.line), eventLinks(e)))))
           : el('p', { class: 'block quiet' }, d.quiet))),
-        el('section', { class: 'block last deep later' },
+        el('section', { class: 'block deep later' },
           el('h2', {}, 'Big dates after that'),
           later.length ? el('ul', {}, later.map((e) => el('li', {}, el('span', {}, e.date), el('span', {}, e.title + (e.time ? ', ' + e.time : ''))))) : el('p', {}, 'None listed yet.'),
           el('p', { class: 'small' }, `Dates checked ${short(a.checked)}. They can change. `, aboutLink()))),
@@ -130,23 +286,24 @@
   }
 
   function banks() {
-    const looks = ['s3', 's4', 's1', 's2'];
+    const looks = ['s1', 's2', 's3', 's4'];
     return [
       el('header', { class: 'top long' }, el('p', {}, 'Their latest views, in 30 seconds each'), el('h1', {}, 'What banks and funds think')),
       offlineNotice(),
       el('div', { class: 'stack' }, data.banks.map((b, i) => {
         const n = data.stories.findIndex((s) => s.id === b.story) + 1;
-        return el('section', { class: `block bank ${looks[i % 4]}` },
+        return el('section', { class: `block bank ${looks[i % 4]}`, id: 'b-' + b.id },
           el('div', { class: 'head' },
             el('span', { class: 'bubble', 'aria-hidden': 'true' }, b.firm[0]),
             el('div', { class: 'grow' }, el('p', { class: 'firm' }, `${b.firm}, ${plainDay(b.date, { month: 'long', day: 'numeric' })}`), el('h2', { class: 'title' }, b.headline))),
           el('div', { class: 'panel' },
             el('p', {}, b.brief),
             b.relates && el('div', { class: 'relates' },
-              n > 0 && el('a', { class: 'bubble', href: '#/story/' + b.story, 'aria-label': `Go to story ${n}` }, String(n)),
-              el('div', {}, el('h3', {}, 'How it relates to the news'), el('p', {}, b.relates))),
-            outside(b.url, 'pill tinted', 'Read their note', arrow())));
-      }), el('p', { class: 'block last deep small' }, "Tap the small number to jump to the story it connects to. These are the firms' opinions, summed up by AI. Not investment advice. ", aboutLink())),
+              el('h3', {}, 'How it relates to the news'), el('p', {}, b.relates)),
+            el('div', { class: 'actions' },
+              n > 0 && el('a', { class: 'pill', href: '#/story/' + b.story }, `See story ${n}`),
+              outside(b.url, 'pill soft', 'Read their note', arrow()))));
+      }), el('p', { class: 'fine' }, "These are the firms' opinions, summed up by AI. Not investment advice. ", aboutLink())),
     ];
   }
 
@@ -154,55 +311,73 @@
     const part = (h, ...ps) => el('div', {}, el('h2', {}, h), ps.map((p) => el('p', {}, p)));
     return [
       el('header', { class: 'top' }, el('p', {}, 'How it works'), el('h1', {}, 'About Quanta')),
-      el('div', { class: 'stack' }, el('section', { class: 'block last paper about' },
+      el('div', { class: 'stack' }, el('section', { class: 'block paper about' },
         part('How stories are picked', 'Each story gets a score for how much it moves markets, how many people it affects, how many trusted outlets cover it and how new it is. Only high scores make "Most important".'),
         part('Who writes the briefs', 'AI writes them from the sources linked in each story. It can get things wrong, so check the source before you act on one. Nothing here is investment advice.'),
         part('Credit', 'Every story names its sources and links to them. Their articles belong to them. Story coverage is counted with open data from the GDELT Project.'),
-        part('Your privacy', "Quanta has no accounts, ads or tracking, and it doesn't collect anything about you. It saves the latest edition on your phone so you can read offline. Removing the app deletes it.", "GitHub hosts the page and logs visitors' internet addresses for security. Links open other companies' sites, which have their own rules."),
-        el('a', { class: 'pill s4 tinted', href: '#/news' }, 'Back to the news'))),
+        part('Your privacy', "Quanta has no accounts, ads or tracking, and it doesn't collect anything about you. It keeps the latest edition, what you've read and the stories you save on your phone, and nowhere else. Removing the app deletes them.", "GitHub hosts the page and logs visitors' internet addresses for security. Links open other companies' sites, which have their own rules."),
+        el('a', { class: 'pill', href: '#/news' }, 'Back to the news'))),
     ];
   }
   const aboutLink = () => el('a', { class: 'about-link', href: '#/about' }, 'About and privacy');
 
   function route() {
     const [, page, id] = location.hash.split('/');
-    return { page: ['news', 'story', 'ahead', 'banks', 'about'].includes(page) ? page : 'news', id };
+    return { page: ['news', 'story', 'ahead', 'day', 'banks', 'bank', 'saved', 'about'].includes(page) ? page : 'news', id };
   }
   function draw(focusId) {
     if (!data) return;
     const { page, id } = route();
-    const jump = page === 'story';
-    const tab = jump ? 'news' : page;
+    const jump = { story: ['news', 's-'], bank: ['banks', 'b-'], day: ['ahead', 'd-'] }[page];
+    const tab = jump ? jump[0] : page;
     const moved = tab !== lastRoute || jump;
-    if (jump) { filter = 'All'; history.replaceState(null, '', '#/news'); }
-    tabs.forEach((t) => (t.hash === '#/' + tab ? t.setAttribute('aria-current', 'page') : t.removeAttribute('aria-current')));
-    screen.replaceChildren(...{ news, ahead, banks, about }[tab]().filter(Boolean));
+    if (jump) {
+      history.replaceState(null, '', '#/' + tab);
+      const s = page === 'story' && data.stories.find((x) => x.id === id);
+      if (s) { filter = 'All'; openStory(s); }
+    }
+    if (tab !== 'saved') removed = null;
+    if (moved) clearing = false;
+    tabs.forEach((t) => (t.hash === '#/' + (tab === 'saved' ? 'news' : tab) ? t.setAttribute('aria-current', 'page') : t.removeAttribute('aria-current')));
+    screen.replaceChildren(...{ news, ahead, banks, about, saved: savedList }[tab]().filter(Boolean), ...(pending ? [el('button', { type: 'button', class: 'pill ready', click: showPending }, 'New edition ready')] : []));
     if (moved) {
       if (lastRoute !== null) screen.focus({ preventScroll: true });
       lastRoute = tab;
-      const target = jump && document.getElementById('s-' + id);
+      const target = jump && document.getElementById(jump[1] + id);
       if (target) target.scrollIntoView();
       else window.scrollTo(0, scrolls[tab] || 0);
     } else if (focusId) document.getElementById(focusId)?.focus({ preventScroll: true });
   }
 
-  async function load() {
+  function use(edition) {
+    data = edition;
+    pending = null;
+    openStories.clear(); openReports.clear(); openSources.clear();
+    noteEdition();
+  }
+  function showPending() {
+    use(pending);
+    scrolls.news = 0;
+    if (route().page === 'news') { draw(); window.scrollTo(0, 0); screen.focus({ preventScroll: true }); } else location.hash = '#/news';
+  }
+  async function load(now) {
     try {
       const res = await fetch('news.json', { cache: 'no-store' });
       if (!res.ok) throw new Error('HTTP ' + res.status);
-      const next = await res.json();
+      const fetched = await res.json();
       const wasOffline = offline;
       offline = res.headers.get('X-Quanta-Saved') === '1';
       loadedAt = Date.now();
-      if (!data || next.edition.generated_at !== data.edition.generated_at) {
-        data = next;
+      if (!data || fetched.edition.generated_at !== data.edition.generated_at) {
+        const reading = data && now !== true && (openStories.size || window.scrollY > 200);
+        if (reading) pending = fetched; else use(fetched);
         draw();
       } else if (wasOffline !== offline) draw();
     } catch (err) {
       console.error('Could not load the news', err);
       if (!data) screen.replaceChildren(
         el('p', { class: 'message', role: 'alert' }, "The news didn't load. Check your connection."),
-        el('div', { class: 'message' }, el('button', { type: 'button', class: 'pill', click: load }, 'Try again')));
+        el('div', { class: 'message' }, el('button', { type: 'button', class: 'pill', click: () => load() }, 'Try again')));
     }
   }
 
@@ -219,7 +394,7 @@
     }
   });
   tabs.forEach((t) => t.addEventListener('click', (e) => {
-    if (t.hasAttribute('aria-current')) { e.preventDefault(); window.scrollTo({ top: 0, behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' }); load(); }
+    if (t.hash === '#/' + lastRoute) { e.preventDefault(); window.scrollTo({ top: 0, behavior: smooth() }); load(true); }
   }));
   if ('scrollRestoration' in history) history.scrollRestoration = 'manual';
   if ('serviceWorker' in navigator) navigator.serviceWorker.register('sw.js').catch((e) => console.error(e));

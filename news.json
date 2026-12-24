@@ -33,7 +33,11 @@
      "name": "AOL",
      "url": "https://www.aol.com/articles/oil-prices-drop-supply-fears-014338000.html"
     }
-   ]
+   ],
+   "change": {
+    "at": "2026-12-24T15:04:54-05:00",
+    "text": "Oil trading has ended for the day. Brent settled at $90.80, up 15 cents."
+   }
   },
   {
    "id": "1224-chips",
@@ -161,7 +165,8 @@
       "time": "All day.",
       "line": "Christmas Day.",
       "iso": "2026-12-25",
-      "source": "https://www.nyse.com/markets/hours-calendars"
+      "source": "https://www.nyse.com/markets/hours-calendars",
+      "story": "1224-close"
      }
     ],
     "from": "2026-12-25",

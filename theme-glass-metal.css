@@ -1,0 +1,112 @@
+/* The "Glass and metal" finish: white glass with a glassy blue by day, brushed metal at night.
+   The phone's light or dark setting picks one. A finish is one file: copy this, change the values,
+   and point the <link id="finish"> in index.html and SHELL in sw.js at the copy.
+   Every color, texture, shadow and blur lives here; layout.css has none. */
+:root {
+  --page: #EAF1F9;
+  --on-page: #0F1F38;
+  --backdrop: radial-gradient(circle at 8% 34%, #B9D5F3 0, transparent 38%), radial-gradient(circle at 96% 58%, #C5DDF2 0, transparent 42%), radial-gradient(circle at 20% 92%, #BBD6F0 0, transparent 40%), linear-gradient(180deg, #F8FBFE, #E4EEF8);
+  --status: #1D4F8A;
+  --hero: radial-gradient(circle at 88% 8%, rgba(150, 200, 245, .24) 0, transparent 46%), linear-gradient(160deg, #1A4880 0%, #2A64A4 100%);
+  --on-hero: #ffffff;
+  --hero-shadow: inset 0 -1px 1px rgba(255, 255, 255, .4), 0 8px 22px rgba(20, 55, 100, .2);
+  --hero-pill: rgba(8, 32, 66, .34);
+  --filter: rgba(255, 255, 255, .72);
+  --on-filter: #0F1F38;
+  --filter-on: #1D4F8A;
+  --on-filter-on: #ffffff;
+  --quiet: rgba(255, 255, 255, .62);
+  --on-quiet: #0F1F38;
+  --s1: linear-gradient(150deg, rgba(196, 221, 246, .82), rgba(231, 242, 252, .74));
+  --s1-ink: #0F1F38;
+  --s2: rgba(255, 255, 255, .62);
+  --s2-ink: #0F1F38;
+  --s3: rgba(255, 255, 255, .62);
+  --s3-ink: #0F1F38;
+  --s4: rgba(255, 255, 255, .62);
+  --s4-ink: #0F1F38;
+  --block-shadow: inset 0 0 0 1px rgba(255, 255, 255, .7), inset 1px 2px 2px #ffffff, 0 8px 22px rgba(20, 55, 100, .13);
+  --block-blur: blur(18px) saturate(1.4);
+  --card: rgba(255, 255, 255, .86);
+  --on-card: #0F1F38;
+  --card-line: #D3DFEC;
+  --card-shadow: none;
+  --bubble: radial-gradient(circle at 32% 24%, #5C93CF 0, #2A64A4 45%, #1A4880 100%);
+  --on-bubble: #ffffff;
+  --bubble-shadow: inset 1px 2px 3px rgba(255, 255, 255, .55), 0 4px 10px rgba(20, 55, 100, .25);
+  --mark: #D5E4F4;
+  --on-mark: #163E6E;
+  --mark-edge: #ffffff;
+  --tag: #1D4F8A;
+  --on-tag: #ffffff;
+  --link: #1A4A83;
+  --button: #1D4F8A;
+  --on-button: #ffffff;
+  --button-shadow: inset 0 1px 1px rgba(255, 255, 255, .45), 0 3px 8px rgba(20, 55, 100, .2);
+  --soft: #E0EBF7;
+  --on-soft: #163E6E;
+  --deep: rgba(18, 58, 106, .94);
+  --on-deep: #ffffff;
+  --deep-accent: #BFDCF8;
+  --bar: rgba(255, 255, 255, .8);
+  --on-bar: #0F1F38;
+  --bar-shadow: inset 0 0 0 1px rgba(255, 255, 255, .8), 0 8px 26px rgba(20, 55, 100, .24);
+  --bar-blur: blur(22px) saturate(1.6);
+  --selected: #1D4F8A;
+  --on-selected: #ffffff;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --page: #191B1E;
+    --on-page: #F2F4F5;
+    --backdrop: linear-gradient(180deg, #22252A, #15171A);
+    --status: #26292D;
+    --hero: repeating-linear-gradient(0deg, rgba(255, 255, 255, .028) 0 1px, transparent 1px 3px), linear-gradient(112deg, #2A2E33 0%, #3E434A 45%, #2B2F34 100%);
+    --on-hero: #ffffff;
+    --hero-shadow: inset 0 1px 0 rgba(255, 255, 255, .2), inset 0 0 0 1px rgba(255, 255, 255, .05), 0 6px 16px rgba(0, 0, 0, .35);
+    --hero-pill: rgba(255, 255, 255, .13);
+    --filter: #33373C;
+    --on-filter: #F2F4F5;
+    --filter-on: repeating-linear-gradient(0deg, rgba(255, 255, 255, .16) 0 1px, transparent 1px 3px), linear-gradient(112deg, #B4B9BF 0%, #E9ECEE 36%, #C3C8CD 68%, #E4E7E9 100%);
+    --on-filter-on: #1B1D20;
+    --quiet: #2A2D32;
+    --on-quiet: #F2F4F5;
+    --s1: repeating-linear-gradient(0deg, rgba(255, 255, 255, .028) 0 1px, transparent 1px 3px), linear-gradient(112deg, #4A5058 0%, #5B626B 38%, #474D54 70%, #545A62 100%);
+    --s1-ink: #ffffff;
+    --s2: repeating-linear-gradient(0deg, rgba(255, 255, 255, .028) 0 1px, transparent 1px 3px), linear-gradient(112deg, #363A40 0%, #42474E 38%, #34383D 70%, #3D4248 100%);
+    --s2-ink: #F2F4F5;
+    --s3: repeating-linear-gradient(0deg, rgba(255, 255, 255, .028) 0 1px, transparent 1px 3px), linear-gradient(112deg, #363A40 0%, #42474E 38%, #34383D 70%, #3D4248 100%);
+    --s3-ink: #F2F4F5;
+    --s4: repeating-linear-gradient(0deg, rgba(255, 255, 255, .028) 0 1px, transparent 1px 3px), linear-gradient(112deg, #363A40 0%, #42474E 38%, #34383D 70%, #3D4248 100%);
+    --s4-ink: #F2F4F5;
+    --block-shadow: inset 0 1px 0 rgba(255, 255, 255, .2), inset 0 0 0 1px rgba(255, 255, 255, .05), 0 6px 16px rgba(0, 0, 0, .35);
+    --block-blur: none;
+    --card: #212428;
+    --on-card: #F1F3F4;
+    --card-line: #43484E;
+    --card-shadow: inset 0 1px 3px rgba(0, 0, 0, .45);
+    --bubble: repeating-linear-gradient(0deg, rgba(255, 255, 255, .16) 0 1px, transparent 1px 3px), linear-gradient(112deg, #B4B9BF 0%, #E9ECEE 36%, #C3C8CD 68%, #E4E7E9 100%);
+    --on-bubble: #1B1D20;
+    --bubble-shadow: inset 0 1px 1px rgba(255, 255, 255, .8), 0 2px 6px rgba(0, 0, 0, .45);
+    --mark: #C9CED3;
+    --on-mark: #1B1D20;
+    --mark-edge: #3A3E44;
+    --tag: #DDE1E4;
+    --on-tag: #1B1D20;
+    --link: #E3E7EA;
+    --button: repeating-linear-gradient(0deg, rgba(255, 255, 255, .16) 0 1px, transparent 1px 3px), linear-gradient(112deg, #B4B9BF 0%, #E9ECEE 36%, #C3C8CD 68%, #E4E7E9 100%);
+    --on-button: #1B1D20;
+    --button-shadow: inset 0 1px 0 rgba(255, 255, 255, .8), 0 2px 5px rgba(0, 0, 0, .4);
+    --soft: #3A3F45;
+    --on-soft: #F1F3F4;
+    --deep: repeating-linear-gradient(0deg, rgba(255, 255, 255, .028) 0 1px, transparent 1px 3px), linear-gradient(112deg, #24272B, #2E3237);
+    --on-deep: #F1F3F4;
+    --deep-accent: #D5DADE;
+    --bar: #26292E;
+    --on-bar: #F1F3F4;
+    --bar-shadow: inset 0 1px 0 rgba(255, 255, 255, .2), inset 0 0 0 1px rgba(255, 255, 255, .05), 0 6px 16px rgba(0, 0, 0, .35);
+    --bar-blur: none;
+    --selected: repeating-linear-gradient(0deg, rgba(255, 255, 255, .16) 0 1px, transparent 1px 3px), linear-gradient(112deg, #B4B9BF 0%, #E9ECEE 36%, #C3C8CD 68%, #E4E7E9 100%);
+    --on-selected: #1B1D20;
+  }
+}
