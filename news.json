@@ -2,13 +2,13 @@
  "schema": 1,
  "edition": {
   "date": "2026-12-24",
-  "generated_at": "2026-12-24T13:38:09-05:00"
+  "generated_at": "2026-12-24T14:01:27-05:00"
  },
  "stories": [
   {
    "id": "1224-chips",
    "kind": "Markets",
-   "score": 74,
+   "score": 73,
    "headline": "Trump says he will sign China chip export bill",
    "what_is_it": "President Trump told NBC News on Thursday, December 24, that he will sign a bill tightening limits on sales of advanced chips and chipmaking equipment to China, Reuters reported.",
    "what_it_means": "The bill, passed unanimously by Congress, would also require companies to track chips to prevent smuggling.",
@@ -38,7 +38,7 @@
   {
    "id": "1224-oil",
    "kind": "World",
-   "score": 73,
+   "score": 72,
    "headline": "Tanker attacks off Oman leave two crew missing",
    "what_is_it": "Tankers were attacked off Oman on Thursday, December 24, and India said at least two Indian crew members were missing and three were injured on one of them.",
    "what_it_means": "Oil was little changed as of 7:04 a.m. New York time, with Brent, a global benchmark, at $90.59 a barrel after falling more than 3% Wednesday.",
@@ -86,12 +86,6 @@
  ],
  "others": [
   {
-   "kind": "Companies",
-   "headline": "Dutch court orders Meta to stop selling smart glasses",
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/news/2026/12/24/dutch-court-orders-meta-to-halt-sales-of-smart-glasses-over-privacy-fears"
-  },
-  {
    "kind": "World",
    "headline": "Ukraine and Russia accuse each other of breaking Christmas truce",
    "source": "ABC News",
@@ -99,9 +93,9 @@
   },
   {
    "kind": "Companies",
-   "headline": "SpaceX says it slowed Starlink in Ukraine over drone use",
+   "headline": "Dutch court orders Meta to stop selling smart glasses",
    "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/news/2026/12/24/spacex-says-it-slowed-starlink-in-ukraine-over-unauthorized-drone-use"
+   "url": "https://www.aljazeera.com/news/2026/12/24/dutch-court-orders-meta-to-halt-sales-of-smart-glasses-over-privacy-fears"
   }
  ],
  "banks": [
@@ -131,7 +125,7 @@
    "date": "2026-11-18",
    "headline": "Oil should get cheaper through 2027",
    "brief": "Goldman Sachs said on November 18 that it expects oil prices to ease in 2027. It sees Brent, a global benchmark, averaging $88 a barrel for the year and falling to $78 by early December. Its reason is that Gulf producers have found other routes around the blocked Strait of Hormuz, so supply should outgrow demand. A new escalation with Iran that badly damages oil sites would change that.",
-   "relates": "Brent was $90.59 early Thursday, a Reuters report said, still above Goldman's $88 average for 2027. Attacks on tankers are the kind of risk that could upset the forecast.",
+   "relates": "Attacks on tankers off Oman on Thursday are the kind of risk that could upset the forecast.",
    "story": "1224-oil",
    "url": "https://www.goldmansachs.com/insights/articles/oil-is-estimated-to-ease-in-2027-as-suppliers-adapt-to-hormuz-disruption"
   }
