@@ -2,7 +2,7 @@
  "schema": 1,
  "edition": {
   "date": "2026-12-23",
-  "generated_at": "2026-12-23T21:35:00-05:00"
+  "generated_at": "2026-12-23T21:58:00-05:00"
  },
  "stories": [
   {
@@ -10,20 +10,24 @@
    "kind": "World",
    "score": 97,
    "headline": "Tankers attacked near Basra as oil prices fall",
-   "what_is_it": "Drones attacked three oil tankers near Iraq's port of Basra on Wednesday, December 23, an Iraqi security official told Al Jazeera. The official said Iraq could not export oil that day as the attacks intensified.",
+   "what_is_it": "Drones hit three oil tankers near Iraq's port of Basra on Wednesday, December 23. A security official told Al Jazeera that Iraq could not export oil that day, but the Oil Ministry said exports continued.",
    "what_it_means": "Oil prices still fell, with Brent, a global benchmark, settling 3.5% lower at $90.65 a barrel after President Trump signaled no near-term plan to resume strikes on Iran, Bloomberg reported.",
-   "why_it_matters": "Most Iraqi oil exports normally go through Basra, so a lasting stoppage could tighten supply and move energy prices.",
+   "why_it_matters": "Most Iraqi oil exports normally go through Basra, so a real stoppage could tighten supply and move energy prices.",
    "full_report": [
-    "Iraq's Security Media Cell said the tanker Floria was hit at 1:45 p.m. local time and MT Wildbeast at 3:00 p.m. A third ship, Stella, was struck by two drones around 4:50 p.m. Material damage was reported. At least two tankers were also attacked on Tuesday.",
-    "Oil provides about 90% of Iraqi government revenue. Iraq is the second-largest producer in OPEC, a group of oil-exporting countries. Tankers near Basra had already come under drone attack the previous week.",
+    "Iraq's Security Media Cell said the tanker Floria was hit at 1:45 p.m. local time and MT Wildbeast at 3:00 p.m. A third ship, Stella, was struck by two drones around 4:50 p.m. Material damage was reported. At least two tankers were also attacked in Iraqi waters on Tuesday.",
+    "Whether oil kept flowing is disputed. Oil Ministry spokesman Salim Al-Rikabi told Shafaq News that exports continued, though he said more strikes would hurt future shipments. Oil provides about 90% of Iraqi government revenue, and Iraq is the second-largest producer in OPEC, a group of oil-exporting countries.",
     "Who carried out the attacks has not been confirmed. The Basra Provincial Council said an investigative committee found they were not launched from inside Iraq. Separately, Iran claimed three more tankers caught fire near the Strait of Hormuz on Wednesday. Bloomberg also reported that crude loadings in the Persian Gulf have increased despite the attacks, and U.S. crude stockpiles rose last week.",
     "Prime Minister Ali al-Zaidi has ordered officials to visit Iran to look into the causes and motives. A second committee, led by the national security adviser, was given 24 hours to report on the attacks. Thin holiday trading could also leave oil prices open to sharp swings."
    ],
-   "credit": "News from Al Jazeera and Bloomberg, on Rigzone",
+   "credit": "News from Al Jazeera, Shafaq News and Bloomberg, on Rigzone",
    "links": [
     {
      "name": "Al Jazeera",
      "url": "https://www.aljazeera.com/news/2026/12/23/drone-attacks-target-three-oil-tankers-near-basra-iraq-halts-oil-exports"
+    },
+    {
+     "name": "Shafaq News",
+     "url": "https://shafaq.com/en/Economy/Iraqi-oil-exports-continue-despite-Basra-tanker-attacks"
     },
     {
      "name": "Bloomberg, on Rigzone",
@@ -96,7 +100,7 @@
    "what_it_means": "The S&P 500, an index of large American companies, gained 0.8%, while the Nasdaq Composite climbed 1.1%.",
    "why_it_matters": "The rebound came even as inflation ran hotter than expected and investors weighed a bill to limit chip exports, two issues that could shape interest rates and the outlook for artificial intelligence companies.",
    "full_report": [
-    "The Dow Jones Industrial Average added 0.6%. Nvidia recovered about 4%, and Anthropic shares jumped nearly 11% after a two-day selloff. SpaceX also gained after recovering both stages of its Starship rocket on Tuesday.",
+    "The Dow Jones Industrial Average added 0.6%. Nvidia recovered about 4%, and Anthropic shares jumped nearly 11% after a two-day selloff. SpaceX also gained after recovering both stages of its Starship rocket.",
     "Congress has passed new limits on chip-related exports to China, and President Trump has signaled some resistance to signing them. Rare earth companies also rallied, with MP Materials up roughly 6% and USA Rare Earth up 7%. That followed reports that China is considering new limits on exports of rare earths, materials used in advanced technology.",
     "Not all the news was upbeat. Core inflation, which excludes food and energy, reached 3.4% over the year to November, keeping a January rate increase in play. New home sales fell to an annual pace of 562,000, the lowest since September 2022, as buyers struggled with affordability. Mortgage rates are ending the year above 7%.",
     "Markets close early on Thursday, December 24, and stay shut on Friday, December 25. Investors are also waiting to see whether Trump signs the chip bill."
@@ -106,6 +110,10 @@
     {
      "name": "Yahoo Finance",
      "url": "https://uk.finance.yahoo.com/news/live/stock-market-today-wednesday-december-23-dow-sp-500-nasdaq-090642629.html"
+    },
+    {
+     "name": "Yahoo Finance: closing prices",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-dec-23-222640623.html"
     }
    ]
   },
@@ -145,19 +153,19 @@
   },
   {
    "kind": "Companies",
-   "headline": "Anthropic shares jump about 11%; a report questions its AI safety controls",
-   "source": "CBC",
-   "url": "https://www.cbc.ca/news/business/anthropic-ai-agents-9.7472971"
+   "headline": "Anthropic shares jump about 11% as AI stocks rebound",
+   "source": "Yahoo Finance",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-dec-23-222640623.html"
   },
   {
    "kind": "Markets",
-   "headline": "New home sales fall to a four-year low",
+   "headline": "New home sales drop to 26% below last November",
    "source": "the US Census Bureau",
    "url": "https://www.census.gov/construction/nrs/current/index.html"
   },
   {
    "kind": "Companies",
-   "headline": "Fortescue ends its iron ore standoff with China",
+   "headline": "Fortescue settles iron ore contract talks with China's state buyer",
    "source": "Fortescue's stock exchange filing",
    "url": "https://announcements.asx.com.au/asxpdf/20261224/pdf/078740pvfpg6dc.pdf"
   },
@@ -175,7 +183,7 @@
    "date": "2026-12-14",
    "headline": "Back to favoring US stocks as AI gains spread",
    "brief": "BlackRock's research arm said on December 14 that it again favors holding more US stocks than usual. It thinks the gains from artificial intelligence are spreading from the companies that build it to the companies that use it. Estimates of what the biggest cloud and tech companies will spend through 2030 have roughly tripled in a year to nearly $6 trillion, but few S&P 500 companies report a real benefit from AI so far.",
-   "relates": "Wednesday's rise in US stocks, led by technology companies, goes the way BlackRock expects, though one day does not prove it right.",
+   "relates": "US stocks rose on Wednesday, led by technology companies, Yahoo Finance reported. That goes the way BlackRock expects, though one day does not prove it right.",
    "story": "1223-stocks",
    "url": "https://www.blackrock.com/corporate/insights/blackrock-investment-institute/global-weekly-commentary"
   },
@@ -185,7 +193,7 @@
    "date": "2026-12-07",
    "headline": "JP Morgan expects stocks to hold up in 2027",
    "brief": "JP Morgan's research team said in an outlook dated December 7 that it remains positive on stocks and other riskier investments for 2027, despite changing financial conditions. The bank targets 8,200 for the S&P 500 index in 2027 and, as of that date, expected the Federal Reserve to raise rates to 4.5% to 4.75% by March.",
-   "relates": "Wednesday's hotter inflation report, and traders' strong expectation of a January rate increase, support the bank's view that rates are heading higher.",
+   "relates": "The Bureau of Economic Analysis reported higher yearly inflation than economists expected on Wednesday, and Yahoo Finance says traders see a January rate increase as likely. Both support the bank's view that rates are heading higher.",
    "story": "1223-inflation",
    "url": "https://www.jpmorgan.com/insights/global-research/outlook/market-outlook"
   },
@@ -195,7 +203,7 @@
    "date": "2026-11-18",
    "headline": "Oil should get cheaper through 2027",
    "brief": "Goldman Sachs said on November 18 that it expects oil prices to ease in 2027. It sees Brent, a global benchmark, averaging $88 a barrel for the year and falling to $78 by early December. Its reason is that Gulf producers have found other routes around the blocked Strait of Hormuz, so supply should outgrow demand. A new escalation with Iran that badly damages oil sites would change that.",
-   "relates": "Brent fell to $90.65 on Wednesday even as tankers were attacked near Basra, which fits Goldman's view. A long halt to Iraqi exports would cut against it.",
+   "relates": "Bloomberg reported that Brent fell to $90.65 on Wednesday even as tankers were attacked near Basra, which fits Goldman's view. A long halt to Iraqi exports would cut against it.",
    "story": "1223-oil",
    "url": "https://www.goldmansachs.com/insights/articles/oil-is-estimated-to-ease-in-2027-as-suppliers-adapt-to-hormuz-disruption"
   }
@@ -213,6 +221,13 @@
       "line": "It's Christmas Eve, so expect a short, quiet day.",
       "iso": "2026-12-24T13:00-05:00",
       "source": "https://www.nyse.com/markets/hours-calendars"
+     },
+     {
+      "title": "Christmas truce in Ukraine",
+      "time": "Through Dec 26.",
+      "line": "President Trump said Russia agreed to stop attacks. Does it hold?",
+      "iso": "2026-12-24",
+      "source": "https://www.axios.com/2026/12/14/ukraine-war-ceasefire-putin-zelensky-trump"
      }
     ],
     "from": "2026-12-24",

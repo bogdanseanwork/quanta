@@ -72,7 +72,7 @@
           el('h2', {}, 'Other stories'),
           others.length ? el('ul', {}, others.map((o) => el('li', {}, outside(o.url, null,
             el('span', { class: 'grow' }, el('span', { class: 'title' }, o.headline), el('span', { class: 'meta' }, `${o.kind}, news from ${o.source}`)), arrow())))) : el('p', {}, 'No others here.'),
-          el('p', { class: 'small' }, 'AI writes the briefs from the linked sources, so check the source before you act on one. Not investment advice.'))),
+          el('p', { class: 'small' }, (data.edition.writer === 'backup' ? 'The backup AI wrote this edition. ' : '') + 'AI writes the briefs from the linked sources, so check the source before you act on one. Not investment advice. ', aboutLink()))),
     ];
   }
   function storyRow(s) {
@@ -125,7 +125,7 @@
         el('section', { class: 'block last deep later' },
           el('h2', {}, 'Big dates after that'),
           later.length ? el('ul', {}, later.map((e) => el('li', {}, el('span', {}, e.date), el('span', {}, e.title + (e.time ? ', ' + e.time : ''))))) : el('p', {}, 'None listed yet.'),
-          el('p', { class: 'small' }, `Dates checked ${short(a.checked)}. They can change.`))),
+          el('p', { class: 'small' }, `Dates checked ${short(a.checked)}. They can change. `, aboutLink()))),
     ];
   }
 
@@ -146,13 +146,27 @@
               n > 0 && el('a', { class: 'bubble', href: '#/story/' + b.story, 'aria-label': `Go to story ${n}` }, String(n)),
               el('div', {}, el('h3', {}, 'How it relates to the news'), el('p', {}, b.relates))),
             outside(b.url, 'pill tinted', 'Read their note', arrow())));
-      }), el('p', { class: 'block last deep small' }, "Tap the small number to jump to the story it connects to. These are the firms' opinions, summed up by AI. Not investment advice.")),
+      }), el('p', { class: 'block last deep small' }, "Tap the small number to jump to the story it connects to. These are the firms' opinions, summed up by AI. Not investment advice. ", aboutLink())),
     ];
   }
 
+  function about() {
+    const part = (h, ...ps) => el('div', {}, el('h2', {}, h), ps.map((p) => el('p', {}, p)));
+    return [
+      el('header', { class: 'top' }, el('p', {}, 'How it works'), el('h1', {}, 'About Quanta')),
+      el('div', { class: 'stack' }, el('section', { class: 'block last paper about' },
+        part('How stories are picked', 'Each story gets a score for how much it moves markets, how many people it affects, how many trusted outlets cover it and how new it is. Only high scores make "Most important".'),
+        part('Who writes the briefs', 'AI writes them from the sources linked in each story. It can get things wrong, so check the source before you act on one. Nothing here is investment advice.'),
+        part('Credit', 'Every story names its sources and links to them. Their articles belong to them. Story coverage is counted with open data from the GDELT Project.'),
+        part('Your privacy', "Quanta has no accounts, ads or tracking, and it doesn't collect anything about you. It saves the latest edition on your phone so you can read offline. Removing the app deletes it.", "GitHub hosts the page and logs visitors' internet addresses for security. Links open other companies' sites, which have their own rules."),
+        el('a', { class: 'pill s4 tinted', href: '#/news' }, 'Back to the news'))),
+    ];
+  }
+  const aboutLink = () => el('a', { class: 'about-link', href: '#/about' }, 'About and privacy');
+
   function route() {
     const [, page, id] = location.hash.split('/');
-    return { page: ['news', 'story', 'ahead', 'banks'].includes(page) ? page : 'news', id };
+    return { page: ['news', 'story', 'ahead', 'banks', 'about'].includes(page) ? page : 'news', id };
   }
   function draw(focusId) {
     if (!data) return;
@@ -162,7 +176,7 @@
     const moved = tab !== lastRoute || jump;
     if (jump) { filter = 'All'; history.replaceState(null, '', '#/news'); }
     tabs.forEach((t) => (t.hash === '#/' + tab ? t.setAttribute('aria-current', 'page') : t.removeAttribute('aria-current')));
-    screen.replaceChildren(...{ news, ahead, banks }[tab]().filter(Boolean));
+    screen.replaceChildren(...{ news, ahead, banks, about }[tab]().filter(Boolean));
     if (moved) {
       if (lastRoute !== null) screen.focus({ preventScroll: true });
       lastRoute = tab;
@@ -205,7 +219,7 @@
     }
   });
   tabs.forEach((t) => t.addEventListener('click', (e) => {
-    if (t.hasAttribute('aria-current')) { e.preventDefault(); window.scrollTo({ top: 0, behavior: 'smooth' }); load(); }
+    if (t.hasAttribute('aria-current')) { e.preventDefault(); window.scrollTo({ top: 0, behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' }); load(); }
   }));
   if ('scrollRestoration' in history) history.scrollRestoration = 'manual';
   if ('serviceWorker' in navigator) navigator.serviceWorker.register('sw.js').catch((e) => console.error(e));

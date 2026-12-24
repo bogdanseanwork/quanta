@@ -1,17 +1,45 @@
-/* The "Color" finish. Every color and texture lives here, so another finish
-   (glass, for example) is a new file with the same names and no layout changes. */
+/* The "Color" finish. A finish is this one file: copy it, change the values,
+   point the <link id="finish"> in index.html at the copy, and nothing else changes.
+   Colors, textures, shadows and blur all live here; layout.css has none. */
 :root {
+  /* page */
   --page: #2B2A33;
   --on-page: #ffffff;
+  --filter: #45434F;
+  --on-filter: #ffffff;
+  --filter-on: #ffffff;
+  --on-filter-on: #24232B;
+  --quiet: #45434F;
+  --on-quiet: #ffffff;
+  /* the four story blocks, and the text color on each */
+  --s1: radial-gradient(circle, #F1C0D1 2.4px, transparent 3px) 0 0 / 18px 18px, #EDB4C8;
+  --s1-ink: #24232B;
+  --s2: repeating-linear-gradient(135deg, #F1C49B 0 10px, transparent 10px 24px), #EDB98B;
+  --s2-ink: #24232B;
+  --s3: repeating-radial-gradient(circle at 100% 0%, #B5D7E7 0 9px, transparent 9px 26px), #A9CFE2;
+  --s3-ink: #24232B;
+  --s4: #EFDD9A;
+  --s4-ink: #24232B;
+  --block-shadow: none;
+  --block-blur: none;
+  /* how far each block tucks under the next, and the gap around it (0 and 10px for floating cards) */
+  --tuck: 36px;
+  --float: 0px;
+  /* reading panels and "Other stories" */
+  --card: #FAF6EF;
+  --on-card: #24232B;
+  --card-line: #E3DCD1;
+  --card-shadow: none;
+  /* number bubbles */
+  --bubble: #24232B;
+  --on-bubble: #ffffff;
+  --bubble-shadow: none;
+  /* dark footers and the tab bar */
   --deep: #24232B;
   --on-deep: #ffffff;
-  --quiet: #45434F;
-  --ink: #24232B;
+  --deep-accent: #EFDD9A;
+  --bar: #24232B;
+  --on-bar: #ffffff;
   --selected: #EFDD9A;
-  --card: #FAF6EF;
-  --card-line: #E3DCD1;
-  --s1: radial-gradient(circle, #F1C0D1 2.4px, transparent 3px) 0 0 / 18px 18px, #EDB4C8;
-  --s2: repeating-linear-gradient(135deg, #F1C49B 0 10px, transparent 10px 24px), #EDB98B;
-  --s3: repeating-radial-gradient(circle at 100% 0%, #B5D7E7 0 9px, transparent 9px 26px), #A9CFE2;
-  --s4: #EFDD9A;
+  --on-selected: #24232B;
 }
