@@ -4,6 +4,7 @@
   const tabs = [...document.querySelectorAll('#tabs a')];
   const NY = 'America/New_York';
   const KINDS = ['All', 'Markets', 'Companies', 'World'];
+  const LOOK = { Markets: 's1', World: 's2', Companies: 's3' }; // one color per topic
   const REFRESH_AFTER = 5 * 60 * 1000;
 
   let data = null;
@@ -118,7 +119,7 @@
       offlineNotice(),
       changes(),
       el('div', { class: 'filters', role: 'group', 'aria-label': 'Show' }, KINDS.map((k) =>
-        el('button', { type: 'button', id: 'f-' + k, 'aria-pressed': String(k === filter), click: () => { filter = k; draw('f-' + k); } }, k))),
+        el('button', { type: 'button', id: 'f-' + k, class: LOOK[k], 'aria-pressed': String(k === filter), click: () => { filter = k; draw('f-' + k); } }, LOOK[k] && el('span', { class: 'dot', 'aria-hidden': 'true' }), k))),
       el('h2', { class: 'label' }, 'Most important'),
       el('div', { class: 'stack' },
         stories.map(storyRow),
@@ -126,7 +127,7 @@
         el('section', { class: 'block paper others' },
           el('h2', {}, 'Other stories'),
           others.length ? el('ul', {}, others.map((o) => el('li', {}, outside(o.url, null,
-            el('span', { class: 'grow' }, el('span', { class: 'title' }, o.headline), el('span', { class: 'meta' }, `${o.kind}, news from ${o.source}`)), arrow())))) : el('p', {}, 'No others here.')),
+            el('span', { class: 'grow' }, el('span', { class: 'title' }, o.headline), el('span', { class: 'meta ' + LOOK[o.kind] }, el('span', { class: 'dot', 'aria-hidden': 'true' }), `${o.kind}, news from ${o.source}`)), arrow())))) : el('p', {}, 'No others here.')),
         caughtUp(),
         el('p', { class: 'fine' }, (data.edition.writer === 'backup' ? 'The backup AI wrote this edition. ' : '') + 'AI writes the briefs from the linked sources, so check the source before you act on one. Not investment advice. ', aboutLink())),
     ];
@@ -142,7 +143,7 @@
     if (!seen.prev) return null;
     const fresh = data.stories.filter((s) => news4you(s) === 'New');
     const moved = data.stories.filter((s) => news4you(s) === 'Updated');
-    const line = (s, tag, text) => el('li', {}, el('button', { type: 'button', click: () => goTo(s) }, el('span', { class: 'tag' }, tag), el('span', { class: 'grow' }, text), next()));
+    const line = (s, tag, text) => el('li', { class: LOOK[s.kind] }, el('button', { type: 'button', click: () => goTo(s) }, el('span', { class: 'tag' }, tag), el('span', { class: 'grow' }, text), next()));
     const all = fresh.length && fresh.length === data.stories.length;
     return el('section', { class: 'block paper changes' },
       el('h2', {}, 'What changed'),
@@ -158,7 +159,7 @@
         el('h2', {}, `${count(left.length, 'story', 'stories')} to go`),
         el('button', { type: 'button', class: 'pill', click: () => goTo(left[0]) }, el('span', {}, 'Next: ' + left[0].headline), next()));
     }
-    return el('section', { class: 'block s1 caught done' },
+    return el('section', { class: 'block s3 caught done' },
       el('span', { class: 'bubble', 'aria-hidden': 'true' }, tick()),
       el('div', { class: 'grow' }, el('h2', {}, "You're caught up"), el('p', {}, `Next edition ${nextEdition()}, New York time.`)));
   }
@@ -182,7 +183,7 @@
       if (open && box.top < 0) window.scrollBy({ top: box.top - 60 });
       else if (!open && box.bottom > room) window.scrollBy({ top: Math.min(box.bottom - room, box.top - 60), behavior: smooth() });
     };
-    return el('section', { class: `block story r${Math.min(s.n || 3, 5)} s${((s.n || 2) - 1) % 4 + 1}`, id: 's-' + s.id },
+    return el('section', { class: `block story r${Math.min(s.n || 3, 5)} ${LOOK[s.kind]}`, id: 's-' + s.id },
       el('div', { class: 'head' },
         s.n && el('span', { class: 'bubble', 'aria-hidden': 'true' }, String(s.n)),
         el('div', { class: 'grow' },
@@ -278,7 +279,7 @@
             el('h2', {}, d.day, el('span', {}, d.date)),
             el('div', { class: 'grow' }, d.events.map((e) => el('div', {}, el('h3', {}, e.title), el('p', {}, el('strong', {}, e.time), ' ' + e.line), eventLinks(e)))))
           : el('p', { class: 'block quiet' }, d.quiet))),
-        el('section', { class: 'block deep later' },
+        el('section', { class: 'block s4 later' },
           el('h2', {}, 'Big dates after that'),
           later.length ? el('ul', {}, later.map((e) => el('li', {}, el('span', {}, e.date), el('span', {}, e.title + (e.time ? ', ' + e.time : ''))))) : el('p', {}, 'None listed yet.'),
           el('p', { class: 'small' }, `Dates checked ${short(a.checked)}. They can change. `, aboutLink()))),
