@@ -4,7 +4,6 @@
   const tabs = [...document.querySelectorAll('#tabs a')];
   const NY = 'America/New_York';
   const KINDS = ['All', 'Markets', 'Companies', 'World'];
-  const LOOK = { Markets: 's1', World: 's2', Companies: 's3' }; // one color per topic
   const REFRESH_AFTER = 5 * 60 * 1000;
 
   let data = null;
@@ -119,7 +118,7 @@
       offlineNotice(),
       changes(),
       el('div', { class: 'filters', role: 'group', 'aria-label': 'Show' }, KINDS.map((k) =>
-        el('button', { type: 'button', id: 'f-' + k, class: LOOK[k], 'aria-pressed': String(k === filter), click: () => { filter = k; draw('f-' + k); } }, LOOK[k] && el('span', { class: 'dot', 'aria-hidden': 'true' }), k))),
+        el('button', { type: 'button', id: 'f-' + k, 'aria-pressed': String(k === filter), click: () => { filter = k; draw('f-' + k); } }, k))),
       el('h2', { class: 'label' }, 'Most important'),
       el('div', { class: 'stack' },
         stories.map(storyRow),
@@ -127,11 +126,12 @@
         el('section', { class: 'block paper others' },
           el('h2', {}, 'Other stories'),
           others.length ? el('ul', {}, others.map((o) => el('li', {}, outside(o.url, null,
-            el('span', { class: 'grow' }, el('span', { class: 'title' }, o.headline), el('span', { class: 'meta ' + LOOK[o.kind] }, el('span', { class: 'dot', 'aria-hidden': 'true' }), `${o.kind}, news from ${o.source}`)), arrow())))) : el('p', {}, 'No others here.')),
+            el('span', { class: 'grow' }, el('span', { class: 'title' }, o.headline), el('span', { class: 'meta' }, `${o.kind}, news from ${o.source}`)), arrow())))) : el('p', {}, 'No others here.')),
         caughtUp(),
         el('p', { class: 'fine' }, (data.edition.writer === 'backup' ? 'The backup AI wrote this edition. ' : '') + 'AI writes the briefs from the linked sources, so check the source before you act on one. Not investment advice. ', aboutLink())),
     ];
   }
+  const shade = (i) => ['s1', 's2', 's3'][Math.min(i, 2)]; // the first block is the strongest shade
   const count = (n, one, many) => `${n} ${n === 1 ? one : many}`;
   function goTo(s) {
     filter = 'All';
@@ -143,7 +143,7 @@
     if (!seen.prev) return null;
     const fresh = data.stories.filter((s) => news4you(s) === 'New');
     const moved = data.stories.filter((s) => news4you(s) === 'Updated');
-    const line = (s, tag, text) => el('li', { class: LOOK[s.kind] }, el('button', { type: 'button', click: () => goTo(s) }, el('span', { class: 'tag' }, tag), el('span', { class: 'grow' }, text), next()));
+    const line = (s, tag, text) => el('li', {}, el('button', { type: 'button', click: () => goTo(s) }, el('span', { class: 'tag' }, tag), el('span', { class: 'grow' }, text), next()));
     const all = fresh.length && fresh.length === data.stories.length;
     return el('section', { class: 'block paper changes' },
       el('h2', {}, 'What changed'),
@@ -159,7 +159,7 @@
         el('h2', {}, `${count(left.length, 'story', 'stories')} to go`),
         el('button', { type: 'button', class: 'pill', click: () => goTo(left[0]) }, el('span', {}, 'Next: ' + left[0].headline), next()));
     }
-    return el('section', { class: 'block s3 caught done' },
+    return el('section', { class: 'block s1 caught done' },
       el('span', { class: 'bubble', 'aria-hidden': 'true' }, tick()),
       el('div', { class: 'grow' }, el('h2', {}, "You're caught up"), el('p', {}, `Next edition ${nextEdition()}, New York time.`)));
   }
@@ -183,7 +183,7 @@
       if (open && box.top < 0) window.scrollBy({ top: box.top - 60 });
       else if (!open && box.bottom > room) window.scrollBy({ top: Math.min(box.bottom - room, box.top - 60), behavior: smooth() });
     };
-    return el('section', { class: `block story r${Math.min(s.n || 3, 5)} ${LOOK[s.kind]}`, id: 's-' + s.id },
+    return el('section', { class: `block story r${Math.min(s.n || 3, 5)} ${shade((s.n || 1) - 1)}`, id: 's-' + s.id },
       el('div', { class: 'head' },
         s.n && el('span', { class: 'bubble', 'aria-hidden': 'true' }, String(s.n)),
         el('div', { class: 'grow' },
@@ -272,8 +272,8 @@
       offlineNotice(),
       el('div', { class: 'stack' },
         !days.length && el('p', { class: 'block quiet' }, 'Nothing big planned in the days we have checked.'),
-        days.map((d) => (d.events.length
-          ? el('section', { class: `block day ${LOOK[d.events[0].kind] || 's1'}`, id: 'd-' + d.from },
+        days.map((d, i) => (d.events.length
+          ? el('section', { class: `block day ${shade(i)}`, id: 'd-' + d.from },
             el('h2', {}, d.day, el('span', {}, d.date)),
             el('div', { class: 'grow' }, d.events.map((e) => el('div', {}, el('h3', {}, e.title), el('p', {}, el('strong', {}, e.time), ' ' + e.line), eventLinks(e)))))
           : el('p', { class: 'block quiet' }, d.quiet))),
@@ -288,9 +288,9 @@
     return [
       el('header', { class: 'top long' }, el('p', {}, 'Their latest views, in 30 seconds each'), el('h1', {}, 'What banks and funds think')),
       offlineNotice(),
-      el('div', { class: 'stack' }, data.banks.map((b) => {
+      el('div', { class: 'stack' }, data.banks.map((b, i) => {
         const n = data.stories.findIndex((s) => s.id === b.story) + 1;
-        return el('section', { class: `block bank ${LOOK[data.stories[n - 1]?.kind] || 's1'}`, id: 'b-' + b.id },
+        return el('section', { class: `block bank ${shade(i)}`, id: 'b-' + b.id },
           el('div', { class: 'head' },
             el('span', { class: 'bubble', 'aria-hidden': 'true' }, b.firm[0]),
             el('div', { class: 'grow' }, el('p', { class: 'firm' }, `${b.firm}, ${plainDay(b.date, { month: 'long', day: 'numeric' })}`), el('h2', { class: 'title' }, b.headline))),

@@ -1,0 +1,129 @@
+/* The "Gold and glass" finish. Light: white and cream glass over one soft green, thin gold lines.
+   Dark: matte charcoal, brushed metal and gold. No color per topic, no red, no navy (Sean, Dec 24, 2026).
+   s1 to s3 are shades of the one accent, strongest first (lead story, second, the rest); s4 is for quiet lists.
+   The phone's light or dark setting picks one. A finish is one file: copy this, change the values,
+   and point the <link id="finish"> in index.html and SHELL in sw.js at the copy.
+   Every color, texture, shadow and blur lives here; layout.css has none.
+   --status and the top of --hero stay dark enough for the iPhone's white clock. */
+:root {
+  --page: #F7F5EF;
+  --on-page: #1B2A24;
+  --backdrop: radial-gradient(circle at 0 22%, #B4D9C8 0, transparent 38%), radial-gradient(circle at 104% 48%, #C3E0D3 0, transparent 40%), radial-gradient(circle at 12% 84%, #BCDCCD 0, transparent 38%), linear-gradient(180deg, #FBFAF6, #F4F1E8);
+  --status: #5A937D;
+  --hero: linear-gradient(180deg, #568F79 0, #5C957F calc(var(--safe-top) - 10px), rgba(255, 255, 255, .5) calc(var(--safe-top) + 14px), rgba(255, 255, 255, .62) 100%);
+  --on-hero: #1B2A24;
+  --hero-shadow: inset 0 -1.5px 0 #B08D57, 0 10px 28px rgba(60, 110, 90, .12);
+  --hero-pill: rgba(62, 122, 102, .16);
+  --filter: rgba(255, 255, 255, .7);
+  --on-filter: #1B2A24;
+  --filter-on: linear-gradient(180deg, #437D68, #356B58);
+  --on-filter-on: #ffffff;
+  --quiet: rgba(255, 255, 255, .5);
+  --on-quiet: #1B2A24;
+  --s1: linear-gradient(140deg, rgba(150, 200, 178, .76), rgba(200, 228, 215, .5));
+  --s1-ink: #1B2A24;
+  --s2: linear-gradient(140deg, rgba(190, 221, 207, .7), rgba(226, 241, 234, .46));
+  --s2-ink: #1B2A24;
+  --s3: linear-gradient(140deg, rgba(228, 241, 235, .72), rgba(255, 255, 255, .46));
+  --s3-ink: #1B2A24;
+  --s4: linear-gradient(140deg, rgba(247, 242, 228, .85), rgba(255, 255, 255, .5));
+  --s4-ink: #1B2A24;
+  --s1-strong: linear-gradient(180deg, #437D68, #356B58);
+  --s2-strong: linear-gradient(180deg, #437D68, #356B58);
+  --s3-strong: linear-gradient(180deg, #437D68, #356B58);
+  --s4-strong: linear-gradient(180deg, #437D68, #356B58);
+  --s1-soft: #E3EFE9;
+  --s2-soft: #E3EFE9;
+  --s3-soft: #E3EFE9;
+  --s4-soft: #E3EFE9;
+  --topic-bubble: radial-gradient(circle at 32% 24%, #ffffff 0, #EAF3EE 70%);
+  --topic-tag: #B08D57;
+  --block-shadow: inset 0 0 0 1px rgba(255, 255, 255, .75), inset 1px 2px 2px #ffffff, inset -1px -2px 4px rgba(255, 255, 255, .5), 0 10px 28px rgba(60, 110, 90, .14);
+  --block-blur: blur(22px) saturate(1.5);
+  --card: rgba(255, 255, 255, .8);
+  --on-card: #1B2A24;
+  --card-line: #DCE6E0;
+  --card-shadow: none;
+  --bubble: #EAF3EE;
+  --on-bubble: #23503F;
+  --bubble-shadow: 0 0 0 1.5px #B08D57, 0 5px 12px rgba(60, 110, 90, .22);
+  --mark: #E3EFE9;
+  --on-mark: #23503F;
+  --mark-edge: rgba(255, 255, 255, .9);
+  --tag: #B08D57;
+  --on-tag: #141A17;
+  --link: #23503F;
+  --button: linear-gradient(180deg, #437D68, #356B58);
+  --on-button: #ffffff;
+  --button-shadow: inset 0 1px 1px rgba(255, 255, 255, .55), 0 4px 12px rgba(60, 110, 90, .24);
+  --soft: #E3EFE9;
+  --on-soft: #1B2A24;
+  --bar: rgba(255, 255, 255, .72);
+  --on-bar: #465750;
+  --bar-shadow: inset 0 0 0 1px rgba(255, 255, 255, .75), inset 1px 2px 2px #ffffff, inset -1px -2px 4px rgba(255, 255, 255, .5), 0 10px 28px rgba(60, 110, 90, .14);
+  --bar-blur: blur(26px) saturate(1.6);
+  --selected: linear-gradient(140deg, #CBE4D8, #E0F0E8);
+  --on-selected: #1D4636;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --page: #111214;
+    --on-page: #F2F3F5;
+    --backdrop: radial-gradient(circle at 100% 0, #29241B 0, transparent 46%), #111214;
+    --status: #1A1C20;
+    --hero: repeating-linear-gradient(0deg, rgba(255, 255, 255, .025) 0 1px, transparent 1px 3px), linear-gradient(112deg, #1C1E23 0%, #2C3037 40%, #1C1E23 72%, #2C3037 100%);
+    --on-hero: #ffffff;
+    --hero-shadow: inset 0 -2px 0 #C9A86A;
+    --hero-pill: rgba(255, 255, 255, .1);
+    --filter: #22252B;
+    --on-filter: #F2F3F5;
+    --filter-on: repeating-linear-gradient(0deg, rgba(255, 255, 255, .12) 0 1px, transparent 1px 3px), linear-gradient(112deg, #C09D5E 0%, #DCC08A 38%, #C09D5E 70%, #DCC08A 100%);
+    --on-filter-on: #111214;
+    --quiet: #1A1C20;
+    --on-quiet: #F2F3F5;
+    --s1: repeating-linear-gradient(0deg, rgba(255, 255, 255, .028) 0 1px, transparent 1px 3px), linear-gradient(112deg, #4A3E2A 0%, #6B5936 40%, #4A3E2A 72%, #6B5936 100%);
+    --s1-ink: #F7F8F9;
+    --s2: repeating-linear-gradient(0deg, rgba(255, 255, 255, .028) 0 1px, transparent 1px 3px), linear-gradient(112deg, #352F25 0%, #4B4231 40%, #352F25 72%, #4B4231 100%);
+    --s2-ink: #F7F8F9;
+    --s3: repeating-linear-gradient(0deg, rgba(255, 255, 255, .028) 0 1px, transparent 1px 3px), linear-gradient(112deg, #24272C 0%, #343940 40%, #24272C 72%, #343940 100%);
+    --s3-ink: #F7F8F9;
+    --s4: repeating-linear-gradient(0deg, rgba(255, 255, 255, .028) 0 1px, transparent 1px 3px), linear-gradient(112deg, #24272C 0%, #343940 40%, #24272C 72%, #343940 100%);
+    --s4-ink: #F7F8F9;
+    --s1-strong: repeating-linear-gradient(0deg, rgba(255, 255, 255, .12) 0 1px, transparent 1px 3px), linear-gradient(112deg, #C09D5E 0%, #DCC08A 38%, #C09D5E 70%, #DCC08A 100%);
+    --s2-strong: repeating-linear-gradient(0deg, rgba(255, 255, 255, .12) 0 1px, transparent 1px 3px), linear-gradient(112deg, #CDB88F 0%, #E9DBBE 38%, #CDB88F 70%, #E9DBBE 100%);
+    --s3-strong: repeating-linear-gradient(0deg, rgba(255, 255, 255, .12) 0 1px, transparent 1px 3px), linear-gradient(112deg, #B9BEC5 0%, #E6E9ED 38%, #B9BEC5 70%, #E6E9ED 100%);
+    --s4-strong: repeating-linear-gradient(0deg, rgba(255, 255, 255, .12) 0 1px, transparent 1px 3px), linear-gradient(112deg, #B9BEC5 0%, #E6E9ED 38%, #B9BEC5 70%, #E6E9ED 100%);
+    --s1-soft: #39342A;
+    --s2-soft: #34312B;
+    --s3-soft: #30343B;
+    --s4-soft: #30343B;
+    --topic-button: repeating-linear-gradient(0deg, rgba(255, 255, 255, .12) 0 1px, transparent 1px 3px), linear-gradient(112deg, #C09D5E 0%, #DCC08A 38%, #C09D5E 70%, #DCC08A 100%);
+    --topic-tag: #C9A86A;
+    --block-shadow: inset 0 0 0 1px rgba(255, 255, 255, .09), inset 0 1px 0 rgba(255, 255, 255, .1);
+    --block-blur: none;
+    --card: #1A1C20;
+    --on-card: #F2F3F5;
+    --card-line: #34373E;
+    --card-shadow: inset 0 0 0 1px rgba(255, 255, 255, .07);
+    --bubble: repeating-linear-gradient(0deg, rgba(255, 255, 255, .12) 0 1px, transparent 1px 3px), linear-gradient(112deg, #B9BEC5 0%, #E6E9ED 38%, #B9BEC5 70%, #E6E9ED 100%);
+    --on-bubble: #111214;
+    --bubble-shadow: inset 0 1px 1px rgba(255, 255, 255, .8), 0 2px 6px rgba(0, 0, 0, .45);
+    --mark: #30343B;
+    --on-mark: #F2F3F5;
+    --mark-edge: #111214;
+    --tag: #C9A86A;
+    --on-tag: #111214;
+    --link: #E3C88F;
+    --button: repeating-linear-gradient(0deg, rgba(255, 255, 255, .12) 0 1px, transparent 1px 3px), linear-gradient(112deg, #C09D5E 0%, #DCC08A 38%, #C09D5E 70%, #DCC08A 100%);
+    --on-button: #111214;
+    --button-shadow: inset 0 1px 0 rgba(255, 255, 255, .4);
+    --soft: #2B2F36;
+    --on-soft: #F2F3F5;
+    --bar: #22252B;
+    --on-bar: #A9AFB8;
+    --bar-shadow: inset 0 0 0 1px rgba(255, 255, 255, .09), inset 0 1px 0 rgba(255, 255, 255, .1), 0 -10px 24px rgba(17, 18, 20, .7);
+    --bar-blur: none;
+    --selected: repeating-linear-gradient(0deg, rgba(255, 255, 255, .12) 0 1px, transparent 1px 3px), linear-gradient(112deg, #C09D5E 0%, #DCC08A 38%, #C09D5E 70%, #DCC08A 100%);
+    --on-selected: #111214;
+  }
+}
