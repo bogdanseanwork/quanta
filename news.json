@@ -2,108 +2,84 @@
  "schema": 1,
  "edition": {
   "date": "2026-12-24",
-  "generated_at": "2026-12-24T06:27:12-05:00"
+  "generated_at": "2026-12-24T13:38:09-05:00"
  },
  "stories": [
   {
-   "id": "1224-oil",
-   "kind": "World",
-   "score": 83,
-   "headline": "Iran says tankers hit mines as oil dips again",
-   "what_is_it": "Iran said at least four oil tankers hit sea mines and caught fire while trying to cross the Strait of Hormuz on Wednesday, December 23. The claim has not been independently confirmed.",
-   "what_it_means": "Oil prices still fell for a second straight session early Thursday, after President Trump ruled out immediate military action against Iran.",
-   "why_it_matters": "Attacks on tankers in the Gulf could disrupt oil supplies, which would move energy prices and may feed into inflation that markets are already watching.",
-   "full_report": [
-    "Iran's account was reported by Al Jazeera. It came alongside other violence in the region. An Iraqi security official told Al Jazeera that drones attacked three tankers near the port of Basra, and a Saudi-led coalition said it shot down four drones launched by the Houthis, a Yemeni armed group, toward the Riyadh area.",
-    "On Wednesday, Brent, a global oil benchmark, settled 3.5% lower at $90.65 a barrel, and the main US benchmark fell 3.6% to $81.29. The drop ended a five-day climb of about 13% in Brent. Trump's comment came after talks with Israel's new prime minister, Gadi Eisenkot.",
-    "The number of ships is not settled. A Bloomberg report on Rigzone said Iran claimed three more tankers caught fire near the strait on Wednesday, while Al Jazeera reported at least four. Separate government data showed US crude stockpiles rose for the sixth time in seven weeks, which pulls against worries about tight supply.",
-    "US stock markets close early Thursday and are shut Friday for Christmas. Watch for any confirmation of damage to ships and for any change in Trump's stance on Iran."
-   ],
-   "credit": "News from Al Jazeera, Yahoo Finance and Bloomberg, on Rigzone",
-   "links": [
-    {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/liveblog/2026/12/24/iran-war-live-houthi-drones-target-riyadh-four-tankers-ablaze-in-hormuz"
-    },
-    {
-     "name": "Bloomberg, on Rigzone",
-     "url": "https://www.rigzone.com/news/wire/oil_falls_as_trump_eases_iran_strike_fears-23-dec-2026-185394-article/"
-    },
-    {
-     "name": "Yahoo Finance",
-     "url": "https://finance.yahoo.com/markets/world-indices/articles/european-shares-gain-us-china-083239958.html"
-    },
-    {
-     "name": "Yahoo Finance: premarket",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/us-stock-futures-edge-higher-104241217.html"
-    }
-   ]
-  },
-  {
    "id": "1224-chips",
    "kind": "Markets",
-   "score": 75,
-   "headline": "China weighs rare earth curbs as trade truce extends",
-   "what_is_it": "The United States and China agreed Wednesday, December 23, to extend their trade truce to July 10, 2027. China is also weighing new limits, possibly a ban, on exports of rare earths, materials used in advanced technology, Reuters reported, citing two people.",
-   "what_it_means": "The threat answers a US bill restricting chip sales to China, which President Trump has not said he will sign.",
-   "why_it_matters": "China made 91% of the world's refined rare earths used in magnets in 2024, so new curbs could hit technology companies.",
+   "score": 74,
+   "headline": "Trump says he will sign China chip export bill",
+   "what_is_it": "President Trump told NBC News on Thursday, December 24, that he will sign a bill tightening limits on sales of advanced chips and chipmaking equipment to China, Reuters reported.",
+   "what_it_means": "The bill, passed unanimously by Congress, would also require companies to track chips to prevent smuggling.",
+   "why_it_matters": "China has weighed new limits on exports of rare earths, materials used in advanced technology, which could hurt tech companies if it follows through.",
    "full_report": [
-    "Treasury Secretary Scott Bessent and Trade Representative Jamieson Greer announced the truce extension, which had been due to expire on January 10. The chip bill passed the Senate unanimously and then the House 331 to 0 on Monday, December 21. It would limit sales of advanced AI chips and chipmaking equipment to China.",
-    "China's Commerce Ministry threatened countermeasures on Tuesday without saying what they would be. Reuters reported Beijing is also considering applying controls to foreign chipmaking equipment that contains Chinese rare earths. A related Chinese suspension of earlier curbs expires January 10, and talks to extend it are continuing.",
-    "Nothing is decided. Reuters could not determine whether China will carry out any of these steps. Trump told the Wall Street Journal the bill could push chip stocks down sharply, and he has warned of a large trade war. Dutch and Japanese leaders have also raised concerns about the bill.",
-    "Early Thursday, shares of US rare earth miners fell back after jumping on Wednesday, with MP Materials down 5.2% and USA Rare Earth down 8.4% before the market opened. The next thing to watch is whether Trump signs or vetoes the bill."
+    "Trump's comment ended days of doubt. \"I think it's a bill that can cause lots of problems, but I'm going to sign it,\" he told NBC, according to Reuters. The Wall Street Journal had reported that he warned on Tuesday it would likely cause a large trade war.",
+    "The bill gives Congress more power over exports of advanced chips and tightens limits on equipment that US allies, including the Netherlands and Japan, sell to China. Reuters said companies that could be affected include Nvidia, AMD, Broadcom and ASML. China's Commerce Ministry has said the law seriously violates the sovereignty of other countries.",
+    "The dispute sits beside a calmer move on tariffs. On Wednesday, the two countries agreed to extend their trade truce by six months, to July 10, 2027. A senior US official said the extension does not cover export controls, so the chip limits are a separate fight.",
+    "Reuters reported on Wednesday, citing two people, that China was considering broad rare earth curbs, possibly including a ban, but could not tell whether it had decided to act. China made 91% of the world's refined rare earths used in magnets in 2024. A related suspension of earlier Chinese curbs expires on January 10."
    ],
-   "credit": "News from Yahoo Finance, Reuters and The Independent",
+   "credit": "News from Reuters and International Business Times, on Yahoo",
    "links": [
     {
-     "name": "Yahoo Finance: truce",
-     "url": "https://finance.yahoo.com/economy/policy/article/us-china-agree-to-extend-trade-truce-for-another-6-months-treasury-sec-bessent-says-215039753.html"
+     "name": "Reuters, on Yahoo",
+     "url": "https://www.yahoo.com/news/articles/trump-sign-chip-export-controls-175733438.html"
+    },
+    {
+     "name": "IBT, on Yahoo Finance",
+     "url": "https://finance.yahoo.com/economy/policy/articles/trump-extends-china-trade-truce-155912491.html"
     },
     {
      "name": "Reuters, on Yahoo Finance",
      "url": "https://finance.yahoo.com/energy/articles/exclusive-china-weighs-broader-rare-083943847.html"
-    },
-    {
-     "name": "The Independent, on Yahoo",
-     "url": "https://www.yahoo.com/news/politics/articles/trump-fires-off-2-am-142625628.html"
-    },
-    {
-     "name": "Yahoo Finance: premarket",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/us-stock-futures-edge-higher-104241217.html"
-    },
-    {
-     "name": "Forbes, on Yahoo Finance",
-     "url": "https://ca.finance.yahoo.com/news/china-reportedly-weighs-rare-earth-104557064.html"
     }
    ]
   },
   {
-   "id": "1223-inflation",
-   "kind": "Markets",
-   "score": 72,
-   "headline": "US core inflation hits 3.4% as growth holds strong",
-   "what_is_it": "The Bureau of Economic Analysis reported on Wednesday, December 23, that prices in November were 3.8% higher than a year earlier, based on the PCE index, a measure of what consumers pay.",
-   "what_it_means": "Core inflation, which leaves out food and energy, was 3.4%, and a separate report showed the economy grew at a 4.3% annual rate from July through September.",
-   "why_it_matters": "The Federal Reserve closely watches this inflation gauge, and traders see a January interest rate increase as likely, which could raise borrowing costs.",
+   "id": "1224-oil",
+   "kind": "World",
+   "score": 73,
+   "headline": "Tanker attacks off Oman leave two crew missing",
+   "what_is_it": "Tankers were attacked off Oman on Thursday, December 24, and India said at least two Indian crew members were missing and three were injured on one of them.",
+   "what_it_means": "Oil was little changed as of 7:04 a.m. New York time, with Brent, a global benchmark, at $90.59 a barrel after falling more than 3% Wednesday.",
+   "why_it_matters": "More attacks on shipping near the Strait of Hormuz could disrupt oil supplies and push energy prices higher.",
    "full_report": [
-    "From October to November, overall prices rose 0.1% and core prices 0.2%. Economists had expected no monthly change overall and a 0.2% core rise, and yearly readings of 3.7% overall and 3.3% core, so both yearly figures came in higher. Consumer spending rose 0.4% for the month, or 0.3% after adjusting for inflation, and personal income rose 0.3%.",
-    "The bureau also said gross domestic product, the total value of goods and services produced, grew faster in the third quarter than the 2.2% annual rate of the second. Investment, consumer spending and government spending drove the gain.",
-    "The growth figure was unchanged from the previous estimate, but the details shifted. Investment and exports were revised up, while consumer spending was revised down. A related measure of private demand, covering consumer spending and business and housing investment, was lowered by 0.3 points to 5.5%.",
-    "Traders put the chance of a Fed rate increase next month at 82.7%, according to CME Group's FedWatch tool, as cited Wednesday. The next inflation and spending report, along with the first estimate of fourth-quarter growth, is due January 28, 2027."
+    "India's Foreign Ministry said the Nicaragua-flagged tanker Al Tarf, with 13 Indian crew, came under attack near Oman. At least eight were rescued, and the injured were taken to Omani hospitals. A British agency that monitors shipping reported two attacks on or near tankers off Oman, one causing multiple casualties.",
+    "Separately, Iranian military officials said at least three tankers struck sea mines in the Strait of Hormuz on routes Iran had not approved. Iran has stepped up attacks on such ships, saying this enforces its authority over the strait and counters a US blockade of its ports.",
+    "Iran says normal shipping will not return until the United States meets its conditions to end the war. Oil traders had taken some comfort from President Trump, who said on Tuesday that he had no immediate plan for new action against Iran. US crude stockpiles also rose last week, when analysts had expected a drop.",
+    "Elsewhere in the region, the Houthis, a Yemeni armed group, claimed attacks on Saudi sites. Oil markets are shut Friday for Christmas. Watch for news of the missing crew and any further attacks on ships when trading resumes."
    ],
-   "credit": "News from the Bureau of Economic Analysis and Yahoo Finance",
+   "credit": "News from Al Jazeera and Reuters, on Yahoo Finance",
    "links": [
     {
-     "name": "BEA: income and spending",
-     "url": "https://www.bea.gov/news/2026/personal-income-and-outlays-november-2026"
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/24/two-indian-crew-missing-after-tankers-struck-off-oman-coast"
     },
     {
-     "name": "BEA: GDP",
-     "url": "https://www.bea.gov/sites/default/files/2026-12/gdp3q26-3rd.pdf"
-    },
+     "name": "Reuters, on Yahoo Finance",
+     "url": "https://finance.yahoo.com/energy/articles/oil-steadies-trump-eases-iran-121026766.html"
+    }
+   ]
+  },
+  {
+   "id": "1224-close",
+   "kind": "Markets",
+   "score": 70,
+   "headline": "Stocks rise in short Christmas Eve session",
+   "what_is_it": "US stocks closed higher on Thursday, December 24, in a session that ended early at 1 p.m. New York time for Christmas Eve.",
+   "what_it_means": "The S&P 500, an index of large US companies, rose 0.71% to 7,430.93, its second straight daily gain.",
+   "why_it_matters": "It came on the first day of the Santa Claus rally period, a stretch at the turn of the year when stocks have tended to rise, though they fell in each of the last three.",
+   "full_report": [
+    "The Dow Jones Industrial Average gained 432.69 points, or 0.86%, to 50,539.15. The Nasdaq Composite, which leans toward technology companies, rose 0.63% to 25,187.15. The Russell 2000 index of smaller companies added 0.47%.",
+    "The Santa Claus rally period covers the last five trading days of one year and the first two of the next. This year it runs from December 24 through January 5, 2027. Yahoo Finance said hopes for such a rally grew, and pointed to the newly extended US and China trade truce.",
+    "Not every part of the market joined in equally. Chip stocks and the wider artificial intelligence trade were little changed around midday. Rare earth miners had fallen before the opening bell, with MP Materials down about 5%.",
+    "Stock and bond markets are closed on Friday, December 25, and trading resumes Monday, December 28. They will also be closed on January 1, and the bond market closes early on December 31."
+   ],
+   "credit": "News from Yahoo Finance",
+   "links": [
     {
      "name": "Yahoo Finance",
-     "url": "https://uk.finance.yahoo.com/news/live/stock-market-today-wednesday-december-23-dow-sp-500-nasdaq-090642629.html"
+     "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-24-dow-sp-500-nasdaq-santa-claus-rally-121804405.html"
     }
    ]
   }
@@ -111,27 +87,21 @@
  "others": [
   {
    "kind": "Companies",
-   "headline": "SpaceX says it slowed Starlink in Ukraine over drone use",
+   "headline": "Dutch court orders Meta to stop selling smart glasses",
    "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/news/2026/12/24/spacex-says-it-slowed-starlink-in-ukraine-over-unauthorized-drone-use"
+   "url": "https://www.aljazeera.com/news/2026/12/24/dutch-court-orders-meta-to-halt-sales-of-smart-glasses-over-privacy-fears"
   },
   {
    "kind": "World",
-   "headline": "Russia and Ukraine begin Christmas ceasefire after deadly strikes",
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/news/2026/12/24/russia-ukraine-begin-christmas-ceasefire-after-a-day-of-deadly-strikes"
+   "headline": "Ukraine and Russia accuse each other of breaking Christmas truce",
+   "source": "ABC News",
+   "url": "https://abcnews.com/International/ukraine-russia-allege-christmas-ceasefire-violations-truce-begins/story?id=139166162"
   },
   {
    "kind": "Companies",
-   "headline": "Imperial Brands leans toward $38.5 billion offer from Altria and Japan Tobacco",
-   "source": "Reuters, on AOL",
-   "url": "https://www.aol.com/articles/imperial-brands-consider-38-billion-070632000.html"
-  },
-  {
-   "kind": "Markets",
-   "headline": "US stock futures edge higher in thin Christmas Eve trading",
-   "source": "Yahoo Finance",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/us-stock-futures-edge-higher-104241217.html"
+   "headline": "SpaceX says it slowed Starlink in Ukraine over drone use",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/24/spacex-says-it-slowed-starlink-in-ukraine-over-unauthorized-drone-use"
   }
  ],
  "banks": [
@@ -141,7 +111,7 @@
    "date": "2026-12-14",
    "headline": "Back to favoring US stocks as AI gains spread",
    "brief": "BlackRock's research arm said on December 14 that it again favors holding more US stocks than usual. It thinks the gains from artificial intelligence are spreading from the companies that build it to the companies that use it. Estimates of what the biggest cloud and tech companies will spend through 2030 have roughly tripled in a year to nearly $6 trillion, but few S&P 500 companies report a real benefit from AI so far.",
-   "relates": "China is weighing rare earth limits that could hit chip makers, Reuters reported on Wednesday. That is a risk to the AI gains BlackRock is counting on.",
+   "relates": "Trump told NBC News on Thursday he will sign tighter chip export limits, Reuters reported. A clash with China over chips is a risk to the AI gains BlackRock is counting on.",
    "story": "1224-chips",
    "url": "https://www.blackrock.com/corporate/insights/blackrock-investment-institute/global-weekly-commentary"
   },
@@ -151,8 +121,8 @@
    "date": "2026-12-07",
    "headline": "JP Morgan expects stocks to hold up in 2027",
    "brief": "JP Morgan's research team said in an outlook dated December 7 that it remains positive on stocks and other riskier investments for 2027, despite changing financial conditions. The bank targets 8,200 for the S&P 500 index in 2027 and, as of that date, expected the Federal Reserve to raise rates to 4.5% to 4.75% by March.",
-   "relates": "The Bureau of Economic Analysis reported 3.8% yearly inflation on Wednesday, and Yahoo Finance says traders largely expect a January rate increase. That fits the bank's view.",
-   "story": "1223-inflation",
+   "relates": "The S&P 500 closed at 7,430.93 on Thursday, Yahoo Finance reported, still well below the bank's 8,200 target.",
+   "story": "1224-close",
    "url": "https://www.jpmorgan.com/insights/global-research/outlook/market-outlook"
   },
   {
@@ -161,7 +131,7 @@
    "date": "2026-11-18",
    "headline": "Oil should get cheaper through 2027",
    "brief": "Goldman Sachs said on November 18 that it expects oil prices to ease in 2027. It sees Brent, a global benchmark, averaging $88 a barrel for the year and falling to $78 by early December. Its reason is that Gulf producers have found other routes around the blocked Strait of Hormuz, so supply should outgrow demand. A new escalation with Iran that badly damages oil sites would change that.",
-   "relates": "Brent settled at $90.65 on Wednesday, a Bloomberg report on Rigzone said, still above Goldman's $88 average for 2027. Attacks on tankers are the kind of risk that could upset the forecast.",
+   "relates": "Brent was $90.59 early Thursday, a Reuters report said, still above Goldman's $88 average for 2027. Attacks on tankers are the kind of risk that could upset the forecast.",
    "story": "1224-oil",
    "url": "https://www.goldmansachs.com/insights/articles/oil-is-estimated-to-ease-in-2027-as-suppliers-adapt-to-hormuz-disruption"
   }
@@ -174,18 +144,11 @@
     "date": "Dec 24",
     "events": [
      {
-      "title": "Stocks close early",
-      "time": "1:00 PM.",
-      "line": "It's Christmas Eve, so expect a short, quiet day.",
-      "iso": "2026-12-24T13:00-05:00",
-      "source": "https://www.nyse.com/markets/hours-calendars"
-     },
-     {
       "title": "Christmas truce in Ukraine",
-      "time": "Through Dec 26.",
-      "line": "President Trump said Russia agreed to stop attacks. Does it hold?",
+      "time": "Through Dec 25.",
+      "line": "Both sides already report violations. Does it hold?",
       "iso": "2026-12-24",
-      "source": "https://www.axios.com/2026/12/14/ukraine-war-ceasefire-putin-zelensky-trump"
+      "source": "https://knpr.org/npr/2026-12-24/russia-and-ukraine-accuse-each-other-of-violating-christmas-ceasefire"
      }
     ],
     "from": "2026-12-24",
