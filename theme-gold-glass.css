@@ -8,9 +8,9 @@
 :root {
   --page: #F7F5EF;
   --on-page: #1B2A24;
-  --backdrop: radial-gradient(circle at 0 22%, #B4D9C8 0, transparent 38%), radial-gradient(circle at 104% 48%, #C3E0D3 0, transparent 40%), radial-gradient(circle at 12% 84%, #BCDCCD 0, transparent 38%), linear-gradient(180deg, #FBFAF6, #F4F1E8);
-  --status: #5A937D;
-  --hero: linear-gradient(180deg, #568F79 0, #5C957F calc(var(--safe-top) - 10px), rgba(255, 255, 255, .5) calc(var(--safe-top) + 14px), rgba(255, 255, 255, .62) 100%);
+  --backdrop: radial-gradient(circle at 0 22%, #D3E8DE 0, transparent 38%), radial-gradient(circle at 104% 48%, #DCECE4 0, transparent 40%), radial-gradient(circle at 12% 84%, #D8EAE1 0, transparent 38%), linear-gradient(180deg, #FBFAF6, #F4F1E8);
+  --status: #639A85;
+  --hero: linear-gradient(180deg, #5F9681 0, #659C87 calc(var(--safe-top) - 10px), rgba(255, 255, 255, .5) calc(var(--safe-top) + 14px), rgba(255, 255, 255, .62) 100%);
   --on-hero: #1B2A24;
   --hero-shadow: inset 0 -1.5px 0 #B08D57, 0 10px 28px rgba(60, 110, 90, .12);
   --hero-pill: rgba(62, 122, 102, .16);
@@ -20,11 +20,11 @@
   --on-filter-on: #ffffff;
   --quiet: rgba(255, 255, 255, .5);
   --on-quiet: #1B2A24;
-  --s1: linear-gradient(140deg, rgba(150, 200, 178, .76), rgba(200, 228, 215, .5));
+  --s1: linear-gradient(140deg, rgba(186, 219, 204, .68), rgba(232, 243, 237, .48));
   --s1-ink: #1B2A24;
-  --s2: linear-gradient(140deg, rgba(190, 221, 207, .7), rgba(226, 241, 234, .46));
+  --s2: linear-gradient(140deg, rgba(212, 232, 223, .64), rgba(244, 249, 246, .48));
   --s2-ink: #1B2A24;
-  --s3: linear-gradient(140deg, rgba(228, 241, 235, .72), rgba(255, 255, 255, .46));
+  --s3: linear-gradient(140deg, rgba(240, 246, 243, .7), rgba(255, 255, 255, .5));
   --s3-ink: #1B2A24;
   --s4: linear-gradient(140deg, rgba(247, 242, 228, .85), rgba(255, 255, 255, .5));
   --s4-ink: #1B2A24;
@@ -69,7 +69,7 @@
   :root {
     --page: #111214;
     --on-page: #F2F3F5;
-    --backdrop: radial-gradient(circle at 100% 0, #29241B 0, transparent 46%), #111214;
+    --backdrop: radial-gradient(circle at 100% 0, #212226 0, transparent 46%), #111214;
     --status: #1A1C20;
     --hero: repeating-linear-gradient(0deg, rgba(255, 255, 255, .025) 0 1px, transparent 1px 3px), linear-gradient(112deg, #1C1E23 0%, #2C3037 40%, #1C1E23 72%, #2C3037 100%);
     --on-hero: #ffffff;
@@ -77,28 +77,28 @@
     --hero-pill: rgba(255, 255, 255, .1);
     --filter: #22252B;
     --on-filter: #F2F3F5;
-    --filter-on: repeating-linear-gradient(0deg, rgba(255, 255, 255, .12) 0 1px, transparent 1px 3px), linear-gradient(112deg, #C09D5E 0%, #DCC08A 38%, #C09D5E 70%, #DCC08A 100%);
+    --filter-on: repeating-linear-gradient(0deg, rgba(255, 255, 255, .12) 0 1px, transparent 1px 3px), linear-gradient(112deg, #D3D5D8 0%, #E3D3AE 34%, #D8C293 56%, #E6E3DC 82%, #D3D5D8 100%);
     --on-filter-on: #111214;
     --quiet: #1A1C20;
     --on-quiet: #F2F3F5;
-    --s1: repeating-linear-gradient(0deg, rgba(255, 255, 255, .028) 0 1px, transparent 1px 3px), linear-gradient(112deg, #4A3E2A 0%, #6B5936 40%, #4A3E2A 72%, #6B5936 100%);
+    --s1: repeating-linear-gradient(0deg, rgba(255, 255, 255, .028) 0 1px, transparent 1px 3px), linear-gradient(112deg, #3C3F45 0%, #4C4A46 30%, #5A5343 52%, #4B4B4B 74%, #3E4147 100%);
     --s1-ink: #F7F8F9;
-    --s2: repeating-linear-gradient(0deg, rgba(255, 255, 255, .028) 0 1px, transparent 1px 3px), linear-gradient(112deg, #352F25 0%, #4B4231 40%, #352F25 72%, #4B4231 100%);
+    --s2: repeating-linear-gradient(0deg, rgba(255, 255, 255, .028) 0 1px, transparent 1px 3px), linear-gradient(112deg, #2F3238 0%, #3E3E3D 38%, #45423B 56%, #363940 100%);
     --s2-ink: #F7F8F9;
     --s3: repeating-linear-gradient(0deg, rgba(255, 255, 255, .028) 0 1px, transparent 1px 3px), linear-gradient(112deg, #24272C 0%, #343940 40%, #24272C 72%, #343940 100%);
     --s3-ink: #F7F8F9;
     --s4: repeating-linear-gradient(0deg, rgba(255, 255, 255, .028) 0 1px, transparent 1px 3px), linear-gradient(112deg, #24272C 0%, #343940 40%, #24272C 72%, #343940 100%);
     --s4-ink: #F7F8F9;
-    --s1-strong: repeating-linear-gradient(0deg, rgba(255, 255, 255, .12) 0 1px, transparent 1px 3px), linear-gradient(112deg, #C09D5E 0%, #DCC08A 38%, #C09D5E 70%, #DCC08A 100%);
-    --s2-strong: repeating-linear-gradient(0deg, rgba(255, 255, 255, .12) 0 1px, transparent 1px 3px), linear-gradient(112deg, #CDB88F 0%, #E9DBBE 38%, #CDB88F 70%, #E9DBBE 100%);
+    --s1-strong: repeating-linear-gradient(0deg, rgba(255, 255, 255, .12) 0 1px, transparent 1px 3px), linear-gradient(112deg, #D3D5D8 0%, #E3D3AE 34%, #D8C293 56%, #E6E3DC 82%, #D3D5D8 100%);
+    --s2-strong: repeating-linear-gradient(0deg, rgba(255, 255, 255, .12) 0 1px, transparent 1px 3px), linear-gradient(112deg, #C6CACF 0%, #E6DDC9 45%, #D9D8D5 70%, #E6E9ED 100%);
     --s3-strong: repeating-linear-gradient(0deg, rgba(255, 255, 255, .12) 0 1px, transparent 1px 3px), linear-gradient(112deg, #B9BEC5 0%, #E6E9ED 38%, #B9BEC5 70%, #E6E9ED 100%);
     --s4-strong: repeating-linear-gradient(0deg, rgba(255, 255, 255, .12) 0 1px, transparent 1px 3px), linear-gradient(112deg, #B9BEC5 0%, #E6E9ED 38%, #B9BEC5 70%, #E6E9ED 100%);
-    --s1-soft: #39342A;
-    --s2-soft: #34312B;
+    --s1-soft: #34343A;
+    --s2-soft: #313339;
     --s3-soft: #30343B;
     --s4-soft: #30343B;
-    --topic-button: repeating-linear-gradient(0deg, rgba(255, 255, 255, .12) 0 1px, transparent 1px 3px), linear-gradient(112deg, #C09D5E 0%, #DCC08A 38%, #C09D5E 70%, #DCC08A 100%);
-    --topic-tag: #C9A86A;
+    --topic-button: repeating-linear-gradient(0deg, rgba(255, 255, 255, .12) 0 1px, transparent 1px 3px), linear-gradient(112deg, #D3D5D8 0%, #E3D3AE 34%, #D8C293 56%, #E6E3DC 82%, #D3D5D8 100%);
+    --topic-tag: #D6C499;
     --block-shadow: inset 0 0 0 1px rgba(255, 255, 255, .09), inset 0 1px 0 rgba(255, 255, 255, .1);
     --block-blur: none;
     --card: #1A1C20;
@@ -111,10 +111,10 @@
     --mark: #30343B;
     --on-mark: #F2F3F5;
     --mark-edge: #111214;
-    --tag: #C9A86A;
+    --tag: #D6C499;
     --on-tag: #111214;
-    --link: #E3C88F;
-    --button: repeating-linear-gradient(0deg, rgba(255, 255, 255, .12) 0 1px, transparent 1px 3px), linear-gradient(112deg, #C09D5E 0%, #DCC08A 38%, #C09D5E 70%, #DCC08A 100%);
+    --link: #E2D2AC;
+    --button: repeating-linear-gradient(0deg, rgba(255, 255, 255, .12) 0 1px, transparent 1px 3px), linear-gradient(112deg, #D3D5D8 0%, #E3D3AE 34%, #D8C293 56%, #E6E3DC 82%, #D3D5D8 100%);
     --on-button: #111214;
     --button-shadow: inset 0 1px 0 rgba(255, 255, 255, .4);
     --soft: #2B2F36;
@@ -123,7 +123,7 @@
     --on-bar: #A9AFB8;
     --bar-shadow: inset 0 0 0 1px rgba(255, 255, 255, .09), inset 0 1px 0 rgba(255, 255, 255, .1), 0 -10px 24px rgba(17, 18, 20, .7);
     --bar-blur: none;
-    --selected: repeating-linear-gradient(0deg, rgba(255, 255, 255, .12) 0 1px, transparent 1px 3px), linear-gradient(112deg, #C09D5E 0%, #DCC08A 38%, #C09D5E 70%, #DCC08A 100%);
+    --selected: repeating-linear-gradient(0deg, rgba(255, 255, 255, .12) 0 1px, transparent 1px 3px), linear-gradient(112deg, #D3D5D8 0%, #E3D3AE 34%, #D8C293 56%, #E6E3DC 82%, #D3D5D8 100%);
     --on-selected: #111214;
   }
 }
