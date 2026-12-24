@@ -150,7 +150,8 @@
       "time": "Through Dec 25.",
       "line": "Both sides already report violations. Does it hold?",
       "iso": "2026-12-24",
-      "source": "https://knpr.org/npr/2026-12-24/russia-and-ukraine-accuse-each-other-of-violating-christmas-ceasefire"
+      "source": "https://knpr.org/npr/2026-12-24/russia-and-ukraine-accuse-each-other-of-violating-christmas-ceasefire",
+      "kind": "World"
      }
     ],
     "from": "2026-12-24",
@@ -166,7 +167,8 @@
       "line": "Christmas Day.",
       "iso": "2026-12-25",
       "source": "https://www.nyse.com/markets/hours-calendars",
-      "story": "1224-close"
+      "story": "1224-close",
+      "kind": "Markets"
      }
     ],
     "from": "2026-12-25",
@@ -189,7 +191,8 @@
       "time": "2:00 PM.",
       "line": "The Fed raised rates on Dec 9. How many officials want to keep going in 2027?",
       "iso": "2026-12-30T14:00-05:00",
-      "source": "https://www.federalreserve.gov/newsevents/2026-december.htm"
+      "source": "https://www.federalreserve.gov/newsevents/2026-december.htm",
+      "kind": "Markets"
      }
     ],
     "from": "2026-12-30",
@@ -204,7 +207,8 @@
       "time": "Through Jan 2.",
       "line": "Russia and Ukraine agreed to pause attacks. Does it hold?",
       "iso": "2026-12-31",
-      "source": "https://www.axios.com/2026/12/14/ukraine-war-ceasefire-putin-zelensky-trump"
+      "source": "https://www.axios.com/2026/12/14/ukraine-war-ceasefire-putin-zelensky-trump",
+      "kind": "World"
      }
     ],
     "from": "2026-12-31",
@@ -219,7 +223,8 @@
       "time": "All day.",
       "line": "New Year's Day.",
       "iso": "2027-01-01",
-      "source": "https://www.nyse.com/markets/hours-calendars"
+      "source": "https://www.nyse.com/markets/hours-calendars",
+      "kind": "Markets"
      }
     ],
     "from": "2027-01-01",

@@ -263,8 +263,6 @@
     const later = a.later.filter((e) => e.iso >= today);
     const short = (iso) => plainDay(iso, { month: 'short', day: 'numeric' });
     const range = days.length ? (days[0].from === days.at(-1).until ? short(days[0].from) : `${short(days[0].from)} to ${short(days.at(-1).until)}`) + ', ' : '';
-    let look = 0;
-    const order = ['s1', 's2', 's3', 's4'];
     const eventLinks = (e) => {
       const n = data.stories.findIndex((s) => s.id === e.story) + 1;
       return el('p', { class: 'event-links' }, n > 0 && el('a', { href: '#/story/' + e.story }, `See story ${n}`, next()), e.source && outside(e.source, null, site(e.source), arrow()));
@@ -275,7 +273,7 @@
       el('div', { class: 'stack' },
         !days.length && el('p', { class: 'block quiet' }, 'Nothing big planned in the days we have checked.'),
         days.map((d) => (d.events.length
-          ? el('section', { class: `block day ${order[look++ % 4]}`, id: 'd-' + d.from },
+          ? el('section', { class: `block day ${LOOK[d.events[0].kind] || 's1'}`, id: 'd-' + d.from },
             el('h2', {}, d.day, el('span', {}, d.date)),
             el('div', { class: 'grow' }, d.events.map((e) => el('div', {}, el('h3', {}, e.title), el('p', {}, el('strong', {}, e.time), ' ' + e.line), eventLinks(e)))))
           : el('p', { class: 'block quiet' }, d.quiet))),
@@ -287,13 +285,12 @@
   }
 
   function banks() {
-    const looks = ['s1', 's2', 's3', 's4'];
     return [
       el('header', { class: 'top long' }, el('p', {}, 'Their latest views, in 30 seconds each'), el('h1', {}, 'What banks and funds think')),
       offlineNotice(),
-      el('div', { class: 'stack' }, data.banks.map((b, i) => {
+      el('div', { class: 'stack' }, data.banks.map((b) => {
         const n = data.stories.findIndex((s) => s.id === b.story) + 1;
-        return el('section', { class: `block bank ${looks[i % 4]}`, id: 'b-' + b.id },
+        return el('section', { class: `block bank ${LOOK[data.stories[n - 1]?.kind] || 's1'}`, id: 'b-' + b.id },
           el('div', { class: 'head' },
             el('span', { class: 'bubble', 'aria-hidden': 'true' }, b.firm[0]),
             el('div', { class: 'grow' }, el('p', { class: 'firm' }, `${b.firm}, ${plainDay(b.date, { month: 'long', day: 'numeric' })}`), el('h2', { class: 'title' }, b.headline))),

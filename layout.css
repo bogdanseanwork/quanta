@@ -35,10 +35,10 @@ main:focus { outline: none; }
 /* Rounded blocks with a small gap between them. */
 .stack { flex: 1; display: flex; flex-direction: column; padding-bottom: calc(96px + env(safe-area-inset-bottom)); }
 .block { position: relative; margin: 0 10px 10px; padding: 18px; border-radius: 30px; color: var(--tone-ink); box-shadow: var(--block-shadow); -webkit-backdrop-filter: var(--block-blur); backdrop-filter: var(--block-blur); }
-.s1 { --tone: var(--s1); --tone-ink: var(--s1-ink); --bubble: var(--s1-strong); --button: var(--s1-strong); --tag: var(--s1-strong); --soft: var(--s1-soft); --mark: var(--s1-soft); --filter-on: var(--s1-strong); --dot: var(--s1-dot); }
-.s2 { --tone: var(--s2); --tone-ink: var(--s2-ink); --bubble: var(--s2-strong); --button: var(--s2-strong); --tag: var(--s2-strong); --soft: var(--s2-soft); --mark: var(--s2-soft); --filter-on: var(--s2-strong); --dot: var(--s2-dot); }
-.s3 { --tone: var(--s3); --tone-ink: var(--s3-ink); --bubble: var(--s3-strong); --button: var(--s3-strong); --tag: var(--s3-strong); --soft: var(--s3-soft); --mark: var(--s3-soft); --filter-on: var(--s3-strong); --dot: var(--s3-dot); }
-.s4 { --tone: var(--s4); --tone-ink: var(--s4-ink); --bubble: var(--s4-strong); --button: var(--s4-strong); --tag: var(--s4-strong); --soft: var(--s4-soft); --mark: var(--s4-soft); --filter-on: var(--s4-strong); --dot: var(--s4-dot); }
+.s1 { --tone: var(--s1); --tone-ink: var(--s1-ink); --bubble: var(--topic-bubble, var(--s1-strong)); --button: var(--topic-button, var(--s1-strong)); --tag: var(--topic-tag, var(--s1-strong)); --soft: var(--s1-soft); --mark: var(--s1-soft); --filter-on: var(--s1-strong); --dot: var(--s1-dot); }
+.s2 { --tone: var(--s2); --tone-ink: var(--s2-ink); --bubble: var(--topic-bubble, var(--s2-strong)); --button: var(--topic-button, var(--s2-strong)); --tag: var(--topic-tag, var(--s2-strong)); --soft: var(--s2-soft); --mark: var(--s2-soft); --filter-on: var(--s2-strong); --dot: var(--s2-dot); }
+.s3 { --tone: var(--s3); --tone-ink: var(--s3-ink); --bubble: var(--topic-bubble, var(--s3-strong)); --button: var(--topic-button, var(--s3-strong)); --tag: var(--topic-tag, var(--s3-strong)); --soft: var(--s3-soft); --mark: var(--s3-soft); --filter-on: var(--s3-strong); --dot: var(--s3-dot); }
+.s4 { --tone: var(--s4); --tone-ink: var(--s4-ink); --bubble: var(--topic-bubble, var(--s4-strong)); --button: var(--topic-button, var(--s4-strong)); --tag: var(--topic-tag, var(--s4-strong)); --soft: var(--s4-soft); --mark: var(--s4-soft); --filter-on: var(--s4-strong); --dot: var(--s4-dot); }
 .paper { --tone: var(--card); --tone-ink: var(--on-card); }
 .block { background: var(--tone); }
 .quiet { background: var(--quiet); color: var(--on-quiet); line-height: 1.3; }
