@@ -166,22 +166,25 @@ window.quantaTickers = ({ el, icon, store, about }) => {
   const FRAMES = [['1D', '1 day'], ['1M', '1 month'], ['3M', '3 months'], ['12M', '1 year']];
   function card(t) {
     const price = el('div', { class: 'price', 'data-id': t.id });
-    const label = el('span', { class: 'meta' }, '1 day');
+    const label = el('span', { class: 'meta' }, 'Latest day');
+    const covers = el('p', { class: 'meta covers', hidden: true });
     const frames = el('div', { class: 'frames', role: 'group', 'aria-label': 'Chart covers', hidden: true }, FRAMES.map(([f, name]) =>
       el('button', { type: 'button', 'data-frame': f, 'aria-label': name, 'aria-pressed': String(f === '1D'), click: () => frame(f) }, f === '12M' ? '1Y' : f)));
     const more = el('button', { type: 'button', class: 'round', 'aria-expanded': 'false', 'aria-label': `Bigger chart: ${t.name}`, click: () => {
       const wide = box.classList.toggle('wide');
       more.setAttribute('aria-expanded', String(wide));
       frames.hidden = !wide;
+      covers.hidden = !wide;
       label.hidden = wide;
-      if (!wide) frame('1D');
+      frame('1D');
       box.scrollIntoView({ block: 'nearest' });
     } }, right());
     const box = el('section', { class: 'block tick s3', id: 't-' + t.id },
       el('div', { class: 'tick-head' }, el('h2', {}, t.name),
         el('button', { type: 'button', class: 'star', 'aria-label': `Stop watching ${t.name}`, click: () => { remove(t.id); render(); document.getElementById('undo-ticker')?.focus({ preventScroll: true }); } }, star())),
-      price, el('div', { class: 'tick-news' }), el('div', { class: 'tick-foot' }, label, frames, more));
+      price, covers, el('div', { class: 'tick-news' }), el('div', { class: 'tick-foot' }, label, frames, more));
     function frame(f) {
+      covers.textContent = f === '1D' ? 'The % and the chart both show the latest day.' : `The % is the latest day's move. The chart and its color show the last ${{ '1M': 'month', '3M': '3 months', '12M': 'year' }[f]}.`;
       price.querySelector('tv-mini-chart')?.setAttribute('time-frame', f);
       [...frames.children].forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.frame === f)));
     }
@@ -276,7 +279,7 @@ window.quantaTickers = ({ el, icon, store, about }) => {
       gone && el('div', { class: 'notice undo', role: 'status' }, `${gone.t.name} is off your list. `, el('button', { type: 'button', class: 'about-link', id: 'undo-ticker', click: () => { const next = [...list]; next.splice(gone.at, 0, gone.t); gone = null; save(next); render(); } }, 'Undo')),
       !list.length && el('p', { class: 'block quiet' }, 'Nothing here yet. Search above, or pick from the popular ones.'),
       el('div', { class: 'actions pad' }, el('button', { type: 'button', class: 'pill soft', click: ask }, 'Pick from popular ones')),
-      el('p', { class: 'fine' }, 'Prices come from TradingView. US stocks and funds run about 15 minutes late. Indexes, commodities, crypto and currencies are live, but index and commodity prices are close trackers and can differ a little from the official ones. Percentages are for the day. Not investment advice.'),
+      el('p', { class: 'fine' }, 'Prices come from TradingView. US stocks and funds run about 15 minutes late. Indexes, commodities, crypto and currencies are live, but index and commodity prices are close trackers and can differ a little from the official ones. The percentage is always the move for the latest day: green is up, red is down. Not investment advice.'),
     ].filter(Boolean));
     if (list.length) loadWidget();
   }

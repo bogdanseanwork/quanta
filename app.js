@@ -220,7 +220,7 @@
         el('ul', {}, s.links.map((l) => el('li', {}, outside(l.url, null, el('span', { class: 'grow' }, el('span', {}, l.name), el('span', { class: 'meta' }, site(l.url))), arrow()))))),
       more && el('div', { class: 'report' }, el('h4', { class: 'big' }, 'Full report'), s.full_report.map((p) => el('p', {}, p)), el('p', { class: 'meta' }, s.credit)),
       mine.length + views.length + dates.length > 0 && el('ul', { class: 'linked' },
-        mine.map((t) => el('li', {}, el('a', { href: '#/ticker/' + t.id }, el('span', { class: 'grow' }, el('span', { class: 'meta' }, 'On your watchlist'), el('span', {}, `${t.name} price`)), next()))),
+        mine.map((t) => el('li', { class: 'mine-row' }, el('a', { href: '#/ticker/' + t.id }, el('span', { class: 'grow' }, el('span', { class: 'meta' }, 'On your watchlist'), el('span', {}, `See the ${t.name} price`)), next()))),
         views.map((b) => el('li', {}, el('a', { href: '#/bank/' + b.id }, el('span', { class: 'grow' }, el('span', { class: 'meta' }, `What ${b.firm} thinks`), el('span', {}, b.headline)), next()))),
         dates.map((e) => el('li', {}, el('a', { href: '#/day/' + e.d.from }, el('span', { class: 'grow' }, el('span', { class: 'meta' }, 'Date to watch'), el('span', {}, `${e.title}, ${e.d.day} ${e.d.date}`)), next())))));
   }

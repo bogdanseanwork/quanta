@@ -183,6 +183,10 @@ tv-mini-chart { display: block; height: 100%; }
 
 /* What the watchlist has to do with the news and dates. */
 .grow > .mine, .mine { display: flex; align-items: center; gap: 6px; margin-top: 6px; font-size: 14px; line-height: 1.25; font-weight: 700; }
+.grow > .mine, .mine { width: fit-content; padding: 4px 10px 4px 8px; border-radius: 12px; background: var(--mine-soft); color: var(--mine); }
+.linked .mine-row { border-top: 0; margin-bottom: 8px; padding: 0 12px; border-radius: 16px; background: var(--mine-soft); color: var(--mine); }
+.linked .mine-row + li:not(.mine-row) { border-top: 0; }
+.covers { padding: 2px 4px 6px; }
 .mine svg, .earnings h2 svg { flex: none; width: 17px; height: 17px; fill: var(--tag); stroke: var(--tag); stroke-width: 1.6; }
 .tick-news:not(:empty) { display: flex; flex-direction: column; margin: 4px 0 6px; padding: 0 4px; }
 .tick-news a { display: block; min-height: 44px; padding: 8px 0; border-top: 1.5px solid var(--card-line); }
