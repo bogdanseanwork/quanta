@@ -37,7 +37,10 @@
    "change": {
     "at": "2026-12-24T15:04:54-05:00",
     "text": "Oil trading has ended for the day. Brent settled at $90.80, up 15 cents."
-   }
+   },
+   "tickers": [
+    "Oil"
+   ]
   },
   {
    "id": "1224-chips",
@@ -67,6 +70,12 @@
      "name": "Reuters, on Yahoo Finance",
      "url": "https://finance.yahoo.com/energy/articles/exclusive-china-weighs-broader-rare-083943847.html"
     }
+   ],
+   "tickers": [
+    "NVDA",
+    "AMD",
+    "AVGO",
+    "ASML"
    ]
   },
   {
@@ -89,6 +98,10 @@
      "name": "Yahoo Finance",
      "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-24-dow-sp-500-nasdaq-santa-claus-rally-121804405.html"
     }
+   ],
+   "tickers": [
+    "US stocks",
+    "MP"
    ]
   }
  ],
@@ -97,13 +110,17 @@
    "kind": "World",
    "headline": "Ukraine and Russia accuse each other of breaking Christmas truce",
    "source": "ABC News",
-   "url": "https://abcnews.com/International/ukraine-russia-allege-christmas-ceasefire-violations-truce-begins/story?id=139166162"
+   "url": "https://abcnews.com/International/ukraine-russia-allege-christmas-ceasefire-violations-truce-begins/story?id=139166162",
+   "tickers": []
   },
   {
    "kind": "Companies",
    "headline": "Dutch court orders Meta to stop selling smart glasses",
    "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/news/2026/12/24/dutch-court-orders-meta-to-halt-sales-of-smart-glasses-over-privacy-fears"
+   "url": "https://www.aljazeera.com/news/2026/12/24/dutch-court-orders-meta-to-halt-sales-of-smart-glasses-over-privacy-fears",
+   "tickers": [
+    "META"
+   ]
   }
  ],
  "banks": [
@@ -246,6 +263,85 @@
     "title": "Fed rate decision",
     "source": "https://federalreserve.gov/monetarypolicy/fomccalendars.htm",
     "iso": "2027-01-27"
+   }
+  ],
+  "earnings": [
+   {
+    "ticker": "DAL",
+    "name": "Delta",
+    "iso": "2027-01-12",
+    "time": "Call at 10:00 AM.",
+    "source": "https://ir.delta.com/news/news-details/2026/Delta-Air-Lines-Announces-Webcast-of-December-Quarter-and-Full-Year-2026-Financial-Results/default.aspx"
+   },
+   {
+    "ticker": "JPM",
+    "name": "JP Morgan",
+    "iso": "2027-01-14",
+    "time": "About 7:00 AM.",
+    "source": "https://www.jpmorganchase.com/ir/news/2026/jpmc-to-host-fourth-quarter-and-full-year-2026-earnings-call"
+   },
+   {
+    "ticker": "WFC",
+    "name": "Wells Fargo",
+    "iso": "2027-01-14",
+    "time": "About 7:00 AM.",
+    "source": "https://newsroom.wf.com/news-releases/news-details/2026/Wells-Fargo-Updates-2026-Earnings-Release-Date-Information/default.aspx"
+   },
+   {
+    "ticker": "C",
+    "name": "Citigroup",
+    "iso": "2027-01-14",
+    "time": "Call at 11:00 AM.",
+    "source": "https://www.citigroup.com/global/investors/events-and-presentations"
+   },
+   {
+    "ticker": "MS",
+    "name": "Morgan Stanley",
+    "iso": "2027-01-14",
+    "time": "About 7:30 AM.",
+    "source": "https://www.morganstanley.com/press-releases/morgan-stanley-schedules-4q-and-fy-2026-investor-call"
+   },
+   {
+    "ticker": "BAC",
+    "name": "Bank of America",
+    "iso": "2027-01-15",
+    "time": "About 6:45 AM.",
+    "source": "https://finviz.com/news/338849/bank-of-america-announces-fourth-quarter-2026-and-quarterly-2027-financial-reporting-dates"
+   },
+   {
+    "ticker": "UNH",
+    "name": "UnitedHealth",
+    "iso": "2027-01-15",
+    "time": "Before the market opens.",
+    "source": "https://www.unitedhealthgroup.com/newsroom/2026/2026-12-21-uhg-announces-q4-earnings-release-date.html"
+   },
+   {
+    "ticker": "GS",
+    "name": "Goldman Sachs",
+    "iso": "2027-01-19",
+    "time": "About 7:30 AM.",
+    "source": "https://www.goldmansachs.com/pressroom/press-releases/2025/updated-conference-call-number-for-4q25-and-2026-earnings-results"
+   },
+   {
+    "ticker": "GE",
+    "name": "GE Aerospace",
+    "iso": "2027-01-21",
+    "time": "Call at 7:30 AM.",
+    "source": "https://www.geaerospace.com/investor-relations/events-reports/ge-aerospace-4th-quarter-2026-earnings-webcast"
+   },
+   {
+    "ticker": "NFLX",
+    "name": "Netflix",
+    "iso": "2027-01-21",
+    "time": "About 4:00 PM.",
+    "source": "https://www.stocktitan.net/news/NFLX/netflix-to-announce-fourth-quarter-2026-financial-mux7scc90ohr.html"
+   },
+   {
+    "ticker": "JNJ",
+    "name": "Johnson & Johnson",
+    "iso": "2027-01-26",
+    "time": "About 6:45 AM.",
+    "source": "https://www.jnj.com/media-center/press-releases/johnson-johnson-to-host-investor-conference-call-on-fourth-quarter-results-2027"
    }
   ]
  }

@@ -147,7 +147,8 @@ svg { fill: none; stroke: currentColor; stroke-width: 2.6; stroke-linecap: round
 .tick { display: flex; flex-direction: column; margin: 0; padding: 12px; border-radius: 26px; }
 .tick.wide { grid-column: span 2; }
 .tick-head, .tick-foot { display: flex; align-items: center; justify-content: space-between; gap: 6px; }
-.tick-head { align-items: flex-start; margin-bottom: auto; }
+.tick-head { align-items: flex-start; }
+.tick-foot { margin-top: auto; }
 .tick h2 { flex: 1; min-width: 0; margin: 4px 0 6px 4px; -webkit-hyphens: auto; hyphens: auto; font-size: 18px; line-height: 1.12; font-weight: 800; overflow-wrap: break-word; display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 3; overflow: hidden; }
 .star { flex: none; display: flex; align-items: center; justify-content: center; width: 44px; height: 44px; margin: -8px -8px -4px 0; color: var(--tag); }
 .star svg { width: 23px; height: 23px; fill: currentColor; stroke-width: 1.6; }
@@ -180,11 +181,30 @@ tv-mini-chart { display: block; height: 100%; }
 .results .pill:disabled { opacity: .5; }
 .results .done-search { margin-top: 12px; padding: 0 18px; }
 
+/* What the watchlist has to do with the news and dates. */
+.grow > .mine, .mine { display: flex; align-items: center; gap: 6px; margin-top: 6px; font-size: 14px; line-height: 1.25; font-weight: 700; }
+.mine svg, .earnings h2 svg { flex: none; width: 17px; height: 17px; fill: var(--tag); stroke: var(--tag); stroke-width: 1.6; }
+.tick-news:not(:empty) { display: flex; flex-direction: column; margin: 4px 0 6px; padding: 0 4px; }
+.tick-news a { display: block; min-height: 44px; padding: 8px 0; border-top: 1.5px solid var(--card-line); }
+.tick-news .meta, .tick-news .what { display: block; margin: 0; }
+.tick-news .meta { font-size: 13px; }
+.tick-news .what { font-size: 15px; line-height: 1.2; font-weight: 700; }
+.earnings h2 { display: flex; align-items: center; gap: 8px; margin-bottom: 8px; font-size: 22px; line-height: 1.1; font-weight: 800; }
+.earnings li { display: flex; gap: 12px; padding: 9px 0; font-size: 16px; line-height: 1.3; }
+.earnings li + li, .earnings ul + .undated { border-top: 1.5px solid var(--card-line); }
+.earnings .on { flex: none; width: 96px; font-weight: 700; }
+.earnings li p { font-size: 15px; }
+.earnings .event-links { margin-bottom: -10px; }
+.earnings ul + .undated { padding-top: 12px; }
+.undated p { margin-bottom: 10px; font-size: 15px; line-height: 1.35; }
+.undated .chip { padding: 0 11px 0 14px; }
+
 nav { position: fixed; z-index: 2; bottom: max(10px, env(safe-area-inset-bottom)); left: 50%; transform: translateX(-50%); width: calc(100% - 20px); max-width: 500px; display: flex; gap: 4px; padding: 6px; border-radius: 34px; background: var(--bar); color: var(--on-bar); box-shadow: var(--bar-shadow); -webkit-backdrop-filter: var(--bar-blur); backdrop-filter: var(--bar-blur); }
 nav a { flex: 1.15 1 0; min-height: 54px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 3px; border-radius: 28px; font-size: 14px; line-height: 1.1; font-weight: 600; white-space: nowrap; }
 nav a:first-child, nav a:last-child { flex-grow: .75; }
 nav svg { width: 22px; height: 22px; stroke-width: 2.4; }
 nav [aria-current] { background: var(--selected); color: var(--on-selected); font-weight: 700; }
+@media (max-width: 400px) { nav a { font-size: 13px; } }
 @media (max-width: 359px) { nav a { font-size: 12px; } .r1 { --d: 46px; } .r1 .title { font-size: 21px; } .top h1 { font-size: 34px; } .day { flex-direction: column; } .day h2 { width: auto; } .day h2 span { display: inline; margin-left: 8px; } }
 @media (prefers-reduced-motion: reduce) { .opening { animation: none; } .turn { transition: none; } }
 @media (prefers-reduced-transparency: reduce) { .block, nav { background: var(--card); color: var(--on-card); } }

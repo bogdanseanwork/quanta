@@ -54,6 +54,7 @@
   const arrow = () => icon('M7 17L17 7M9 7h8v8');
   const next = () => icon('M9 5l7 7-7 7');
   const tick = () => icon('M5 12.5l5 5L19 7');
+  const star = () => icon('M12 3.6l2.6 5.3 5.8.8-4.2 4.1 1 5.8-5.2-2.7-5.2 2.7 1-5.8-4.2-4.1 5.8-.8z');
   const flag = () => icon('M7 4h10v16l-5-4-5 4z');
   function outside(url, cls, ...kids) {
     const ok = /^https:\/\//.test(url || '');
@@ -126,7 +127,7 @@
         el('section', { class: 'block paper others' },
           el('h2', {}, 'Other stories'),
           others.length ? el('ul', {}, others.map((o) => el('li', {}, outside(o.url, null,
-            el('span', { class: 'grow' }, el('span', { class: 'title' }, o.headline), el('span', { class: 'meta' }, `${o.kind}, news from ${o.source}`)), arrow())))) : el('p', {}, 'No others here.')),
+            el('span', { class: 'grow' }, el('span', { class: 'title' }, o.headline), el('span', { class: 'meta' }, `${o.kind}, news from ${o.source}`), yours(o)), arrow())))) : el('p', {}, 'No others here.')),
         caughtUp(),
         el('p', { class: 'fine' }, (data.edition.writer === 'backup' ? 'The backup AI wrote this edition. ' : '') + 'AI writes the briefs from the linked sources, so check the source before you act on one. Not investment advice. ', aboutLink())),
     ];
@@ -191,7 +192,8 @@
           el('p', { class: 'meta' },
             el('span', { class: 'marks', 'aria-hidden': 'true' }, names.slice(0, 3).map((n) => el('span', {}, n[0]))),
             `${s.kind}, ${sources}`,
-            tag && el('span', { class: tag === 'Read' ? 'was-read' : 'tag' }, tag === 'Read' && tick(), tag))),
+            tag && el('span', { class: tag === 'Read' ? 'was-read' : 'tag' }, tag === 'Read' && tick(), tag)),
+          yours(s)),
         el('span', { class: 'turn' + (open ? ' up' : '') }, icon('M6 9l6 6 6-6'))),
       open && brief(s, sources));
   }
@@ -204,6 +206,7 @@
     const part = (q, a) => el('div', {}, el('h4', {}, q), el('p', {}, a));
     const views = s.n ? data.banks.filter((b) => b.story === s.id) : [];
     const dates = s.n ? liveDays().flatMap((d) => d.events.filter((e) => e.story === s.id).map((e) => ({ ...e, d }))) : [];
+    const mine = tickers.watched(s).slice(0, 3);
     return el('div', { class: 'panel' + (fresh ? ' opening' : '') },
       s.change && el('p', { class: 'update' }, el('strong', {}, `Update, ${stamp(s.change.at)}: `), s.change.text),
       part('What is it?', s.what_is_it),
@@ -216,7 +219,8 @@
       src && el('div', { class: 'report' }, el('h4', {}, 'Where this comes from'),
         el('ul', {}, s.links.map((l) => el('li', {}, outside(l.url, null, el('span', { class: 'grow' }, el('span', {}, l.name), el('span', { class: 'meta' }, site(l.url))), arrow()))))),
       more && el('div', { class: 'report' }, el('h4', { class: 'big' }, 'Full report'), s.full_report.map((p) => el('p', {}, p)), el('p', { class: 'meta' }, s.credit)),
-      views.length + dates.length > 0 && el('ul', { class: 'linked' },
+      mine.length + views.length + dates.length > 0 && el('ul', { class: 'linked' },
+        mine.map((t) => el('li', {}, el('a', { href: '#/ticker/' + t.id }, el('span', { class: 'grow' }, el('span', { class: 'meta' }, 'On your watchlist'), el('span', {}, `${t.name} price`)), next()))),
         views.map((b) => el('li', {}, el('a', { href: '#/bank/' + b.id }, el('span', { class: 'grow' }, el('span', { class: 'meta' }, `What ${b.firm} thinks`), el('span', {}, b.headline)), next()))),
         dates.map((e) => el('li', {}, el('a', { href: '#/day/' + e.d.from }, el('span', { class: 'grow' }, el('span', { class: 'meta' }, 'Date to watch'), el('span', {}, `${e.title}, ${e.d.day} ${e.d.date}`)), next())))));
   }
@@ -275,8 +279,9 @@
         days.map((d, i) => (d.events.length
           ? el('section', { class: `block day ${shade(i)}`, id: 'd-' + d.from },
             el('h2', {}, d.day, el('span', {}, d.date)),
-            el('div', { class: 'grow' }, d.events.map((e) => el('div', {}, el('h3', {}, e.title), el('p', {}, el('strong', {}, e.time), ' ' + e.line), eventLinks(e)))))
+            el('div', { class: 'grow' }, d.events.map((e) => el('div', {}, el('h3', {}, e.title), el('p', {}, el('strong', {}, e.time), ' ' + e.line), yours(e), eventLinks(e)))))
           : el('p', { class: 'block quiet' }, d.quiet))),
+        yourEarnings(short),
         el('section', { class: 'block s4 later' },
           el('h2', {}, 'Big dates after that'),
           later.length ? el('ul', {}, later.map((e) => el('li', {}, el('span', {}, e.date), el('span', {}, e.title + (e.time ? ', ' + e.time : ''))))) : el('p', {}, 'None listed yet.'),
@@ -313,33 +318,61 @@
         part('How stories are picked', 'Each story gets a score for how much it moves markets, how many people it affects, how many trusted outlets cover it and how new it is. Only high scores make "Most important".'),
         part('Who writes the briefs', 'AI writes them from the sources linked in each story. It can get things wrong, so check the source before you act on one. Nothing here is investment advice.'),
         part('Credit', 'Every story names its sources and links to them. Their articles belong to them. Story coverage is counted with open data from the GDELT Project.'),
-        part('Your privacy', "Quanta has no accounts, ads or tracking, and it doesn't collect anything about you. It keeps the latest edition, what you've read, the stories you save and your tickers on your phone, and nowhere else. Removing the app deletes them.", "GitHub hosts the page and logs visitors' internet addresses for security. Links open other companies' sites, which have their own rules.", 'The Tickers tab loads its prices from TradingView, so when you open it TradingView sees your internet address and the symbols on your list. It says it keeps the address only briefly and sets no cookies.'),
+        part('Your privacy', "Quanta has no accounts, ads or tracking, and it doesn't collect anything about you. It keeps the latest edition, what you've read, the stories you save and your tickers on your phone, and nowhere else. It matches your tickers with the news on the phone too. Removing the app deletes them.", "GitHub hosts the page and logs visitors' internet addresses for security. Links open other companies' sites, which have their own rules.", 'The Tickers tab loads its prices from TradingView, so when you open it TradingView sees your internet address and the symbols on your list. It says it keeps the address only briefly and sets no cookies.'),
         el('a', { class: 'pill', href: '#/news' }, 'Back to the news'))),
     ];
   }
-  const tickers = window.quantaTickers({ el, icon, store });
+  // The edition says what each story is about; matching it with the watchlist happens here, on the phone.
+  const tickers = window.quantaTickers({ el, icon, store, about });
+  function yours(item) {
+    const names = tickers.watched(item).map((t) => t.name);
+    if (!names.length) return null;
+    return el('span', { class: 'mine' }, star(), el('span', {}, 'On your watchlist: ' + names.slice(0, 2).join(', ') + (names.length > 2 ? ` and ${names.length - 2} more` : '')));
+  }
+  function about(t) {
+    const line = (label, text) => [el('span', { class: 'meta' }, label), el('span', { class: 'what' }, text)];
+    const stories = data.stories.filter((s) => tickers.hit(t, s)).map((s) => el('a', { href: '#/story/' + s.id }, ...line('In the news', s.headline)));
+    const others = data.others.filter((o) => tickers.hit(t, o)).map((o) => outside(o.url, null, ...line(`From ${o.source}`, o.headline)));
+    const due = t.kind === 'Stocks' && earnings().find((e) => e.ticker === t.sym);
+    return [...[...stories, ...others].slice(0, 2), ...(due ? [el('a', { href: '#/earnings/' + t.sym }, ...line('Next earnings', plainDay(due.iso, { weekday: 'short', month: 'short', day: 'numeric' })))] : [])];
+  }
+  const earnings = () => (Array.isArray(data.ahead.earnings) ? data.ahead.earnings : [])
+    .filter((e) => e && typeof e.ticker === 'string' && /^\d{4}-\d\d-\d\d$/.test(e.iso) && e.iso >= nyDay(new Date())).sort((a, b) => a.iso.localeCompare(b.iso));
+  function yourEarnings(short) {
+    const stocks = tickers.stocks();
+    if (!stocks.length) return el('p', { class: 'block quiet' }, el('a', { class: 'about-link', href: '#/tickers' }, 'Add companies in Tickers'), ' to see their earnings dates here.');
+    const dated = earnings().flatMap((e) => stocks.filter((t) => t.sym === e.ticker).map((t) => ({ ...e, t })));
+    const rest = stocks.filter((t) => !dated.some((e) => e.t === t));
+    return el('section', { class: 'block s3 earnings', id: 'e-all' },
+      el('h2', {}, star(), "Your companies' earnings"),
+      dated.length > 0 && el('ul', {}, dated.map((e) => el('li', { id: 'e-' + e.ticker }, el('span', { class: 'on' }, `${plainDay(e.iso, { weekday: 'short' })}, ${short(e.iso)}`),
+        el('div', { class: 'grow' }, el('strong', {}, e.t.name), e.time && el('p', {}, e.time), e.source && el('p', { class: 'event-links' }, outside(e.source, null, site(e.source), arrow())))))),
+      rest.length > 0 && el('div', { class: 'undated' }, el('p', {}, dated.length ? 'No confirmed date for these yet. Tap one for an estimate on Nasdaq.com.' : 'No confirmed dates yet. Tap one for an estimate on Nasdaq.com.'),
+        el('div', { class: 'chips' }, rest.map((t) => outside(`https://www.nasdaq.com/market-activity/stocks/${t.sym.toLowerCase()}/earnings`, 'chip', t.name, arrow())))));
+  }
   const aboutLink = () => el('a', { class: 'about-link', href: '#/about' }, 'About and privacy');
 
   function route() {
     const [, page, id] = location.hash.split('/');
-    return { page: ['news', 'story', 'ahead', 'day', 'banks', 'bank', 'saved', 'tickers', 'about'].includes(page) ? page : 'news', id };
+    return { page: ['news', 'story', 'ahead', 'day', 'earnings', 'banks', 'bank', 'saved', 'tickers', 'ticker', 'about'].includes(page) ? page : 'news', id };
   }
   function draw(focusId) {
     if (!data) return;
     const { page, id } = route();
-    const jump = { story: ['news', 's-'], bank: ['banks', 'b-'], day: ['ahead', 'd-'] }[page];
+    const jump = { story: ['news', 's-'], bank: ['banks', 'b-'], day: ['ahead', 'd-'], earnings: ['ahead', 'e-'], ticker: ['tickers', 't-'] }[page];
     const tab = jump ? jump[0] : page;
     const moved = tab !== lastRoute || jump;
     if (jump) {
       history.replaceState(null, '', '#/' + tab);
+      if (page === 'ticker') tickers.showAll();
       const s = page === 'story' && data.stories.find((x) => x.id === id);
       if (s) { filter = 'All'; openStory(s); }
     }
-    if (tab === 'tickers' && !moved) return; // that tab updates itself, so its prices keep running
+    if (tab === 'tickers' && !moved) { tickers.refresh(); return; } // that tab updates itself, so its prices keep running
     if (tab !== 'saved') removed = null;
     if (moved) clearing = false;
     tabs.forEach((t) => (t.hash === '#/' + (tab === 'saved' ? 'news' : tab) ? t.setAttribute('aria-current', 'page') : t.removeAttribute('aria-current')));
-    screen.replaceChildren(...{ news, ahead, banks, about, saved: savedList, tickers }[tab]().filter(Boolean), ...(pending ? [el('button', { type: 'button', class: 'pill ready', click: showPending }, 'New edition ready')] : []));
+    screen.replaceChildren(...{ news, ahead, banks, about, saved: savedList, tickers: tickers.view }[tab]().filter(Boolean), ...(pending ? [el('button', { type: 'button', class: 'pill ready', click: showPending }, 'New edition ready')] : []));
     if (moved) {
       if (lastRoute !== null) screen.focus({ preventScroll: true });
       lastRoute = tab;

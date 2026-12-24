@@ -1,7 +1,8 @@
 'use strict';
 // The Tickers tab. Prices come from TradingView's free embeddable mini chart, loaded only when this tab opens.
 // The search list (tickers.json) holds US stocks and funds; everything else is listed here. The watchlist stays on the phone.
-window.quantaTickers = ({ el, icon, store }) => {
+// `about(ticker)` comes from app.js: links from a card to today's stories and the next earnings date.
+window.quantaTickers = ({ el, icon, store, about }) => {
   const WIDGET = 'https://widgets.tradingview-widget.com/w/en/tv-mini-chart.js';
   const LIMIT = 40;
   const KINDS = ['Stocks', 'Funds', 'Indexes', 'Commodities', 'Crypto', 'Currencies'];
@@ -42,6 +43,26 @@ window.quantaTickers = ({ el, icon, store }) => {
     ? KNOWN[k].map(([id, name, words]) => make(id, id.split(':')[1], name, k, words))
     : HAND[k].map(([id, sym, name, words]) => make(id, sym, name, k, words))]));
   const wellKnown = new Set(KINDS.flatMap((k) => offered[k].map((t) => t.id)));
+
+  // Subjects an edition can name besides US stock symbols, and what on a watchlist they cover.
+  // A plain name such as "Gold" or "Natural gas" also matches the entry with that name.
+  const TOPICS = {
+    'us stocks': ['S&P 500', 'Nasdaq 100', 'Dow Jones', 'Russell 2000', 'VIX', 'SPY', 'VOO', 'IVV', 'VTI', 'QQQ', 'QQQM', 'DIA', 'IWM'],
+    'us bonds': ['TLT', 'IEF', 'SHY', 'BND', 'AGG'], dollar: ['US dollar index', 'UUP'], oil: ['US crude oil', 'Brent crude oil', 'USO', 'BNO'],
+    gold: ['GLD', 'IAU'], silver: ['SLV'], 'natural gas': ['UNG'], bitcoin: ['IBIT', 'FBTC'], ethereum: ['ETHA'], crypto: HAND.Crypto.map((c) => c[2]),
+  };
+  const listed = (t) => t.kind === 'Stocks' || t.kind === 'Funds';
+  function hit(t, item) {
+    if (Array.isArray(item.tickers)) {
+      const mine = listed(t) ? t.sym : t.name;
+      return item.tickers.some((tag) => typeof tag === 'string' && (tag === mine || (tag === 'GOOG' && mine === 'GOOGL') || (tag === 'GOOGL' && mine === 'GOOG')
+        || (!listed(t) && plain(tag) === plain(t.name)) || (t.kind !== 'Stocks' && TOPICS[plain(tag)]?.includes(mine))));
+    }
+    // An edition without tags, such as the backup's: look for the name itself, as written.
+    if (t.kind === 'Funds') return false;
+    const text = [item.headline, item.what_is_it, item.what_it_means, item.why_it_matters].filter(Boolean).join(' ');
+    return t.name.split(/\s*[()]\s*/).some((n) => n.length > 3 && !n.startsWith('Class ') && new RegExp(`(^|[^\\w])${n.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')}(?![\\w])`).test(text));
+  }
 
   const star = () => icon('M12 3.6l2.6 5.3 5.8.8-4.2 4.1 1 5.8-5.2-2.7-5.2 2.7 1-5.8-4.2-4.1 5.8-.8z');
   const right = () => icon('M5 12h14M13 6l6 6-6 6');
@@ -156,10 +177,10 @@ window.quantaTickers = ({ el, icon, store }) => {
       if (!wide) frame('1D');
       box.scrollIntoView({ block: 'nearest' });
     } }, right());
-    const box = el('section', { class: 'block tick s3' },
+    const box = el('section', { class: 'block tick s3', id: 't-' + t.id },
       el('div', { class: 'tick-head' }, el('h2', {}, t.name),
         el('button', { type: 'button', class: 'star', 'aria-label': `Stop watching ${t.name}`, click: () => { remove(t.id); render(); document.getElementById('undo-ticker')?.focus({ preventScroll: true }); } }, star())),
-      price, el('div', { class: 'tick-foot' }, label, frames, more));
+      price, el('div', { class: 'tick-news' }), el('div', { class: 'tick-foot' }, label, frames, more));
     function frame(f) {
       price.querySelector('tv-mini-chart')?.setAttribute('time-frame', f);
       [...frames.children].forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.frame === f)));
@@ -173,6 +194,7 @@ window.quantaTickers = ({ el, icon, store }) => {
     list.forEach((t, i) => {
       if (!cards.has(t.id)) cards.set(t.id, card(t));
       const box = cards.get(t.id);
+      box.querySelector('.tick-news').replaceChildren(...about(t));
       box.hidden = filter !== 'All' && t.kind !== filter;
       if (grid.children[i] !== box) grid.insertBefore(box, grid.children[i] || null);
     });
@@ -259,10 +281,17 @@ window.quantaTickers = ({ el, icon, store }) => {
     if (list.length) loadWidget();
   }
 
-  return () => {
-    gone = null;
-    if (!list) setup ||= { step: 1, kinds: new Set(), picks: new Set() };
-    render();
-    return [el('header', { class: 'top' }, el('p', {}, 'Your list, kept on this phone'), el('h1', {}, 'Tickers')), body];
+  return {
+    view() {
+      gone = null;
+      if (!list) setup ||= { step: 1, kinds: new Set(), picks: new Set() };
+      render();
+      return [el('header', { class: 'top' }, el('p', {}, 'Your list, kept on this phone'), el('h1', {}, 'Tickers')), body];
+    },
+    refresh() { if (list && !setup) render(); }, // a new edition arrived while this tab was open
+    showAll() { setup = null; filter = 'All'; query = input.value = ''; },
+    watched: (item) => (list || []).filter((t) => hit(t, item)),
+    hit,
+    stocks: () => (list || []).filter((t) => t.kind === 'Stocks'),
   };
 };
