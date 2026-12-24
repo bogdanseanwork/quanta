@@ -56,8 +56,10 @@
   /* Price moves only: green up, red down (Sean, Dec 24, 2026). */
   --up: #17784A;
   --down: #B3312B;
-  --mine: #6B4E1F;
-  --mine-soft: rgba(176, 141, 87, .18);
+  /* Watchlist lines in the news: the Save button's green by day, gold at night (Sean, Dec 24, 2026). */
+  --mine: #23503F;
+  --mine-soft: #E3EFE9;
+  --mine-star: #23503F;
   --button: linear-gradient(180deg, #437D68, #356B58);
   --on-button: #ffffff;
   --button-shadow: inset 0 1px 1px rgba(255, 255, 255, .55), 0 4px 12px rgba(60, 110, 90, .24);
@@ -124,6 +126,7 @@
     --down: #FF857C;
     --mine: #E2D2AC;
     --mine-soft: rgba(214, 196, 153, .15);
+    --mine-star: #D6C499;
     --button: repeating-linear-gradient(0deg, rgba(255, 255, 255, .12) 0 1px, transparent 1px 3px), linear-gradient(112deg, #D3D5D8 0%, #E3D3AE 34%, #D8C293 56%, #E6E3DC 82%, #D3D5D8 100%);
     --on-button: #111214;
     --button-shadow: inset 0 1px 0 rgba(255, 255, 255, .4);

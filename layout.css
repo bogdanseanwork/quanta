@@ -187,7 +187,9 @@ tv-mini-chart { display: block; height: 100%; }
 .linked .mine-row { border-top: 0; margin-bottom: 8px; padding: 0 12px; border-radius: 16px; background: var(--mine-soft); color: var(--mine); }
 .linked .mine-row + li:not(.mine-row) { border-top: 0; }
 .covers { padding: 2px 4px 6px; }
-.mine svg, .earnings h2 svg { flex: none; width: 17px; height: 17px; fill: var(--tag); stroke: var(--tag); stroke-width: 1.6; }
+.mine svg { fill: var(--mine-star); stroke: var(--mine-star); }
+.mine svg, .earnings h2 svg { flex: none; width: 17px; height: 17px; stroke-width: 1.6; }
+.earnings h2 svg { fill: var(--tag); stroke: var(--tag); }
 .tick-news:not(:empty) { display: flex; flex-direction: column; margin: 4px 0 6px; padding: 0 4px; }
 .tick-news a { display: block; min-height: 44px; padding: 8px 0; border-top: 1.5px solid var(--card-line); }
 .tick-news .meta, .tick-news .what { display: block; margin: 0; }
