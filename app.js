@@ -10,9 +10,7 @@
   let loadedAt = 0;
   let offline = false;
   let filter = 'All';
-  let openStory = null;
-  let openBank = null;
-  let reportOpen = false;
+  const openReports = new Set();
   let lastRoute = null;
   const scrolls = {};
 
@@ -59,7 +57,6 @@
     const show = (s) => filter === 'All' || s.kind === filter;
     const stories = data.stories.map((s, i) => ({ ...s, n: i + 1 })).filter(show);
     const others = data.others.filter(show);
-    if (openStory === null && data.stories[0]) openStory = data.stories[0].id;
     return [
       el('header', { class: 'top' },
         el('p', {}, plainDay(data.edition.date, { weekday: 'long', month: 'long', day: 'numeric' }) + '. ' + updated()),
@@ -71,7 +68,7 @@
       el('div', { class: 'stack' },
         stories.map(storyRow),
         !stories.length && el('p', { class: 'block quiet' }, filter === 'All' ? 'Nothing big enough for the top right now.' : `Nothing big in ${filter} right now.`),
-        el('section', { class: 'block last s5 others' },
+        el('section', { class: 'block last paper others' },
           el('h2', {}, 'Other stories'),
           others.length ? el('ul', {}, others.map((o) => el('li', {}, outside(o.url, null,
             el('span', { class: 'grow' }, el('span', { class: 'title' }, o.headline), el('span', { class: 'meta' }, `${o.kind}, news from ${o.source}`)), arrow())))) : el('p', {}, 'No others here.'),
@@ -79,40 +76,28 @@
     ];
   }
   function storyRow(s) {
-    const open = openStory === s.id;
-    const look = Math.min(s.n, 5);
-    return el('section', { class: `block story r${look} s${(s.n - 1) % 5 + 1}` },
-      el('h3', {}, el('button', { type: 'button', id: 's-' + s.id, 'aria-expanded': String(open), click: () => { openStory = open ? '' : s.id; draw('s-' + s.id); } },
+    const open = openReports.has(s.id);
+    const part = (q, a) => el('div', {}, el('h3', {}, q), el('p', {}, a));
+    const toggle = () => {
+      if (open) openReports.delete(s.id); else openReports.add(s.id);
+      draw('more-' + s.id);
+      const block = document.getElementById('s-' + s.id);
+      if (open && block.getBoundingClientRect().top < 0) block.scrollIntoView();
+    };
+    return el('section', { class: `block story r${Math.min(s.n, 5)} s${(s.n - 1) % 4 + 1}`, id: 's-' + s.id },
+      el('div', { class: 'head' },
         el('span', { class: 'slot' }, el('span', { class: 'bubble' }, String(s.n))),
-        el('span', { class: 'grow' }, el('span', { class: 'title' }, s.headline), el('span', { class: 'meta' }, `${s.kind}, ${lower(s.credit)}`)))),
-      open && el('p', { class: 'brief' }, [s.what_is_it, s.what_it_means, s.why_it_matters].join(' ')),
-      open && el('a', { class: 'pill', href: '#/story/' + s.id }, 'See more'));
+        el('div', { class: 'grow' }, el('h2', { class: 'title' }, s.headline), el('p', { class: 'meta' }, `${s.kind}, ${lower(s.credit)}`))),
+      el('div', { class: 'panel' },
+        part('What is it?', s.what_is_it),
+        part('What does it mean?', s.what_it_means),
+        part('Why does it matter?', s.why_it_matters),
+        open && el('div', { class: 'report' }, el('h3', {}, 'Full report'), s.full_report.map((p) => el('p', {}, p)),
+          el('h4', {}, 'Read it at the source'),
+          el('ul', {}, s.links.map((l) => el('li', {}, outside(l.url, null, l.name, arrow()))))),
+        el('button', { type: 'button', class: 'pill tinted', id: 'more-' + s.id, 'aria-expanded': String(open), 'aria-label': `${open ? 'Show less' : 'See more'}: ${s.headline}`, click: toggle }, open ? 'Show less' : 'See more')));
   }
   const lower = (t) => t.replace(/^News/, 'news').replace(/^Research/, 'research');
-
-  function story(id) {
-    const i = data.stories.findIndex((s) => s.id === id);
-    if (i < 0) { location.replace('#/news'); return []; }
-    const s = data.stories[i];
-    const answer = (look, q, a) => el('section', { class: `block answer ${look}` }, el('h2', {}, q), el('p', {}, a));
-    return [
-      el('header', { class: 'hero' },
-        el('a', { class: 'back', href: '#/news', 'aria-label': 'Back to news' }, icon('M15 5l-7 7 7 7')),
-        el('p', { class: 'kicker' }, `Number ${i + 1}, ${s.kind}`),
-        el('h1', {}, s.headline),
-        el('p', { class: 'meta' }, s.credit)),
-      el('div', { class: 'stack' },
-        answer('s5', 'What is it?', s.what_is_it),
-        answer('s4', 'What does it mean?', s.what_it_means),
-        answer('s3', 'Why does it matter?', s.why_it_matters),
-        el('section', { class: 'block last deep report' },
-          el('button', { type: 'button', class: 'more', id: 'more', 'aria-expanded': String(reportOpen), click: () => { reportOpen = !reportOpen; draw('more'); } }, reportOpen ? 'Show less' : 'See more'),
-          reportOpen && el('article', {}, el('h2', {}, 'Full report'), s.full_report.map((p) => el('p', {}, p))),
-          el('div', { class: 'sources' }, el('h3', {}, 'Read it at the source'),
-            el('ul', {}, s.links.map((l) => el('li', {}, outside(l.url, 'pill', l.name, arrow()))))),
-          el('p', { class: 'small' }, 'Written by AI from these sources. Not investment advice.'))),
-    ];
-  }
 
   function ahead() {
     const now = new Date();
@@ -146,23 +131,22 @@
 
   function banks() {
     const looks = ['s3', 's4', 's1', 's2'];
-    if (openBank === null && data.banks[0]) openBank = data.banks[0].id;
     return [
       el('header', { class: 'top long' }, el('p', {}, 'Their latest views, in 30 seconds each'), el('h1', {}, 'What banks and funds think')),
       offlineNotice(),
       el('div', { class: 'stack' }, data.banks.map((b, i) => {
-        const open = openBank === b.id;
         const n = data.stories.findIndex((s) => s.id === b.story) + 1;
-        return el('section', { class: `block bank story ${looks[i % 4]}` },
-          el('h3', {}, el('button', { type: 'button', id: 'b-' + b.id, 'aria-expanded': String(open), click: () => { openBank = open ? '' : b.id; draw('b-' + b.id); } },
+        return el('section', { class: `block bank ${looks[i % 4]}` },
+          el('div', { class: 'head' },
             el('span', { class: 'bubble', 'aria-hidden': 'true' }, b.firm[0]),
-            el('span', { class: 'grow' }, el('span', { class: 'firm' }, `${b.firm}, ${plainDay(b.date, { month: 'long', day: 'numeric' })}`), el('span', { class: 'title' }, b.headline)))),
-          open && el('p', { class: 'brief' }, b.brief),
-          open && b.relates && el('div', { class: 'relates' },
-            n > 0 && el('a', { class: 'bubble', href: '#/story/' + b.story, 'aria-label': `Story ${n}` }, String(n)),
-            el('div', {}, el('h4', {}, 'How it relates to the news'), el('p', {}, b.relates))),
-          open && outside(b.url, 'pill', 'Read their note', arrow()));
-      }), el('p', { class: 'block last deep small' }, "The orange number is the story it connects to. These are the firms' opinions, summed up by AI. Not investment advice.")),
+            el('div', { class: 'grow' }, el('p', { class: 'firm' }, `${b.firm}, ${plainDay(b.date, { month: 'long', day: 'numeric' })}`), el('h2', { class: 'title' }, b.headline))),
+          el('div', { class: 'panel' },
+            el('p', {}, b.brief),
+            b.relates && el('div', { class: 'relates' },
+              n > 0 && el('a', { class: 'bubble', href: '#/story/' + b.story, 'aria-label': `Go to story ${n}` }, String(n)),
+              el('div', {}, el('h3', {}, 'How it relates to the news'), el('p', {}, b.relates))),
+            outside(b.url, 'pill tinted', 'Read their note', arrow())));
+      }), el('p', { class: 'block last deep small' }, "Tap the small number to jump to the story it connects to. These are the firms' opinions, summed up by AI. Not investment advice.")),
     ];
   }
 
@@ -173,17 +157,18 @@
   function draw(focusId) {
     if (!data) return;
     const { page, id } = route();
-    const key = page + (id || '');
-    const moved = key !== lastRoute;
-    if (moved) reportOpen = false;
-    const nodes = { news, ahead, banks, story: () => story(id) }[page]();
-    document.body.classList.toggle('reading', page === 'story');
-    tabs.forEach((t) => (t.hash === '#/' + page ? t.setAttribute('aria-current', 'page') : t.removeAttribute('aria-current')));
-    screen.replaceChildren(...nodes.filter(Boolean));
+    const jump = page === 'story';
+    const tab = jump ? 'news' : page;
+    const moved = tab !== lastRoute || jump;
+    if (jump) { filter = 'All'; history.replaceState(null, '', '#/news'); }
+    tabs.forEach((t) => (t.hash === '#/' + tab ? t.setAttribute('aria-current', 'page') : t.removeAttribute('aria-current')));
+    screen.replaceChildren(...{ news, ahead, banks }[tab]().filter(Boolean));
     if (moved) {
       if (lastRoute !== null) screen.focus({ preventScroll: true });
-      window.scrollTo(0, page === 'story' ? 0 : scrolls[key] || 0);
-      lastRoute = key;
+      lastRoute = tab;
+      const target = jump && document.getElementById('s-' + id);
+      if (target) target.scrollIntoView();
+      else window.scrollTo(0, scrolls[tab] || 0);
     } else if (focusId) document.getElementById(focusId)?.focus({ preventScroll: true });
   }
 
@@ -197,7 +182,6 @@
       loadedAt = Date.now();
       if (!data || next.edition.generated_at !== data.edition.generated_at) {
         data = next;
-        openStory = openBank = null;
         draw();
       } else if (wasOffline !== offline) draw();
     } catch (err) {
@@ -210,7 +194,7 @@
 
   window.addEventListener('hashchange', () => draw());
   window.addEventListener('scroll', () => {
-    if (lastRoute !== null && !document.body.classList.contains('reading')) scrolls[lastRoute] = window.scrollY;
+    if (lastRoute !== null) scrolls[lastRoute] = window.scrollY;
     document.body.classList.toggle('scrolled', window.scrollY > 8);
   }, { passive: true });
   // A home-screen app stays in memory, so check for a new edition each time it is reopened.
