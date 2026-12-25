@@ -1,4 +1,4 @@
 'use strict';
-// Where accounts and visit counts are kept: a Firebase project on the free plan (docs/accounts-setup.md).
-// Both values are public by design; firestore.rules decides who can read what. Leave them empty to switch both features off.
-window.quantaConfig = { projectId: '', apiKey: '' };
+// The address of Quanta's server for accounts and visit counts (server/, docs/accounts-setup.md). Public by design.
+// It must also be in connect-src in index.html. Leave it empty to switch both features off.
+window.quantaConfig = { api: 'https://br-winter-pond-bm7mdink-quanta.compute.c-18.us-east-1.aws.neon.tech' };

@@ -326,9 +326,9 @@
         part('Credit', 'Every story names its sources and links to them. Their articles belong to them. Story coverage is counted with open data from the GDELT Project.'),
         part('Your privacy', ...(account.on ? [
           "Quanta has no ads, and it doesn't sell or share what it knows. It keeps the latest edition, what you've read, the stories you save and your tickers on your phone. It matches your tickers with the news on the phone too. Removing the app deletes them.",
-          'If you make an account, which is optional, your email, your saved stories and your tickers are also kept with Google Firebase, so they can come back on another phone. Your password goes to Google, and Quanta never sees it afterwards. You can delete the account, and everything in it, in Settings.',
+          'If you make an account, which is optional, your email, your saved stories and your tickers are also kept with Neon, the company that runs our database, so they can come back on another phone. Your password is stored scrambled, so nobody can read it back. You can delete the account, and everything in it, in Settings.',
           "Quanta counts visits to see how much it is used: which tabs and stories were opened, for how long, how often, whether it is on the Home Screen, and whether you're signed in. The count has no name or email on it and uses a new random number each day, so one day can't be linked to the next. Turn it off in Settings.",
-          "GitHub hosts the page and Google keeps the accounts and counts, and both log visitors' internet addresses for security. Links open other companies' sites, which have their own rules.",
+          "GitHub hosts the page and Neon keeps the accounts and counts, and both may log visitors' internet addresses for security. Links open other companies' sites, which have their own rules.",
         ] : [
           "Quanta has no accounts, ads or tracking, and it doesn't collect anything about you. It keeps the latest edition, what you've read, the stories you save and your tickers on your phone, and nowhere else. It matches your tickers with the news on the phone too. Removing the app deletes them.",
           "GitHub hosts the page and logs visitors' internet addresses for security. Links open other companies' sites, which have their own rules.",

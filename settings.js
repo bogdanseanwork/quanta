@@ -27,7 +27,7 @@ window.quantaSettings = ({ el, icon, account, stats }) => {
         el('section', { class: 'block paper menu' }, el('ul', {},
           account.on && row('account', 'person', 'Account', account.email() ? `Signed in as ${account.email()}` : 'Keep your saved stories and tickers'),
           row('install', 'phone', 'Add to Home Screen', standalone() ? 'Done on this phone' : 'Use Quanta like an app'),
-          account.on && stats.owner() && row('numbers', 'chart', 'Your numbers', 'How many people use Quanta'),
+          account.on && account.owner() && row('numbers', 'chart', 'Your numbers', 'How many people use Quanta'),
           row('about', 'info', 'About and privacy', 'How stories are picked, and what is kept'))),
         account.on && el('section', { class: 'block paper menu' }, toggle)),
     ];

@@ -1,6 +1,6 @@
 'use strict';
 // Newest version first; the saved copy only when the network is slow or missing.
-const CACHE = 'quanta-v15';
+const CACHE = 'quanta-v16';
 const SHELL = ['./', 'app.js', 'config.js', 'tickers.js', 'account.js', 'stats.js', 'settings.js', 'layout.css', 'theme-gold-glass.css', 'manifest.webmanifest', 'news.json',
   'fonts/gabarito-latin-wght-normal.woff2', 'fonts/gabarito-latin-ext-wght-normal.woff2', 'icons/icon-180.png', 'icons/icon-192.png'];
 const WAIT = 4000;
