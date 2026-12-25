@@ -2,13 +2,57 @@
  "schema": 1,
  "edition": {
   "date": "2026-12-25",
-  "generated_at": "2026-12-25T09:08:14-05:00"
+  "generated_at": "2026-12-25T12:34:56-05:00"
  },
  "stories": [
   {
+   "id": "1224-chips",
+   "kind": "Markets",
+   "score": 73,
+   "headline": "China vows to hit back as Trump backs chip bill",
+   "what_is_it": "President Trump said on Thursday, December 24, that he will sign a bill tightening limits on sales of advanced chips and chipmaking equipment to China. China's Commerce Ministry said Friday that Beijing would take firm countermeasures if it becomes law.",
+   "what_it_means": "The bill, passed unanimously by Congress, would also require companies to track chips to prevent smuggling.",
+   "why_it_matters": "China has weighed new limits on exports of rare earths, materials used in advanced technology, which could hurt tech companies if it follows through.",
+   "full_report": [
+    "China's Commerce Ministry said on Friday that putting the bill into effect would cause major disruption to global supply chains, and that the United States should bear full responsibility. A Foreign Ministry spokesman said the law badly damages relations between the two countries. China did not name a specific step in those comments.",
+    "The bill gives Congress more power over exports of advanced chips and tightens limits on equipment that US allies, including the Netherlands and Japan, sell to China. Companies that could be affected include AMD, Broadcom and ASML. Trump had earlier hesitated, telling the Wall Street Journal on Tuesday that the bill would hurt the US chip industry and relations with China.",
+    "The dispute sits beside a calmer move on tariffs. The two countries agreed to extend their trade truce by six months, to July 10, 2027. A senior US official said the extension does not cover export controls. Trump played down the risk of retaliation, saying he has a good relationship with China's leader.",
+    "Reuters reported on Wednesday, citing two people, that China was considering broad rare earth curbs, possibly including a ban, if the bill is enacted, but could not tell whether it had decided to act. China made 91% of the world's refined rare earths used in magnets in 2024. A related suspension of earlier Chinese curbs expires on January 10."
+   ],
+   "credit": "News from Reuters, AFP and International Business Times, on Yahoo",
+   "links": [
+    {
+     "name": "Reuters, on Yahoo",
+     "url": "https://www.yahoo.com/news/articles/trump-sign-chip-export-controls-175733438.html"
+    },
+    {
+     "name": "AFP, on Yahoo",
+     "url": "https://www.yahoo.com/news/politics/articles/china-vows-retaliate-against-us-141011683.html"
+    },
+    {
+     "name": "IBT, on Yahoo Finance",
+     "url": "https://finance.yahoo.com/economy/policy/articles/trump-extends-china-trade-truce-155912491.html"
+    },
+    {
+     "name": "Reuters, on Yahoo Finance",
+     "url": "https://finance.yahoo.com/energy/articles/exclusive-china-weighs-broader-rare-083943847.html"
+    }
+   ],
+   "tickers": [
+    "NVDA",
+    "AMD",
+    "AVGO",
+    "ASML"
+   ],
+   "change": {
+    "at": "2026-12-25T12:34:56-05:00",
+    "text": "China's Commerce Ministry said Friday that Beijing will take countermeasures if the bill becomes law."
+   }
+  },
+  {
    "id": "1224-oil",
    "kind": "World",
-   "score": 75,
+   "score": 71,
    "headline": "Tanker attacks off Oman leave two crew missing",
    "what_is_it": "Tankers were attacked off Oman on Thursday, December 24, and India said at least two Indian crew members were missing and three were injured on one of them.",
    "what_it_means": "Oil barely moved, with Brent, a global benchmark, settling 15 cents higher at $90.80 a barrel Thursday after falling more than 3% Wednesday.",
@@ -41,66 +85,21 @@
    "tickers": [
     "Oil"
    ]
-  },
-  {
-   "id": "1224-chips",
-   "kind": "Markets",
-   "score": 72,
-   "headline": "Trump says he will sign China chip export bill",
-   "what_is_it": "President Trump told NBC News on Thursday, December 24, that he will sign a bill tightening limits on sales of advanced chips and chipmaking equipment to China, Reuters reported.",
-   "what_it_means": "The bill, passed unanimously by Congress, would also require companies to track chips to prevent smuggling.",
-   "why_it_matters": "China has weighed new limits on exports of rare earths, materials used in advanced technology, which could hurt tech companies if it follows through.",
-   "full_report": [
-    "Trump's comment ended days of doubt. \"I think it's a bill that can cause lots of problems, but I'm going to sign it,\" he told NBC, according to Reuters. The Wall Street Journal had reported that he warned on Tuesday it would likely cause a large trade war.",
-    "The bill gives Congress more power over exports of advanced chips and tightens limits on equipment that US allies, including the Netherlands and Japan, sell to China. Reuters said companies that could be affected include Nvidia, AMD, Broadcom and ASML. China's Commerce Ministry has said the law seriously violates the sovereignty of other countries.",
-    "The dispute sits beside a calmer move on tariffs. On Wednesday, the two countries agreed to extend their trade truce by six months, to July 10, 2027. A senior US official said the extension does not cover export controls, so the chip limits are a separate fight.",
-    "Reuters reported on Wednesday, citing two people, that China was considering broad rare earth curbs, possibly including a ban, but could not tell whether it had decided to act. China made 91% of the world's refined rare earths used in magnets in 2024. A related suspension of earlier Chinese curbs expires on January 10."
-   ],
-   "credit": "News from Reuters and International Business Times, on Yahoo",
-   "links": [
-    {
-     "name": "Reuters, on Yahoo",
-     "url": "https://www.yahoo.com/news/articles/trump-sign-chip-export-controls-175733438.html"
-    },
-    {
-     "name": "IBT, on Yahoo Finance",
-     "url": "https://finance.yahoo.com/economy/policy/articles/trump-extends-china-trade-truce-155912491.html"
-    },
-    {
-     "name": "Reuters, on Yahoo Finance",
-     "url": "https://finance.yahoo.com/energy/articles/exclusive-china-weighs-broader-rare-083943847.html"
-    }
-   ],
-   "tickers": [
-    "NVDA",
-    "AMD",
-    "AVGO",
-    "ASML"
-   ]
   }
  ],
  "others": [
   {
    "kind": "World",
-   "headline": "Russian attacks kill two as Christmas truce nears its end",
-   "source": "ABC News",
-   "url": "https://abcnews.com/International/wireStory/russian-attack-kills-2-moscow-kyiv-trade-accusations-139178234",
+   "headline": "Finland says downed object was highly likely a Russian cruise missile",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/25/finland-says-it-likely-shot-down-an-armed-russian-cruise-missile",
    "tickers": []
   },
   {
-   "kind": "Markets",
-   "headline": "S&P 500 rose 0.71% in short Christmas Eve session",
-   "source": "Yahoo Finance",
-   "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-24-dow-sp-500-nasdaq-santa-claus-rally-121804405.html",
-   "tickers": [
-    "US stocks"
-   ]
-  },
-  {
    "kind": "World",
-   "headline": "Finland says object it shot down was likely Russian missile",
+   "headline": "Russian attacks kill two as both sides report truce violations",
    "source": "ABC News",
-   "url": "https://abcnews.com/International/wireStory/finnish-president-downed-object-russian-cruise-missile-139178340",
+   "url": "https://abcnews.com/International/wireStory/russian-attack-kills-2-moscow-kyiv-trade-accusations-139178234",
    "tickers": []
   }
  ],
