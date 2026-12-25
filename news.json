@@ -1,14 +1,14 @@
 {
  "schema": 1,
  "edition": {
-  "date": "2026-12-24",
-  "generated_at": "2026-12-24T17:32:12-05:00"
+  "date": "2026-12-25",
+  "generated_at": "2026-12-25T09:08:14-05:00"
  },
  "stories": [
   {
    "id": "1224-oil",
    "kind": "World",
-   "score": 73,
+   "score": 75,
    "headline": "Tanker attacks off Oman leave two crew missing",
    "what_is_it": "Tankers were attacked off Oman on Thursday, December 24, and India said at least two Indian crew members were missing and three were injured on one of them.",
    "what_it_means": "Oil barely moved, with Brent, a global benchmark, settling 15 cents higher at $90.80 a barrel Thursday after falling more than 3% Wednesday.",
@@ -77,64 +77,31 @@
     "AVGO",
     "ASML"
    ]
-  },
-  {
-   "id": "1224-close",
-   "kind": "Markets",
-   "score": 70,
-   "headline": "Stocks rise in short Christmas Eve session",
-   "what_is_it": "US stocks closed higher on Thursday, December 24, in a session that ended early at 1 p.m. New York time for Christmas Eve.",
-   "what_it_means": "The S&P 500, an index of large US companies, rose 0.71% to 7,430.93, its second straight daily gain.",
-   "why_it_matters": "It came on the first day of the Santa Claus rally period, a stretch at the turn of the year when stocks have tended to rise, though they fell in each of the last three.",
-   "full_report": [
-    "The Dow Jones Industrial Average gained 432.69 points, or 0.86%, to 50,539.15. The Nasdaq Composite, which leans toward technology companies, rose 0.63% to 25,187.15. The Russell 2000 index of smaller companies added 0.47%.",
-    "The Santa Claus rally period covers the last five trading days of one year and the first two of the next. This year it runs from December 24 through January 5, 2027. Yahoo Finance said hopes for such a rally grew, and pointed to the newly extended US and China trade truce.",
-    "Not every part of the market joined in equally. Chip stocks and the wider artificial intelligence trade were little changed around midday. Rare earth miners had fallen before the opening bell, with MP Materials down about 5%.",
-    "Stock and bond markets are closed on Friday, December 25, and trading resumes Monday, December 28. They will also be closed on January 1, and the bond market closes early on December 31."
-   ],
-   "credit": "News from Yahoo Finance",
-   "links": [
-    {
-     "name": "Yahoo Finance",
-     "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-24-dow-sp-500-nasdaq-santa-claus-rally-121804405.html"
-    }
-   ],
-   "tickers": [
-    "US stocks",
-    "MP"
-   ]
   }
  ],
  "others": [
   {
    "kind": "World",
-   "headline": "Ukraine and Russia accuse each other of breaking Christmas truce",
+   "headline": "Russian attacks kill two as Christmas truce nears its end",
    "source": "ABC News",
-   "url": "https://abcnews.com/International/ukraine-russia-allege-christmas-ceasefire-violations-truce-begins/story?id=139166162",
+   "url": "https://abcnews.com/International/wireStory/russian-attack-kills-2-moscow-kyiv-trade-accusations-139178234",
    "tickers": []
   },
   {
-   "kind": "World",
-   "headline": "Suicide bombing at Pakistan funeral kills at least 27",
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/news/2026/12/24/bomb-kills-at-least-10-people-at-funeral-ceremony-in-northwestern-pakistan",
-   "tickers": []
-  },
-  {
-   "kind": "World",
-   "headline": "Storm cuts power to over 250,000 US customers",
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/news/2026/12/24/raging-storm-leaves-more-than-250000-us-homes-powerless-before-christmas",
-   "tickers": []
-  },
-  {
-   "kind": "Companies",
-   "headline": "Dutch court orders Meta to stop selling smart glasses",
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/news/2026/12/24/dutch-court-orders-meta-to-halt-sales-of-smart-glasses-over-privacy-fears",
+   "kind": "Markets",
+   "headline": "S&P 500 rose 0.71% in short Christmas Eve session",
+   "source": "Yahoo Finance",
+   "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-24-dow-sp-500-nasdaq-santa-claus-rally-121804405.html",
    "tickers": [
-    "META"
+    "US stocks"
    ]
+  },
+  {
+   "kind": "World",
+   "headline": "Finland says object it shot down was likely Russian missile",
+   "source": "ABC News",
+   "url": "https://abcnews.com/International/wireStory/finnish-president-downed-object-russian-cruise-missile-139178340",
+   "tickers": []
   }
  ],
  "banks": [
@@ -154,8 +121,8 @@
    "date": "2026-12-07",
    "headline": "JP Morgan expects stocks to hold up in 2027",
    "brief": "JP Morgan's research team said in an outlook dated December 7 that it remains positive on stocks and other riskier investments for 2027, despite changing financial conditions. The bank targets 8,200 for the S&P 500 index in 2027 and, as of that date, expected the Federal Reserve to raise rates to 4.5% to 4.75% by March.",
-   "relates": "The S&P 500 closed at 7,430.93 on Thursday, Yahoo Finance reported, still well below the bank's 8,200 target.",
-   "story": "1224-close",
+   "relates": "The S&P 500 closed at 7,430.93 on Thursday, December 24, Yahoo Finance reported, still well below the bank's 8,200 target.",
+   "story": "",
    "url": "https://www.jpmorgan.com/insights/global-research/outlook/market-outlook"
   },
   {
@@ -173,21 +140,6 @@
   "checked": "2026-12-23",
   "days": [
    {
-    "day": "Thu",
-    "date": "Dec 24",
-    "events": [
-     {
-      "title": "Christmas truce in Ukraine",
-      "time": "Through Dec 25.",
-      "line": "Both sides already report violations. Does it hold?",
-      "iso": "2026-12-24",
-      "source": "https://knpr.org/npr/2026-12-24/russia-and-ukraine-accuse-each-other-of-violating-christmas-ceasefire"
-     }
-    ],
-    "from": "2026-12-24",
-    "until": "2026-12-24"
-   },
-   {
     "day": "Fri",
     "date": "Dec 25",
     "events": [
@@ -196,8 +148,14 @@
       "time": "All day.",
       "line": "Christmas Day.",
       "iso": "2026-12-25",
-      "source": "https://www.nyse.com/markets/hours-calendars",
-      "story": "1224-close"
+      "source": "https://www.nyse.com/markets/hours-calendars"
+     },
+     {
+      "title": "Christmas truce in Ukraine",
+      "time": "Ends today.",
+      "line": "Both sides report violations. Do heavier strikes resume?",
+      "iso": "2026-12-25",
+      "source": "https://abcnews.com/International/wireStory/russian-attack-kills-2-moscow-kyiv-trade-accusations-139178234"
      }
     ],
     "from": "2026-12-25",
