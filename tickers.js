@@ -1,6 +1,6 @@
 'use strict';
 // The Tickers tab. Prices come from TradingView's free embeddable mini chart, loaded only when this tab opens.
-// The search list (tickers.json) holds US stocks and funds; everything else is listed here. The watchlist stays on the phone.
+// The search list (tickers.json) holds US stocks and funds; everything else is listed here. The watchlist is kept on the phone, and in someone's account if they have one.
 // `about(ticker)` comes from app.js: links from a card to today's stories and the next earnings date.
 window.quantaTickers = ({ el, icon, store, about }) => {
   const WIDGET = 'https://widgets.tradingview-widget.com/w/en/tv-mini-chart.js';
@@ -289,10 +289,17 @@ window.quantaTickers = ({ el, icon, store, about }) => {
       gone = null;
       if (!list) setup ||= { step: 1, kinds: new Set(), picks: new Set() };
       render();
-      return [el('header', { class: 'top' }, el('p', {}, 'Your list, kept on this phone'), el('h1', {}, 'Tickers')), body];
+      return [el('header', { class: 'top' }, el('p', {}, 'The things you follow'), el('h1', {}, 'Tickers')), body];
     },
-    refresh() { if (list && !setup) render(); }, // a new edition arrived while this tab was open
+    refresh() { if (!list) setup ||= { step: 1, kinds: new Set(), picks: new Set() }; if (list ? !setup : true) render(); }, // a new edition arrived while this tab was open
     showAll() { setup = null; filter = 'All'; query = input.value = ''; },
+    list: () => list,
+    replace(next) { // the list from someone's account, or null after signing out
+      list = next;
+      gone = null;
+      setup = null;
+      return store.set('tickers', list);
+    },
     watched: (item) => (list || []).filter((t) => hit(t, item)),
     hit,
     stocks: () => (list || []).filter((t) => t.kind === 'Stocks'),

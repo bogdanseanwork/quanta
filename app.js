@@ -20,13 +20,18 @@
   let lastRoute = null;
   const scrolls = {};
 
-  // Reading progress and saved stories stay on this device only.
+  // Everything is kept on this device. An account, if someone makes one, also keeps saved stories and tickers.
   const store = {
     get(key, fallback) { try { return JSON.parse(localStorage.getItem('quanta-' + key)) ?? fallback; } catch { return fallback; } },
-    set(key, value) { try { localStorage.setItem('quanta-' + key, JSON.stringify(value)); return true; } catch { return false; } },
+    set(key, value) {
+      try { localStorage.setItem('quanta-' + key, JSON.stringify(value)); } catch { return false; }
+      if (key === 'saved' || key === 'tickers') account?.changed();
+      return true;
+    },
   };
+  let account = null;
   let read = store.get('read', {});
-  let saved = store.get('saved', []);
+  let saved = store.get('saved', null) || [];
   let seen = store.get('seen', {});
   const smooth = () => (matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth');
 
@@ -101,6 +106,7 @@
     read[s.id] = version(s);
     store.set('read', read);
     justOpened = s.id;
+    stats.story(s);
   }
   const offlineNotice = () => offline && el('p', { class: 'notice', role: 'status' }, "You're offline. This is the last edition you loaded.");
 
@@ -239,7 +245,7 @@
     const undo = () => { saved = [removed, ...saved]; removed = null; store.set('saved', saved); draw('h-' + saved[0].story.id); };
     const clear = () => { if (clearing) { saved = []; removed = null; store.set('saved', saved); } clearing = !clearing; draw('clear'); };
     return [
-      el('header', { class: 'top' }, el('p', {}, 'Kept on this phone, even offline'), el('h1', {}, 'Saved')),
+      el('header', { class: 'top' }, el('p', {}, account.email() ? 'Kept in your account, and on this phone' : 'Kept on this phone, even offline'), el('h1', {}, 'Saved')),
       offlineNotice(),
       removed && el('div', { class: 'notice', role: 'status' }, 'Removed. ', el('button', { type: 'button', class: 'about-link', id: 'undo', click: undo }, 'Undo')),
       el('div', { class: 'stack' },
@@ -318,18 +324,45 @@
         part('How stories are picked', 'Each story gets a score for how much it moves markets, how many people it affects, how many trusted outlets cover it and how new it is. Only high scores make "Most important".'),
         part('Who writes the briefs', 'AI writes them from the sources linked in each story. It can get things wrong, so check the source before you act on one. Nothing here is investment advice.'),
         part('Credit', 'Every story names its sources and links to them. Their articles belong to them. Story coverage is counted with open data from the GDELT Project.'),
-        part('Your privacy', "Quanta has no accounts, ads or tracking, and it doesn't collect anything about you. It keeps the latest edition, what you've read, the stories you save and your tickers on your phone, and nowhere else. It matches your tickers with the news on the phone too. Removing the app deletes them.", "GitHub hosts the page and logs visitors' internet addresses for security. Links open other companies' sites, which have their own rules.", 'The Tickers tab loads its prices from TradingView, so when you open it TradingView sees your internet address and the symbols on your list. It says it keeps the address only briefly and sets no cookies.'),
+        part('Your privacy', ...(account.on ? [
+          "Quanta has no ads, and it doesn't sell or share what it knows. It keeps the latest edition, what you've read, the stories you save and your tickers on your phone. It matches your tickers with the news on the phone too. Removing the app deletes them.",
+          'If you make an account, which is optional, your email, your saved stories and your tickers are also kept with Google Firebase, so they can come back on another phone. Your password goes to Google, and Quanta never sees it afterwards. You can delete the account, and everything in it, in Settings.',
+          "Quanta counts visits to see how much it is used: which tabs and stories were opened, for how long, how often, whether it is on the Home Screen, and whether you're signed in. The count has no name or email on it and uses a new random number each day, so one day can't be linked to the next. Turn it off in Settings.",
+          "GitHub hosts the page and Google keeps the accounts and counts, and both log visitors' internet addresses for security. Links open other companies' sites, which have their own rules.",
+        ] : [
+          "Quanta has no accounts, ads or tracking, and it doesn't collect anything about you. It keeps the latest edition, what you've read, the stories you save and your tickers on your phone, and nowhere else. It matches your tickers with the news on the phone too. Removing the app deletes them.",
+          "GitHub hosts the page and logs visitors' internet addresses for security. Links open other companies' sites, which have their own rules.",
+        ]), 'The Tickers tab loads its prices from TradingView, so when you open it TradingView sees your internet address and the symbols on your list. It says it keeps the address only briefly and sets no cookies.'),
         el('a', { class: 'pill', href: '#/news' }, 'Back to the news'))),
     ];
   }
   // The edition says what each story is about; matching it with the watchlist happens here, on the phone.
-  const tickers = window.quantaTickers({ el, icon, store, about });
+  const tickers = window.quantaTickers({ el, icon, store, about: newsAbout });
+  const redraw = (always) => { if (always || route().page !== 'account') draw(); };
+  account = window.quantaAccount({
+    el, store, redraw, onSignUp: () => stats.joined(),
+    lists: {
+      saved: { key: (x) => x.story.id, get: () => saved, set: (list) => { saved = list || []; removed = null; return store.set('saved', saved); } },
+      tickers: { key: (t) => t.id, get: tickers.list, set: tickers.replace },
+    },
+  });
+  const stats = window.quantaStats({ el, store, account, redraw, day: nyDay, plainDay });
+  const settings = window.quantaSettings({ el, icon, account, stats });
+  const gear = () => icon('M12 15a3 3 0 1 0 0-6 3 3 0 0 0 0 6zM19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-2.82 1.18V21a2 2 0 0 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0-1.18-2.82H3a2 2 0 0 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 2.82-1.18V3a2 2 0 0 1 4 0v.09a1.65 1.65 0 0 0 2.82 1.18l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0 1.18 2.82H21a2 2 0 0 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z');
+  const EXTRA = ['settings', 'account', 'install', 'numbers', 'about'];
+  let home = 'news'; // where closing the settings goes back to
+  function corner(tab) {
+    const [href, name, picture] = !EXTRA.includes(tab) ? ['#/settings', 'Settings', gear()]
+      : tab === 'settings' ? ['#/' + home, 'Close settings', icon('M6 6l12 12M18 6L6 18')] : ['#/settings', 'Back to settings', icon('M15 5l-7 7 7 7')];
+    const top = screen.querySelector('.top');
+    top.prepend(el('div', { class: 'corner' }, top.firstElementChild, el('a', { href, 'aria-label': name }, picture)));
+  }
   function yours(item) {
     const names = tickers.watched(item).map((t) => t.name);
     if (!names.length) return null;
     return el('span', { class: 'mine' }, star(), el('span', {}, 'On your watchlist: ' + names.slice(0, 2).join(', ') + (names.length > 2 ? ` and ${names.length - 2} more` : '')));
   }
-  function about(t) {
+  function newsAbout(t) {
     const line = (label, text) => [el('span', { class: 'meta' }, label), el('span', { class: 'what' }, text)];
     const stories = data.stories.filter((s) => tickers.hit(t, s)).map((s) => el('a', { href: '#/story/' + s.id }, ...line('In the news', s.headline)));
     const others = data.others.filter((o) => tickers.hit(t, o)).map((o) => outside(o.url, null, ...line(`From ${o.source}`, o.headline)));
@@ -354,7 +387,7 @@
 
   function route() {
     const [, page, id] = location.hash.split('/');
-    return { page: ['news', 'story', 'ahead', 'day', 'earnings', 'banks', 'bank', 'saved', 'tickers', 'ticker', 'about'].includes(page) ? page : 'news', id };
+    return { page: ['news', 'story', 'ahead', 'day', 'earnings', 'banks', 'bank', 'saved', 'tickers', 'ticker', ...EXTRA].includes(page) ? page : 'news', id };
   }
   function draw(focusId) {
     if (!data) return;
@@ -370,9 +403,15 @@
     }
     if (tab === 'tickers' && !moved) { tickers.refresh(); return; } // that tab updates itself, so its prices keep running
     if (tab !== 'saved') removed = null;
-    if (moved) clearing = false;
+    if (moved) {
+      clearing = false;
+      if (!EXTRA.includes(tab)) home = tab;
+      stats.tab(tab);
+      if (tab === 'account') account.refresh();
+    }
     tabs.forEach((t) => (t.hash === '#/' + (tab === 'saved' ? 'news' : tab) ? t.setAttribute('aria-current', 'page') : t.removeAttribute('aria-current')));
-    screen.replaceChildren(...{ news, ahead, banks, about, saved: savedList, tickers: tickers.view }[tab]().filter(Boolean), ...(pending ? [el('button', { type: 'button', class: 'pill ready', click: showPending }, 'New edition ready')] : []));
+    screen.replaceChildren(...{ news, ahead, banks, about, saved: savedList, tickers: tickers.view, settings: settings.menu, install: () => settings.install(draw), account: account.on ? account.view : settings.menu, numbers: account.on ? stats.page : settings.menu }[tab]().filter(Boolean), ...(pending ? [el('button', { type: 'button', class: 'pill ready', click: showPending }, 'New edition ready')] : []));
+    corner(tab);
     if (moved) {
       if (lastRoute !== null) screen.focus({ preventScroll: true });
       lastRoute = tab;
@@ -422,7 +461,7 @@
   // A home-screen app stays in memory, so check for a new edition each time it is reopened.
   document.addEventListener('visibilitychange', () => {
     if (document.visibilityState === 'visible') {
-      if (Date.now() - loadedAt > REFRESH_AFTER) load();
+      if (Date.now() - loadedAt > REFRESH_AFTER) { load(); account.sync(); }
       else draw();
     }
   });
@@ -432,4 +471,5 @@
   if ('scrollRestoration' in history) history.scrollRestoration = 'manual';
   if ('serviceWorker' in navigator) navigator.serviceWorker.register('sw.js').catch((e) => console.error(e));
   load();
+  account.sync();
 })();

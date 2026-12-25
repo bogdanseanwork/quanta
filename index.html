@@ -5,7 +5,7 @@
 <title>Quanta</title>
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="description" content="The news that matters, in 30 seconds a story.">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' https://widgets.tradingview-widget.com; style-src 'self'; style-src-attr 'unsafe-inline'; font-src 'self'; img-src 'self' https://s3-symbol-logo.tradingview.com; connect-src 'self' https://widgets.tradingview-widget.com; frame-src https://widgets.tradingview-widget.com; manifest-src 'self'; worker-src 'self'; base-uri 'none'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' https://widgets.tradingview-widget.com; style-src 'self'; style-src-attr 'unsafe-inline'; font-src 'self'; img-src 'self' https://s3-symbol-logo.tradingview.com; connect-src 'self' https://widgets.tradingview-widget.com https://identitytoolkit.googleapis.com https://securetoken.googleapis.com https://firestore.googleapis.com; frame-src https://widgets.tradingview-widget.com; manifest-src 'self'; worker-src 'self'; base-uri 'none'; form-action 'none'">
 <meta name="referrer" content="no-referrer">
 <meta name="robots" content="noindex">
 <meta name="theme-color" media="(prefers-color-scheme: light)" content="#639A85">
@@ -32,7 +32,11 @@
 <a href="#/tickers"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3.5 17l5.5-6 4 4 7.5-8.5M15 6.5h5.5V12"/></svg><span>Tickers</span></a>
 </nav>
 <noscript><p class="message">Quanta needs JavaScript turned on.</p></noscript>
+<script src="config.js"></script>
 <script src="tickers.js"></script>
+<script src="account.js"></script>
+<script src="stats.js"></script>
+<script src="settings.js"></script>
 <script src="app.js"></script>
 </body>
 </html>
