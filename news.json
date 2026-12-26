@@ -1,87 +1,47 @@
 {
  "schema": 1,
  "edition": {
-  "date": "2026-12-25",
-  "generated_at": "2026-12-25T12:34:56-05:00"
+  "date": "2026-12-26",
+  "generated_at": "2026-12-26T09:09:36-05:00"
  },
  "stories": [
   {
-   "id": "1224-chips",
-   "kind": "Markets",
-   "score": 73,
-   "headline": "China vows to hit back as Trump backs chip bill",
-   "what_is_it": "President Trump said on Thursday, December 24, that he will sign a bill tightening limits on sales of advanced chips and chipmaking equipment to China. China's Commerce Ministry said Friday that Beijing would take firm countermeasures if it becomes law.",
-   "what_it_means": "The bill, passed unanimously by Congress, would also require companies to track chips to prevent smuggling.",
-   "why_it_matters": "China has weighed new limits on exports of rare earths, materials used in advanced technology, which could hurt tech companies if it follows through.",
+   "id": "1226-shipping",
+   "kind": "World",
+   "score": 76,
+   "headline": "Air strike hits fuel ship at a Houthi-held port in Yemen",
+   "what_is_it": "An air strike hit a ship trying to unload fuel at Yemen's Ras Isa port on Friday, December 25, two Yemeni military sources told Reuters. The port supplies areas held by the Houthis, an armed group aligned with Iran, whose TV channel blamed Saudi Arabia.",
+   "what_it_means": "The channel reported two people killed and 10 wounded, while the Saudi-led coalition denied targeting civilians.",
+   "why_it_matters": "Both sides have been hitting ports and energy sites, and more damage could disrupt oil supplies and raise prices when trading resumes.",
    "full_report": [
-    "China's Commerce Ministry said on Friday that putting the bill into effect would cause major disruption to global supply chains, and that the United States should bear full responsibility. A Foreign Ministry spokesman said the law badly damages relations between the two countries. China did not name a specific step in those comments.",
-    "The bill gives Congress more power over exports of advanced chips and tightens limits on equipment that US allies, including the Netherlands and Japan, sell to China. Companies that could be affected include AMD, Broadcom and ASML. Trump had earlier hesitated, telling the Wall Street Journal on Tuesday that the bill would hurt the US chip industry and relations with China.",
-    "The dispute sits beside a calmer move on tariffs. The two countries agreed to extend their trade truce by six months, to July 10, 2027. A senior US official said the extension does not cover export controls. Trump played down the risk of retaliation, saying he has a good relationship with China's leader.",
-    "Reuters reported on Wednesday, citing two people, that China was considering broad rare earth curbs, possibly including a ban, if the bill is enacted, but could not tell whether it had decided to act. China made 91% of the world's refined rare earths used in magnets in 2024. A related suspension of earlier Chinese curbs expires on January 10."
+    "The Houthi channel, Al Masirah, called its casualty count preliminary, and the extent of the damage was unclear. The coalition, which backs Yemen's internationally recognized government, said it takes precautions to protect civilians. It also said on Friday that it had destroyed a Houthi drone heading toward the Riyadh region.",
+    "Fighting resumed in July after several calmer years that followed a 2022 truce arranged by the United Nations. The coalition had already acted against three vessels it accused of smuggling supplies to Ras Isa. The Houthis have threatened Saudi ports on the Red Sea. Last weekend they struck Jazan port, which is linked to a Saudi Aramco refinery, though Saudi state media said operations there were not affected.",
+    "Ships are at risk on the other side of Arabia too. A British agency that monitors shipping said an unidentified projectile hit a tanker off Saudi Arabia's Gulf coast. Iran's military said two tankers caught fire on Friday after striking mines near the Strait of Hormuz. That claim is not confirmed. A day earlier, US Treasury Secretary Scott Bessent had accused Iran's Revolutionary Guards of making false claims about such incidents.",
+    "Oil markets were shut on Friday for Christmas, so prices have not yet reacted. Brent, a global benchmark, settled at $90.80 a barrel on Thursday. Watch for any Houthi response against Saudi ports, and for the first oil prices when trading reopens."
    ],
-   "credit": "News from Reuters, AFP and International Business Times, on Yahoo",
+   "credit": "News from Reuters, Al Jazeera, Shafaq News and Bloomberg",
    "links": [
     {
      "name": "Reuters, on Yahoo",
-     "url": "https://www.yahoo.com/news/articles/trump-sign-chip-export-controls-175733438.html"
+     "url": "https://www.yahoo.com/news/articles/vessel-struck-yemens-ras-isa-122936294.html"
     },
-    {
-     "name": "AFP, on Yahoo",
-     "url": "https://www.yahoo.com/news/politics/articles/china-vows-retaliate-against-us-141011683.html"
-    },
-    {
-     "name": "IBT, on Yahoo Finance",
-     "url": "https://finance.yahoo.com/economy/policy/articles/trump-extends-china-trade-truce-155912491.html"
-    },
-    {
-     "name": "Reuters, on Yahoo Finance",
-     "url": "https://finance.yahoo.com/energy/articles/exclusive-china-weighs-broader-rare-083943847.html"
-    }
-   ],
-   "tickers": [
-    "NVDA",
-    "AMD",
-    "AVGO",
-    "ASML"
-   ],
-   "change": {
-    "at": "2026-12-25T12:34:56-05:00",
-    "text": "China's Commerce Ministry said Friday that Beijing will take countermeasures if the bill becomes law."
-   }
-  },
-  {
-   "id": "1224-oil",
-   "kind": "World",
-   "score": 71,
-   "headline": "Tanker attacks off Oman leave two crew missing",
-   "what_is_it": "Tankers were attacked off Oman on Thursday, December 24, and India said at least two Indian crew members were missing and three were injured on one of them.",
-   "what_it_means": "Oil barely moved, with Brent, a global benchmark, settling 15 cents higher at $90.80 a barrel Thursday after falling more than 3% Wednesday.",
-   "why_it_matters": "More attacks on shipping near the Strait of Hormuz could disrupt oil supplies and push energy prices higher.",
-   "full_report": [
-    "India's Foreign Ministry said the Nicaragua-flagged tanker Al Tarf, with 13 Indian crew, came under attack near Oman. At least eight were rescued, and the injured were taken to Omani hospitals. A British agency that monitors shipping reported two attacks on or near tankers off Oman, one causing multiple casualties.",
-    "Separately, Iranian military officials said at least three tankers struck sea mines in the Strait of Hormuz on routes Iran had not approved. Iran has stepped up attacks on such ships, saying this enforces its authority over the strait and counters a US blockade of its ports.",
-    "Iran says normal shipping will not return until the United States meets its conditions to end the war. Oil traders had taken some comfort from President Trump, who said on Tuesday that he had no immediate plan for new action against Iran. US crude stockpiles also rose last week, when analysts had expected a drop.",
-    "Elsewhere in the region, the Houthis, a Yemeni armed group, claimed attacks on Saudi sites. Oil markets are shut Friday for Christmas. Watch for news of the missing crew and any further attacks on ships when trading resumes."
-   ],
-   "credit": "News from Al Jazeera, Reuters and AOL",
-   "links": [
     {
      "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/24/two-indian-crew-missing-after-tankers-struck-off-oman-coast"
+     "url": "https://www.aljazeera.com/news/2026/12/25/air-attack-kills-two-at-yemen-fuel-port"
+    },
+    {
+     "name": "Shafaq News",
+     "url": "https://shafaq.com/en/World/Iran-reports-fires-on-two-oil-tankers-near-Hormuz"
+    },
+    {
+     "name": "Bloomberg, on Rigzone",
+     "url": "https://www.rigzone.com/news/wire/saudi_port_attacked_as_houthis_step_up_strikes-22-dec-2026-185375-article/"
     },
     {
      "name": "Reuters, on Yahoo Finance",
      "url": "https://finance.yahoo.com/energy/articles/oil-steadies-trump-eases-iran-121026766.html"
-    },
-    {
-     "name": "AOL",
-     "url": "https://www.aol.com/articles/oil-prices-drop-supply-fears-014338000.html"
     }
    ],
-   "change": {
-    "at": "2026-12-24T15:04:54-05:00",
-    "text": "Oil trading has ended for the day. Brent settled at $90.80, up 15 cents."
-   },
    "tickers": [
     "Oil"
    ]
@@ -89,17 +49,40 @@
  ],
  "others": [
   {
-   "kind": "World",
-   "headline": "Finland says downed object was highly likely a Russian cruise missile",
+   "kind": "Markets",
+   "headline": "China warns of supply chain chaos if Trump signs chip export bill",
    "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/news/2026/12/25/finland-says-it-likely-shot-down-an-armed-russian-cruise-missile",
+   "url": "https://www.aljazeera.com/economy/2026/12/25/supply-chain-chaos-china-warns-us-against-signing-export-bill",
+   "tickers": [
+    "NVDA"
+   ]
+  },
+  {
+   "kind": "World",
+   "headline": "Russian missiles hit Kyiv, killing one, soon after Christmas truce ends",
+   "source": "ABC News",
+   "url": "https://abcnews.com/International/wireStory/russia-hits-kyiv-after-christmas-truce-ends-finland-139184061",
    "tickers": []
   },
   {
    "kind": "World",
-   "headline": "Russian attacks kill two as both sides report truce violations",
-   "source": "ABC News",
-   "url": "https://abcnews.com/International/wireStory/russian-attack-kills-2-moscow-kyiv-trade-accusations-139178234",
+   "headline": "Finland investigates a second suspected Russian airspace violation in days",
+   "source": "RFE/RL",
+   "url": "https://www.rferl.org/a/russia-ukraine-ceasefire-finland-airspace-violation-nato/33927967.html",
+   "tickers": []
+  },
+  {
+   "kind": "World",
+   "headline": "US Navy ship seen off Cuba as Trump weighs military action",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/26/us-warship-spotted-off-cuban-coast-as-fears-of-strike-grow",
+   "tickers": []
+  },
+  {
+   "kind": "World",
+   "headline": "Chad says Boko Haram attack killed 56 of its soldiers",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/26/chad-says-56-soldiers-killed-in-boko-haram-attack",
    "tickers": []
   }
  ],
@@ -110,8 +93,8 @@
    "date": "2026-12-14",
    "headline": "Back to favoring US stocks as AI gains spread",
    "brief": "BlackRock's research arm said on December 14 that it again favors holding more US stocks than usual. It thinks the gains from artificial intelligence are spreading from the companies that build it to the companies that use it. Estimates of what the biggest cloud and tech companies will spend through 2030 have roughly tripled in a year to nearly $6 trillion, but few S&P 500 companies report a real benefit from AI so far.",
-   "relates": "Trump told NBC News on Thursday he will sign tighter chip export limits, Reuters reported. A clash with China over chips is a risk to the AI gains BlackRock is counting on.",
-   "story": "1224-chips",
+   "relates": "China warned on Friday of chaos in supply chains if President Trump signs tighter chip export limits, Al Jazeera reported. A clash over chips is a risk to the AI gains BlackRock is counting on.",
+   "story": "",
    "url": "https://www.blackrock.com/corporate/insights/blackrock-investment-institute/global-weekly-commentary"
   },
   {
@@ -130,36 +113,14 @@
    "date": "2026-11-18",
    "headline": "Oil should get cheaper through 2027",
    "brief": "Goldman Sachs said on November 18 that it expects oil prices to ease in 2027. It sees Brent, a global benchmark, averaging $88 a barrel for the year and falling to $78 by early December. Its reason is that Gulf producers have found other routes around the blocked Strait of Hormuz, so supply should outgrow demand. A new escalation with Iran that badly damages oil sites would change that.",
-   "relates": "Attacks on tankers off Oman on Thursday are the kind of risk that could upset the forecast.",
-   "story": "1224-oil",
+   "relates": "Friday's strike on a fuel ship in Yemen, and attacks on tankers in the region, are the kind of risk that could upset the forecast.",
+   "story": "1226-shipping",
    "url": "https://www.goldmansachs.com/insights/articles/oil-is-estimated-to-ease-in-2027-as-suppliers-adapt-to-hormuz-disruption"
   }
  ],
  "ahead": {
   "checked": "2026-12-23",
   "days": [
-   {
-    "day": "Fri",
-    "date": "Dec 25",
-    "events": [
-     {
-      "title": "Markets closed",
-      "time": "All day.",
-      "line": "Christmas Day.",
-      "iso": "2026-12-25",
-      "source": "https://www.nyse.com/markets/hours-calendars"
-     },
-     {
-      "title": "Christmas truce in Ukraine",
-      "time": "Ends today.",
-      "line": "Both sides report violations. Do heavier strikes resume?",
-      "iso": "2026-12-25",
-      "source": "https://abcnews.com/International/wireStory/russian-attack-kills-2-moscow-kyiv-trade-accusations-139178234"
-     }
-    ],
-    "from": "2026-12-25",
-    "until": "2026-12-25"
-   },
    {
     "day": "Mon",
     "date": "Dec 28, 29",
