@@ -1,41 +1,74 @@
 {
  "schema": 1,
  "edition": {
-  "date": "2026-12-26",
-  "generated_at": "2026-12-26T09:09:36-05:00"
+  "date": "2026-12-27",
+  "generated_at": "2026-12-27T09:09:52-05:00"
  },
  "stories": [
   {
-   "id": "1226-shipping",
+   "id": "1227-iraq",
    "kind": "World",
-   "score": 76,
-   "headline": "Air strike hits fuel ship at a Houthi-held port in Yemen",
-   "what_is_it": "An air strike hit a ship trying to unload fuel at Yemen's Ras Isa port on Friday, December 25, two Yemeni military sources told Reuters. The port supplies areas held by the Houthis, an armed group aligned with Iran, whose TV channel blamed Saudi Arabia.",
-   "what_it_means": "The channel reported two people killed and 10 wounded, while the Saudi-led coalition denied targeting civilians.",
-   "why_it_matters": "Both sides have been hitting ports and energy sites, and more damage could disrupt oil supplies and raise prices when trading resumes.",
+   "score": 80,
+   "headline": "Iraq on highest alert after militia warns people near US embassy",
+   "what_is_it": "Iraq put its security forces on their highest alert on Saturday, December 26, and deployed them across Baghdad. Kataib Hezbollah, an armed group backed by Iran, had told people to stay away from the US embassy after some of its members were arrested.",
+   "what_it_means": "The group also gave customers of a bank it links to the prime minister three days to withdraw their money.",
+   "why_it_matters": "Iraq depends on oil sales, and a wider clash could threaten its supplies and push up prices.",
    "full_report": [
-    "The Houthi channel, Al Masirah, called its casualty count preliminary, and the extent of the damage was unclear. The coalition, which backs Yemen's internationally recognized government, said it takes precautions to protect civilians. It also said on Friday that it had destroyed a Houthi drone heading toward the Riyadh region.",
-    "Fighting resumed in July after several calmer years that followed a 2022 truce arranged by the United Nations. The coalition had already acted against three vessels it accused of smuggling supplies to Ras Isa. The Houthis have threatened Saudi ports on the Red Sea. Last weekend they struck Jazan port, which is linked to a Saudi Aramco refinery, though Saudi state media said operations there were not affected.",
-    "Ships are at risk on the other side of Arabia too. A British agency that monitors shipping said an unidentified projectile hit a tanker off Saudi Arabia's Gulf coast. Iran's military said two tankers caught fire on Friday after striking mines near the Strait of Hormuz. That claim is not confirmed. A day earlier, US Treasury Secretary Scott Bessent had accused Iran's Revolutionary Guards of making false claims about such incidents.",
-    "Oil markets were shut on Friday for Christmas, so prices have not yet reacted. Brent, a global benchmark, settled at $90.80 a barrel on Thursday. Watch for any Houthi response against Saudi ports, and for the first oil prices when trading reopens."
+    "The warning told residents to keep at least 250 metres from the embassy from 6 PM local time on Saturday. That deadline passed without incident, Al Jazeera reported on Sunday. The group also told staff at companies it ties to Prime Minister Ali al-Zaidi to quit. An Iraqi official told Al Jazeera that leaders of the group were among those arrested.",
+    "Al-Zaidi took office in May and promised to bring armed groups under state control by June 30, 2027. This month he broke up three brigades staffed by Kataib Hezbollah, following an investigation into oil smuggling. On Friday the group claimed a drone attack on a US base in Kuwait. That claim has not been confirmed.",
+    "Oil is already part of the strain. A government spokesperson said on Thursday that 13 drones had targeted tankers in Iraqi waters and put losses at $700 million. A bloc in parliament disputes that any state losses have been verified. Accounts also differ on exports: Al Jazeera reported a two-day halt, while the Oil Ministry said on December 23 that shipments had continued.",
+    "Watch whether the bank deadline, which would end around Tuesday, December 29, passes calmly. Iran's foreign minister has urged dialogue and offered to help arrange talks. One analyst expects mediators to seek the release of the detained members."
    ],
-   "credit": "News from Reuters, Al Jazeera, Shafaq News and Bloomberg",
+   "credit": "News from Al Jazeera, The Hill and Shafaq News",
    "links": [
     {
-     "name": "Reuters, on Yahoo",
-     "url": "https://www.yahoo.com/news/articles/vessel-struck-yemens-ras-isa-122936294.html"
+     "name": "Al Jazeera, on the standoff",
+     "url": "https://www.aljazeera.com/news/2026/12/27/iraqs-pm-walks-a-tightrope-in-escalating-kataib-hezbollah-standoff"
     },
     {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/25/air-attack-kills-two-at-yemen-fuel-port"
+     "name": "Al Jazeera, on Yahoo",
+     "url": "https://www.yahoo.com/news/world/articles/iraq-deploys-forces-kataib-hezbollah-235303820.html"
+    },
+    {
+     "name": "The Hill, on Yahoo",
+     "url": "https://www.yahoo.com/news/us/articles/iraq-deploys-security-forces-iran-145804640.html"
     },
     {
      "name": "Shafaq News",
-     "url": "https://shafaq.com/en/World/Iran-reports-fires-on-two-oil-tankers-near-Hormuz"
+     "url": "https://shafaq.com/en/Iraq/Badr-bloc-challenges-Iraq-s-700-million-tanker-loss-estimate"
+    }
+   ],
+   "tickers": [
+    "Oil"
+   ]
+  },
+  {
+   "id": "1227-riyadh",
+   "kind": "World",
+   "score": 72,
+   "headline": "Debris from Houthi missile kills two women in Saudi capital",
+   "what_is_it": "Debris from a missile shot down over the Saudi capital, Riyadh, killed two women on Saturday, December 26, Saudi authorities said. They blamed the Houthis, an armed group aligned with Iran that controls Yemen's capital, Sanaa.",
+   "what_it_means": "The debris also injured 24 people and damaged buildings, in the first deadly attack on the city since October.",
+   "why_it_matters": "The Houthis often target energy sites in Saudi Arabia, an oil-rich country, so further strikes could disrupt supplies and raise oil prices.",
+   "full_report": [
+    "Saudi Civil Defence said the women were Egyptian and Syrian, and that eight of the injured were Saudis. It reported damage to buildings but did not say where the debris landed. The Houthis said they had attacked two power stations in Riyadh and a military site in the south, in response to Saudi bombing of power plants in Yemen.",
+    "Saudi Arabia leads a coalition that supports Yemen's internationally recognized government. A truce in April 2022 brought relative calm, but fighting resumed in July. A Houthi strike on Riyadh's airport in October killed 14 people. United Nations agencies say the renewed war has displaced about 440,000 people in Yemen.",
+    "Both sides report civilian deaths. A Houthi-run TV channel said Saudi strikes on Sanaa killed a child on Saturday. Yemen's government forces said a Houthi drone hit a school sheltering displaced people in the city of Taiz, killing seven and wounding 60. The coalition also said it had acted against four vessels it accused of supplying the Houthis, without saying what it did.",
+    "The Houthis warned of more escalation unless Saudi Arabia stops its attacks and eases limits on ports they hold. Brent, a global oil benchmark, settled at $90.80 a barrel on Thursday, before this attack. Watch for the first prices when trading reopens."
+   ],
+   "credit": "News from Al Jazeera, AFP, dpa and Reuters",
+   "links": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/26/missile-debris-kills-two-women-in-riyadh-as-yemen-fighting-intensifies"
     },
     {
-     "name": "Bloomberg, on Rigzone",
-     "url": "https://www.rigzone.com/news/wire/saudi_port_attacked_as_houthis_step_up_strikes-22-dec-2026-185375-article/"
+     "name": "AFP, on Yahoo",
+     "url": "https://www.yahoo.com/news/world/articles/houthi-missile-debris-kills-2-195901450.html"
+    },
+    {
+     "name": "dpa, on Yahoo",
+     "url": "https://www.yahoo.com/news/world/articles/debris-intercepted-houthi-missile-kills-164823360.html"
     },
     {
      "name": "Reuters, on Yahoo Finance",
@@ -49,40 +82,17 @@
  ],
  "others": [
   {
-   "kind": "Markets",
-   "headline": "China warns of supply chain chaos if Trump signs chip export bill",
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/economy/2026/12/25/supply-chain-chaos-china-warns-us-against-signing-export-bill",
-   "tickers": [
-    "NVDA"
-   ]
-  },
-  {
    "kind": "World",
-   "headline": "Russian missiles hit Kyiv, killing one, soon after Christmas truce ends",
-   "source": "ABC News",
-   "url": "https://abcnews.com/International/wireStory/russia-hits-kyiv-after-christmas-truce-ends-finland-139184061",
+   "headline": "Israel bombs eastern Lebanon a day after killing Hezbollah's military commander",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/27/israel-pounds-lebanons-bekaa-after-killing-top-hezbollah-commander",
    "tickers": []
   },
   {
    "kind": "World",
-   "headline": "Finland investigates a second suspected Russian airspace violation in days",
-   "source": "RFE/RL",
-   "url": "https://www.rferl.org/a/russia-ukraine-ceasefire-finland-airspace-violation-nato/33927967.html",
-   "tickers": []
-  },
-  {
-   "kind": "World",
-   "headline": "US Navy ship seen off Cuba as Trump weighs military action",
+   "headline": "More US lawmakers from both parties warn Trump against attacking Cuba",
    "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/news/2026/12/26/us-warship-spotted-off-cuban-coast-as-fears-of-strike-grow",
-   "tickers": []
-  },
-  {
-   "kind": "World",
-   "headline": "Chad says Boko Haram attack killed 56 of its soldiers",
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/news/2026/12/26/chad-says-56-soldiers-killed-in-boko-haram-attack",
+   "url": "https://www.aljazeera.com/news/2026/12/26/us-lawmakers-increasingly-warn-trump-against-taking-military-action-in-cuba",
    "tickers": []
   }
  ],
@@ -93,7 +103,7 @@
    "date": "2026-12-14",
    "headline": "Back to favoring US stocks as AI gains spread",
    "brief": "BlackRock's research arm said on December 14 that it again favors holding more US stocks than usual. It thinks the gains from artificial intelligence are spreading from the companies that build it to the companies that use it. Estimates of what the biggest cloud and tech companies will spend through 2030 have roughly tripled in a year to nearly $6 trillion, but few S&P 500 companies report a real benefit from AI so far.",
-   "relates": "China warned on Friday of chaos in supply chains if President Trump signs tighter chip export limits, Al Jazeera reported. A clash over chips is a risk to the AI gains BlackRock is counting on.",
+   "relates": "No story in this edition is about AI. China's warning on Friday over US chip export limits, reported by Al Jazeera, is a risk to this view.",
    "story": "",
    "url": "https://www.blackrock.com/corporate/insights/blackrock-investment-institute/global-weekly-commentary"
   },
@@ -103,8 +113,8 @@
    "date": "2026-12-07",
    "headline": "JP Morgan expects stocks to hold up in 2027",
    "brief": "JP Morgan's research team said in an outlook dated December 7 that it remains positive on stocks and other riskier investments for 2027, despite changing financial conditions. The bank targets 8,200 for the S&P 500 index in 2027 and, as of that date, expected the Federal Reserve to raise rates to 4.5% to 4.75% by March.",
-   "relates": "The S&P 500 closed at 7,430.93 on Thursday, December 24, Yahoo Finance reported, still well below the bank's 8,200 target.",
-   "story": "",
+   "relates": "The outlook also has Brent oil averaging $72 a barrel in 2027. Brent settled at $90.80 on Thursday, Reuters reported, and the standoff in Iraq is a risk to that lower forecast.",
+   "story": "1227-iraq",
    "url": "https://www.jpmorgan.com/insights/global-research/outlook/market-outlook"
   },
   {
@@ -113,8 +123,8 @@
    "date": "2026-11-18",
    "headline": "Oil should get cheaper through 2027",
    "brief": "Goldman Sachs said on November 18 that it expects oil prices to ease in 2027. It sees Brent, a global benchmark, averaging $88 a barrel for the year and falling to $78 by early December. Its reason is that Gulf producers have found other routes around the blocked Strait of Hormuz, so supply should outgrow demand. A new escalation with Iran that badly damages oil sites would change that.",
-   "relates": "Friday's strike on a fuel ship in Yemen, and attacks on tankers in the region, are the kind of risk that could upset the forecast.",
-   "story": "1226-shipping",
+   "relates": "Saturday's deadly missile attack on Riyadh, reported by Al Jazeera, is the kind of escalation that could upset the forecast if oil sites are badly damaged.",
+   "story": "1227-riyadh",
    "url": "https://www.goldmansachs.com/insights/articles/oil-is-estimated-to-ease-in-2027-as-suppliers-adapt-to-hormuz-disruption"
   }
  ],
