@@ -2,13 +2,67 @@
  "schema": 1,
  "edition": {
   "date": "2026-12-28",
-  "generated_at": "2026-12-28T09:10:04-05:00"
+  "generated_at": "2026-12-28T12:35:20-05:00"
  },
  "stories": [
   {
+   "id": "1228-cuba",
+   "kind": "World",
+   "score": 77,
+   "headline": "Cuba cuts ties with US after American jets bomb Havana shipyard",
+   "what_is_it": "Cuba cut diplomatic ties with the US on Monday, December 28, hours after American jets bombed a naval shipyard in Havana, its capital. President Donald Trump says the site was part of an attack drone program that threatened the US, which Cuba denies.",
+   "what_it_means": "Cuba says it will expel all American diplomats and stop accepting deportation flights, and its president said one person was injured in the strike.",
+   "why_it_matters": "US stocks slipped and travel shares fell after the strike, and a wider conflict could unsettle markets further.",
+   "full_report": [
+    "Defense Secretary Pete Hegseth said F-35 jets carried out the attack. Trump said 32 precision-guided bombs destroyed four warehouses holding weapons. General Dan Caine said nobody fired at US aircraft or ships, and all the planes returned. Foreign Minister Bruno Rodriguez announced the diplomatic break at a news conference in Havana on Monday morning.",
+    "The two countries had restored formal relations in July 2015. Washington has tightened its embargo on Cuba this year, and supplies of Venezuelan oil were cut off after a US raid removed President Nicolas Maduro.",
+    "Trump said there was a very strong indication that Cuba would have acted at some point, but he acknowledged the US had found no statement that it was going to attack. President Miguel Diaz-Canel said Cuba has no offensive weapons and wants to avoid escalation. UN Secretary-General Antonio Guterres said the strike broke international law. Senator Chuck Schumer said he was not alerted beforehand.",
+    "As of 11:47 AM on Monday, the S&P 500 was down 0.4% and Norwegian Cruise Line was down 4%. Brent, a global oil benchmark, was down 0.7% at $87.58 a barrel. US airlines were barred from Cuban airspace until 2 PM. Cuba has asked for an emergency UN Security Council meeting. Trump said the US is not finished if Cuba does not come up with the right answers."
+   ],
+   "credit": "News from ABC News, AP, Yahoo News and Investing.com",
+   "links": [
+    {
+     "name": "Investing.com, on Yahoo: Cuba cuts ties",
+     "url": "https://www.yahoo.com/news/politics/articles/cuba-severs-us-diplomatic-ties-152534384.html"
+    },
+    {
+     "name": "Yahoo News, live updates",
+     "url": "https://www.yahoo.com/news/politics/live/trump-says-he-ordered-us-to-launch-precision-strike-on-cuba-live-updates-143038679.html"
+    },
+    {
+     "name": "ABC News, live updates",
+     "url": "https://abcnews.com/International/live-updates/cuba-strike-live-updates-trump-us-targeted-cuban/?id=139205514"
+    },
+    {
+     "name": "ABC News, on the strike",
+     "url": "https://abcnews.com/International/us-launches-precision-strike-cuba-trump/story?id=139204908"
+    },
+    {
+     "name": "AP, on ABC News: markets",
+     "url": "https://abcnews.com/Business/wireStory/asian-shares-us-futures-slip-oil-prices-rise-139204696"
+    },
+    {
+     "name": "Yahoo Finance: flight ban",
+     "url": "https://finance.yahoo.com/markets/live/stock-market-today-monday-december-28-dow-sp-500-nasdaq-cuba-strike-143308358.html"
+    }
+   ],
+   "tickers": [
+    "AAL",
+    "CCL",
+    "RCL",
+    "NCLH",
+    "US stocks",
+    "Oil"
+   ],
+   "change": {
+    "at": "2026-12-28T12:35:20-05:00",
+    "text": "Cuba cut diplomatic ties with the US and said it will expel all American diplomats."
+   }
+  },
+  {
    "id": "1228-chips",
    "kind": "Companies",
-   "score": 78,
+   "score": 72,
    "headline": "Trump lets tougher China chip export limits become law without signing",
    "what_is_it": "President Donald Trump said on Sunday, December 27, that he will not sign a bill tightening limits on advanced chip sales to China, but will let it become law. The new limits are set to take effect on Friday, January 1.",
    "what_it_means": "The Commerce Department will not be able to license sales of top chips, such as Nvidia's Blackwell line, to companies in China.",
@@ -17,9 +71,9 @@
     "The Senate approved the Export Controls Modernization Act unanimously and the House passed it 331-0. Older chips such as Nvidia's H200 could still be sold to China, but only after Congress gets 15 days' notice. The law also limits Chinese companies' use of advanced US chips through cloud services, and requires tracking of advanced data center chips shipped abroad.",
     "The rules reach beyond US companies. American allies have 150 days to comply. ASML, a Dutch maker of chip equipment, might have to stop selling or servicing some less advanced machines in China. Tokyo Electron, a Japanese equipment maker, gets more than a third of its sales there. The law appears to spare certain foreign-owned chip factories in China.",
     "Trump had said on December 24 that he would sign. He now argues the bill is unnecessary, harms relations with China and would hurt American farmers. China's Commerce Ministry predicts chaos in global supply chains. Some analysts say Beijing could limit exports of rare earths, metals used in chipmaking, while one Sydney researcher expects a measured response. An analyst at Counterpoint Research says the rules would make AI in China slower and costlier to build.",
-    "AI-related shares fell in Asian trading on Monday, December 28, and South Korea's main index lost 2.1%. Watch for China's response once the law takes effect on Friday. A trade truce between the two countries runs until July 10."
+    "AI-related shares fell in Asian trading on Monday, December 28, and South Korea's main index lost 2.1%. In New York, Nvidia was down 0.9% and AMD 2.2% as of 11:47 AM. Trump also drew a protest from Taiwan by calling it part of China in his post about the law. Watch for Beijing's response once the law takes effect on Friday. A trade truce between the two countries runs until July 10."
    ],
-   "credit": "News from ABC News and AP",
+   "credit": "News from ABC News, AP and Al Jazeera",
    "links": [
     {
      "name": "ABC News, on Trump's decision",
@@ -32,6 +86,10 @@
     {
      "name": "AP, on ABC News: markets",
      "url": "https://abcnews.com/Business/wireStory/asian-shares-us-futures-slip-oil-prices-rise-139204696"
+    },
+    {
+     "name": "Al Jazeera, on Taiwan's protest",
+     "url": "https://www.aljazeera.com/news/2026/12/28/taiwan-rejects-erroneous-remarks-after-trump-post-calls-it-part-of-china"
     }
    ],
    "tickers": [
@@ -40,63 +98,40 @@
     "AMD",
     "ASML"
    ]
-  },
-  {
-   "id": "1228-cuba",
-   "kind": "World",
-   "score": 77,
-   "headline": "US bombs Havana shipyard, saying Cuba was building attack drones there",
-   "what_is_it": "The US bombed a naval shipyard in Havana, Cuba's capital, early on Monday, December 28. President Donald Trump said the site was being used to build drones that could threaten the US, which Cuba denies.",
-   "what_it_means": "Cuban President Miguel Diaz-Canel said one person was injured, and US airlines were barred from Cuban airspace until at least Monday afternoon.",
-   "why_it_matters": "US stock futures, which are bets on where shares will open, fell after the strike, and a wider conflict could unsettle markets further.",
-   "full_report": [
-    "Defense Secretary Pete Hegseth said F-35 jets carried out the attack. Trump told Fox News that they dropped 32 precision-guided bombs and that Cuba did not shoot back. The US told senior Cuban leaders in advance, and leading members of Congress were notified shortly before. American Airlines canceled all 24 of its Cuba flights for Monday.",
-    "Washington has tightened its embargo on Cuba this year. Supplies of Venezuelan oil were also cut off after a US raid removed President Nicolas Maduro. Axios, citing unnamed US officials, reported earlier this year that Cuba had been getting attack drones from Russia and Iran since 2023.",
-    "US officials have not given evidence that Cuba was about to attack. Diaz-Canel said his country has no offensive weapons to use against the US and wants to avoid escalation. Russia, China and Mexico criticized the strike. In Congress, several Florida Republicans backed it, while Democrats and Republican Senator Mike Lee questioned it.",
-    "Early on Monday, S&P 500 futures were down 0.6%, and shares of cruise lines fell. Oil jumped briefly, then eased: Brent, a global benchmark, was at $90.61 a barrel at 8:02 AM. Sources told ABC News the action is limited for now, but Trump threatened a much stronger attack if Cuba makes any offensive move. The White House said he would hold a press conference on Cuba."
-   ],
-   "credit": "News from ABC News, RFE/RL, AP and Reuters",
-   "links": [
-    {
-     "name": "ABC News",
-     "url": "https://abcnews.com/International/us-launches-precision-strike-cuba-trump/story?id=139204908"
-    },
-    {
-     "name": "ABC News, live updates",
-     "url": "https://abcnews.com/International/live-updates/cuba-strike-live-updates-trump-us-targeted-cuban/?id=139205514"
-    },
-    {
-     "name": "RFE/RL",
-     "url": "https://www.rferl.org/a/us-attack--cuba-russia-iran-drones-havana/33929186.html"
-    },
-    {
-     "name": "AP, on ABC News: markets",
-     "url": "https://abcnews.com/Business/wireStory/asian-shares-us-futures-slip-oil-prices-rise-139204696"
-    },
-    {
-     "name": "Reuters, on AOL: oil",
-     "url": "https://www.aol.com/articles/oil-falls-us-push-direct-022222000.html"
-    }
-   ],
-   "tickers": [
-    "AAL",
-    "CCL",
-    "RCL",
-    "NCLH",
-    "US stocks",
-    "Oil"
-   ]
   }
  ],
  "others": [
   {
    "kind": "Markets",
-   "headline": "Oil holds near $90 as Iran refuses talks unless sanctions are lifted",
+   "headline": "US stocks slip after Cuba strike as chip and cruise shares fall",
+   "source": "AP, on ABC News",
+   "url": "https://abcnews.com/Business/wireStory/asian-shares-us-futures-slip-oil-prices-rise-139204696",
+   "tickers": [
+    "US stocks",
+    "NVDA",
+    "MU",
+    "AMD",
+    "CCL",
+    "RCL",
+    "NCLH",
+    "Oil"
+   ]
+  },
+  {
+   "kind": "World",
+   "headline": "Iran refuses talks unless the US lifts sanctions and its naval blockade",
    "source": "Reuters, on AOL",
    "url": "https://www.aol.com/articles/oil-falls-us-push-direct-022222000.html",
    "tickers": [
     "Oil"
    ]
+  },
+  {
+   "kind": "Companies",
+   "headline": "Trump could raise tariffs on Canadian vehicles and auto parts on January 1",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/28/trump-canada-auto-tariffs-jan-1.html",
+   "tickers": []
   },
   {
    "kind": "Companies",
@@ -106,13 +141,6 @@
    "tickers": [
     "NVDA"
    ]
-  },
-  {
-   "kind": "World",
-   "headline": "Russian attacks kill at least 13 in Ukraine after Christmas truce ends",
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/news/2026/12/27/russian-attacks-kill-at-least-12-across-ukraine",
-   "tickers": []
   }
  ],
  "banks": [
@@ -122,7 +150,7 @@
    "date": "2026-12-14",
    "headline": "Back to favoring US stocks as AI gains spread",
    "brief": "BlackRock's research arm said on December 14 that it again favors holding more US stocks than usual. It thinks the gains from artificial intelligence are spreading from the companies that build it to the companies that use it. Estimates of what the biggest cloud and tech companies will spend through 2030 have roughly tripled in a year to nearly $6 trillion, but few S&P 500 companies report a real benefit from AI so far.",
-   "relates": "The new chip limits on China cut against this view if they slow AI sales abroad. AP reported that AI-related shares fell in Asia on Monday.",
+   "relates": "The new chip limits on China cut against this view if they slow AI sales abroad. AP reported Nvidia down 0.9% as of 11:47 AM on Monday.",
    "story": "1228-chips",
    "url": "https://www.blackrock.com/corporate/insights/blackrock-investment-institute/global-weekly-commentary"
   },
@@ -132,7 +160,7 @@
    "date": "2026-12-07",
    "headline": "JP Morgan expects stocks to hold up in 2027",
    "brief": "JP Morgan's research team said in an outlook dated December 7 that it remains positive on stocks and other riskier investments for 2027, despite changing financial conditions. The bank targets 8,200 for the S&P 500 index in 2027 and, as of that date, expected the Federal Reserve to raise rates to 4.5% to 4.75% by March.",
-   "relates": "The strike on Cuba is an early test of that optimism. AP reported S&P 500 futures down 0.6% early on Monday.",
+   "relates": "The strike on Cuba is an early test of that optimism. AP reported the S&P 500 down 0.4% as of 11:47 AM on Monday.",
    "story": "1228-cuba",
    "url": "https://www.jpmorgan.com/insights/global-research/outlook/market-outlook"
   },
@@ -142,7 +170,7 @@
    "date": "2026-11-18",
    "headline": "Oil should get cheaper through 2027",
    "brief": "Goldman Sachs said on November 18 that it expects oil prices to ease in 2027. It sees Brent, a global benchmark, averaging $88 a barrel for the year and falling to $78 by early December. Its reason is that Gulf producers have found other routes around the blocked Strait of Hormuz, so supply should outgrow demand. A new escalation with Iran that badly damages oil sites would change that.",
-   "relates": "Oil jumped only briefly after the strike on Cuba, and Reuters had Brent at $90.61 on Monday morning. Iran's refusal to negotiate is the bigger risk to this forecast.",
+   "relates": "Oil did not hold its early jump after the strike on Cuba. AP had Brent at $87.58 late on Monday morning. Iran's refusal to negotiate is the bigger risk to this forecast.",
    "story": "1228-cuba",
    "url": "https://www.goldmansachs.com/insights/articles/oil-is-estimated-to-ease-in-2027-as-suppliers-adapt-to-hormuz-disruption"
   }
@@ -206,6 +234,13 @@
       "iso": "2027-01-01",
       "source": "https://abcnews.com/International/wireStory/new-us-chip-export-curbs-impact-china-world-139205989",
       "story": "1228-chips"
+     },
+     {
+      "title": "Canada car tariffs due",
+      "time": "All day.",
+      "line": "Trump has said duties on Canadian vehicles and parts will rise to 50%. Does he follow through?",
+      "iso": "2027-01-01",
+      "source": "https://finance.yahoo.com/economy/policy/articles/trump-threat-double-canadian-auto-160010476.html"
      }
     ],
     "from": "2027-01-01",
