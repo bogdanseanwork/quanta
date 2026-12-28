@@ -1,98 +1,117 @@
 {
  "schema": 1,
  "edition": {
-  "date": "2026-12-27",
-  "generated_at": "2026-12-27T09:09:52-05:00"
+  "date": "2026-12-28",
+  "generated_at": "2026-12-28T09:10:04-05:00"
  },
  "stories": [
   {
-   "id": "1227-iraq",
-   "kind": "World",
-   "score": 80,
-   "headline": "Iraq on highest alert after militia warns people near US embassy",
-   "what_is_it": "Iraq put its security forces on their highest alert on Saturday, December 26, and deployed them across Baghdad. Kataib Hezbollah, an armed group backed by Iran, had told people to stay away from the US embassy after some of its members were arrested.",
-   "what_it_means": "The group also gave customers of a bank it links to the prime minister three days to withdraw their money.",
-   "why_it_matters": "Iraq depends on oil sales, and a wider clash could threaten its supplies and push up prices.",
+   "id": "1228-chips",
+   "kind": "Companies",
+   "score": 78,
+   "headline": "Trump lets tougher China chip export limits become law without signing",
+   "what_is_it": "President Donald Trump said on Sunday, December 27, that he will not sign a bill tightening limits on advanced chip sales to China, but will let it become law. The new limits are set to take effect on Friday, January 1.",
+   "what_it_means": "The Commerce Department will not be able to license sales of top chips, such as Nvidia's Blackwell line, to companies in China.",
+   "why_it_matters": "Chipmakers could lose sales in China, and Beijing has warned it will retaliate, which could disrupt technology supply chains.",
    "full_report": [
-    "The warning told residents to keep at least 250 metres from the embassy from 6 PM local time on Saturday. That deadline passed without incident, Al Jazeera reported on Sunday. The group also told staff at companies it ties to Prime Minister Ali al-Zaidi to quit. An Iraqi official told Al Jazeera that leaders of the group were among those arrested.",
-    "Al-Zaidi took office in May and promised to bring armed groups under state control by June 30, 2027. This month he broke up three brigades staffed by Kataib Hezbollah, following an investigation into oil smuggling. On Friday the group claimed a drone attack on a US base in Kuwait. That claim has not been confirmed.",
-    "Oil is already part of the strain. A government spokesperson said on Thursday that 13 drones had targeted tankers in Iraqi waters and put losses at $700 million. A bloc in parliament disputes that any state losses have been verified. Accounts also differ on exports: Al Jazeera reported a two-day halt, while the Oil Ministry said on December 23 that shipments had continued.",
-    "Watch whether the bank deadline, which would end around Tuesday, December 29, passes calmly. Iran's foreign minister has urged dialogue and offered to help arrange talks. One analyst expects mediators to seek the release of the detained members."
+    "The Senate approved the Export Controls Modernization Act unanimously and the House passed it 331-0. Older chips such as Nvidia's H200 could still be sold to China, but only after Congress gets 15 days' notice. The law also limits Chinese companies' use of advanced US chips through cloud services, and requires tracking of advanced data center chips shipped abroad.",
+    "The rules reach beyond US companies. American allies have 150 days to comply. ASML, a Dutch maker of chip equipment, might have to stop selling or servicing some less advanced machines in China. Tokyo Electron, a Japanese equipment maker, gets more than a third of its sales there. The law appears to spare certain foreign-owned chip factories in China.",
+    "Trump had said on December 24 that he would sign. He now argues the bill is unnecessary, harms relations with China and would hurt American farmers. China's Commerce Ministry predicts chaos in global supply chains. Some analysts say Beijing could limit exports of rare earths, metals used in chipmaking, while one Sydney researcher expects a measured response. An analyst at Counterpoint Research says the rules would make AI in China slower and costlier to build.",
+    "AI-related shares fell in Asian trading on Monday, December 28, and South Korea's main index lost 2.1%. Watch for China's response once the law takes effect on Friday. A trade truce between the two countries runs until July 10."
    ],
-   "credit": "News from Al Jazeera, The Hill and Shafaq News",
+   "credit": "News from ABC News and AP",
    "links": [
     {
-     "name": "Al Jazeera, on the standoff",
-     "url": "https://www.aljazeera.com/news/2026/12/27/iraqs-pm-walks-a-tightrope-in-escalating-kataib-hezbollah-standoff"
+     "name": "ABC News, on Trump's decision",
+     "url": "https://abcnews.com/Politics/trump-sign-chip-export-control-bill-become-law/story?id=139199507"
     },
     {
-     "name": "Al Jazeera, on Yahoo",
-     "url": "https://www.yahoo.com/news/world/articles/iraq-deploys-forces-kataib-hezbollah-235303820.html"
+     "name": "AP, on ABC News: what the law does",
+     "url": "https://abcnews.com/International/wireStory/new-us-chip-export-curbs-impact-china-world-139205989"
     },
     {
-     "name": "The Hill, on Yahoo",
-     "url": "https://www.yahoo.com/news/us/articles/iraq-deploys-security-forces-iran-145804640.html"
-    },
-    {
-     "name": "Shafaq News",
-     "url": "https://shafaq.com/en/Iraq/Badr-bloc-challenges-Iraq-s-700-million-tanker-loss-estimate"
+     "name": "AP, on ABC News: markets",
+     "url": "https://abcnews.com/Business/wireStory/asian-shares-us-futures-slip-oil-prices-rise-139204696"
     }
    ],
    "tickers": [
-    "Oil"
+    "NVDA",
+    "AVGO",
+    "AMD",
+    "ASML"
    ]
   },
   {
-   "id": "1227-riyadh",
+   "id": "1228-cuba",
    "kind": "World",
-   "score": 72,
-   "headline": "Debris from Houthi missile kills two women in Saudi capital",
-   "what_is_it": "Debris from a missile shot down over the Saudi capital, Riyadh, killed two women on Saturday, December 26, Saudi authorities said. They blamed the Houthis, an armed group aligned with Iran that controls Yemen's capital, Sanaa.",
-   "what_it_means": "The debris also injured 24 people and damaged buildings, in the first deadly attack on the city since October.",
-   "why_it_matters": "The Houthis often target energy sites in Saudi Arabia, an oil-rich country, so further strikes could disrupt supplies and raise oil prices.",
+   "score": 77,
+   "headline": "US bombs Havana shipyard, saying Cuba was building attack drones there",
+   "what_is_it": "The US bombed a naval shipyard in Havana, Cuba's capital, early on Monday, December 28. President Donald Trump said the site was being used to build drones that could threaten the US, which Cuba denies.",
+   "what_it_means": "Cuban President Miguel Diaz-Canel said one person was injured, and US airlines were barred from Cuban airspace until at least Monday afternoon.",
+   "why_it_matters": "US stock futures, which are bets on where shares will open, fell after the strike, and a wider conflict could unsettle markets further.",
    "full_report": [
-    "Saudi Civil Defence said the women were Egyptian and Syrian, and that eight of the injured were Saudis. It reported damage to buildings but did not say where the debris landed. The Houthis said they had attacked two power stations in Riyadh and a military site in the south, in response to Saudi bombing of power plants in Yemen.",
-    "Saudi Arabia leads a coalition that supports Yemen's internationally recognized government. A truce in April 2022 brought relative calm, but fighting resumed in July. A Houthi strike on Riyadh's airport in October killed 14 people. United Nations agencies say the renewed war has displaced about 440,000 people in Yemen.",
-    "Both sides report civilian deaths. A Houthi-run TV channel said Saudi strikes on Sanaa killed a child on Saturday. Yemen's government forces said a Houthi drone hit a school sheltering displaced people in the city of Taiz, killing seven and wounding 60. The coalition also said it had acted against four vessels it accused of supplying the Houthis, without saying what it did.",
-    "The Houthis warned of more escalation unless Saudi Arabia stops its attacks and eases limits on ports they hold. Brent, a global oil benchmark, settled at $90.80 a barrel on Thursday, before this attack. Watch for the first prices when trading reopens."
+    "Defense Secretary Pete Hegseth said F-35 jets carried out the attack. Trump told Fox News that they dropped 32 precision-guided bombs and that Cuba did not shoot back. The US told senior Cuban leaders in advance, and leading members of Congress were notified shortly before. American Airlines canceled all 24 of its Cuba flights for Monday.",
+    "Washington has tightened its embargo on Cuba this year. Supplies of Venezuelan oil were also cut off after a US raid removed President Nicolas Maduro. Axios, citing unnamed US officials, reported earlier this year that Cuba had been getting attack drones from Russia and Iran since 2023.",
+    "US officials have not given evidence that Cuba was about to attack. Diaz-Canel said his country has no offensive weapons to use against the US and wants to avoid escalation. Russia, China and Mexico criticized the strike. In Congress, several Florida Republicans backed it, while Democrats and Republican Senator Mike Lee questioned it.",
+    "Early on Monday, S&P 500 futures were down 0.6%, and shares of cruise lines fell. Oil jumped briefly, then eased: Brent, a global benchmark, was at $90.61 a barrel at 8:02 AM. Sources told ABC News the action is limited for now, but Trump threatened a much stronger attack if Cuba makes any offensive move. The White House said he would hold a press conference on Cuba."
    ],
-   "credit": "News from Al Jazeera, AFP, dpa and Reuters",
+   "credit": "News from ABC News, RFE/RL, AP and Reuters",
    "links": [
     {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/26/missile-debris-kills-two-women-in-riyadh-as-yemen-fighting-intensifies"
+     "name": "ABC News",
+     "url": "https://abcnews.com/International/us-launches-precision-strike-cuba-trump/story?id=139204908"
     },
     {
-     "name": "AFP, on Yahoo",
-     "url": "https://www.yahoo.com/news/world/articles/houthi-missile-debris-kills-2-195901450.html"
+     "name": "ABC News, live updates",
+     "url": "https://abcnews.com/International/live-updates/cuba-strike-live-updates-trump-us-targeted-cuban/?id=139205514"
     },
     {
-     "name": "dpa, on Yahoo",
-     "url": "https://www.yahoo.com/news/world/articles/debris-intercepted-houthi-missile-kills-164823360.html"
+     "name": "RFE/RL",
+     "url": "https://www.rferl.org/a/us-attack--cuba-russia-iran-drones-havana/33929186.html"
     },
     {
-     "name": "Reuters, on Yahoo Finance",
-     "url": "https://finance.yahoo.com/energy/articles/oil-steadies-trump-eases-iran-121026766.html"
+     "name": "AP, on ABC News: markets",
+     "url": "https://abcnews.com/Business/wireStory/asian-shares-us-futures-slip-oil-prices-rise-139204696"
+    },
+    {
+     "name": "Reuters, on AOL: oil",
+     "url": "https://www.aol.com/articles/oil-falls-us-push-direct-022222000.html"
     }
    ],
    "tickers": [
+    "AAL",
+    "CCL",
+    "RCL",
+    "NCLH",
+    "US stocks",
     "Oil"
    ]
   }
  ],
  "others": [
   {
-   "kind": "World",
-   "headline": "Israel bombs eastern Lebanon a day after killing Hezbollah's military commander",
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/news/2026/12/27/israel-pounds-lebanons-bekaa-after-killing-top-hezbollah-commander",
-   "tickers": []
+   "kind": "Markets",
+   "headline": "Oil holds near $90 as Iran refuses talks unless sanctions are lifted",
+   "source": "Reuters, on AOL",
+   "url": "https://www.aol.com/articles/oil-falls-us-push-direct-022222000.html",
+   "tickers": [
+    "Oil"
+   ]
+  },
+  {
+   "kind": "Companies",
+   "headline": "Singapore charges Megaspeed over transfers of servers with Nvidia AI chips",
+   "source": "AP, on ABC News",
+   "url": "https://abcnews.com/Business/wireStory/singapore-charges-megaspeed-alleged-illegal-transfers-nvidia-ai-139204792",
+   "tickers": [
+    "NVDA"
+   ]
   },
   {
    "kind": "World",
-   "headline": "More US lawmakers from both parties warn Trump against attacking Cuba",
+   "headline": "Russian attacks kill at least 13 in Ukraine after Christmas truce ends",
    "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/news/2026/12/26/us-lawmakers-increasingly-warn-trump-against-taking-military-action-in-cuba",
+   "url": "https://www.aljazeera.com/news/2026/12/27/russian-attacks-kill-at-least-12-across-ukraine",
    "tickers": []
   }
  ],
@@ -103,8 +122,8 @@
    "date": "2026-12-14",
    "headline": "Back to favoring US stocks as AI gains spread",
    "brief": "BlackRock's research arm said on December 14 that it again favors holding more US stocks than usual. It thinks the gains from artificial intelligence are spreading from the companies that build it to the companies that use it. Estimates of what the biggest cloud and tech companies will spend through 2030 have roughly tripled in a year to nearly $6 trillion, but few S&P 500 companies report a real benefit from AI so far.",
-   "relates": "No story in this edition is about AI. China's warning on Friday over US chip export limits, reported by Al Jazeera, is a risk to this view.",
-   "story": "",
+   "relates": "The new chip limits on China cut against this view if they slow AI sales abroad. AP reported that AI-related shares fell in Asia on Monday.",
+   "story": "1228-chips",
    "url": "https://www.blackrock.com/corporate/insights/blackrock-investment-institute/global-weekly-commentary"
   },
   {
@@ -113,8 +132,8 @@
    "date": "2026-12-07",
    "headline": "JP Morgan expects stocks to hold up in 2027",
    "brief": "JP Morgan's research team said in an outlook dated December 7 that it remains positive on stocks and other riskier investments for 2027, despite changing financial conditions. The bank targets 8,200 for the S&P 500 index in 2027 and, as of that date, expected the Federal Reserve to raise rates to 4.5% to 4.75% by March.",
-   "relates": "The outlook also has Brent oil averaging $72 a barrel in 2027. Brent settled at $90.80 on Thursday, Reuters reported, and the standoff in Iraq is a risk to that lower forecast.",
-   "story": "1227-iraq",
+   "relates": "The strike on Cuba is an early test of that optimism. AP reported S&P 500 futures down 0.6% early on Monday.",
+   "story": "1228-cuba",
    "url": "https://www.jpmorgan.com/insights/global-research/outlook/market-outlook"
   },
   {
@@ -123,13 +142,13 @@
    "date": "2026-11-18",
    "headline": "Oil should get cheaper through 2027",
    "brief": "Goldman Sachs said on November 18 that it expects oil prices to ease in 2027. It sees Brent, a global benchmark, averaging $88 a barrel for the year and falling to $78 by early December. Its reason is that Gulf producers have found other routes around the blocked Strait of Hormuz, so supply should outgrow demand. A new escalation with Iran that badly damages oil sites would change that.",
-   "relates": "Saturday's deadly missile attack on Riyadh, reported by Al Jazeera, is the kind of escalation that could upset the forecast if oil sites are badly damaged.",
-   "story": "1227-riyadh",
+   "relates": "Oil jumped only briefly after the strike on Cuba, and Reuters had Brent at $90.61 on Monday morning. Iran's refusal to negotiate is the bigger risk to this forecast.",
+   "story": "1228-cuba",
    "url": "https://www.goldmansachs.com/insights/articles/oil-is-estimated-to-ease-in-2027-as-suppliers-adapt-to-hormuz-disruption"
   }
  ],
  "ahead": {
-  "checked": "2026-12-23",
+  "checked": "2026-12-28",
   "days": [
    {
     "day": "Mon",
@@ -160,10 +179,10 @@
     "events": [
      {
       "title": "New Year truce in Ukraine",
-      "time": "Through Jan 2.",
-      "line": "Russia and Ukraine agreed to pause attacks. Does it hold?",
+      "time": "Through Jan 1.",
+      "line": "Russia says it is preparing to pause attacks. Each side accused the other of breaking the Christmas truce.",
       "iso": "2026-12-31",
-      "source": "https://www.axios.com/2026/12/14/ukraine-war-ceasefire-putin-zelensky-trump"
+      "source": "https://www.yahoo.com/news/world/articles/kremlin-says-russia-preparing-ceasefire-021818270.html"
      }
     ],
     "from": "2026-12-31",
@@ -179,6 +198,14 @@
       "line": "New Year's Day.",
       "iso": "2027-01-01",
       "source": "https://www.nyse.com/markets/hours-calendars"
+     },
+     {
+      "title": "China chip limits become law",
+      "time": "All day.",
+      "line": "New US limits on advanced chip sales to China take effect. How does Beijing respond?",
+      "iso": "2027-01-01",
+      "source": "https://abcnews.com/International/wireStory/new-us-chip-export-curbs-impact-china-world-139205989",
+      "story": "1228-chips"
      }
     ],
     "from": "2027-01-01",
