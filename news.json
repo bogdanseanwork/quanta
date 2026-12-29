@@ -2,60 +2,76 @@
  "schema": 1,
  "edition": {
   "date": "2026-12-29",
-  "generated_at": "2026-12-29T09:09:46-05:00"
+  "generated_at": "2026-12-29T12:36:07-05:00"
  },
  "stories": [
   {
    "id": "1229-hormuz",
    "kind": "World",
-   "score": 80,
-   "headline": "Drone attack kills sailor in the Strait of Hormuz",
-   "what_is_it": "A drone attack on a commercial ship in the Strait of Hormuz, a key oil route, killed an Indian sailor on Monday, December 28, Indian officials say. A UK maritime agency also reported two tankers struck near Oman that day. India did not say who fired the drone.",
-   "what_it_means": "Oil rose more than 1% early on Tuesday, then gave that up, with Brent, a global benchmark, at $90.07 a barrel as of 6:38 AM.",
-   "why_it_matters": "More attacks could keep oil supplies tight, which may push up fuel costs and inflation.",
+   "score": 81,
+   "headline": "Tanker attacked off Iraq a day after sailor killed in Hormuz",
+   "what_is_it": "A projectile exploded near a tanker off Iraq on Tuesday, December 29, a UK maritime agency said, with no damage or casualties reported. Indian officials say a drone attack killed an Indian sailor on Monday on a ship in the Strait of Hormuz, a key oil route. India did not say who was behind it.",
+   "what_it_means": "Oil rose more than 1% early on Tuesday, then gave that up, with Brent, a global benchmark, at $89.92 a barrel as of 8:20 AM.",
+   "why_it_matters": "More attacks could tighten oil supplies and raise fuel costs.",
    "full_report": [
-    "The ship, the Ocean Freedom, flies the flag of Antigua and Barbuda and carried 17 Indian seafarers. The other 16 are safe, and it was diverted to the United Arab Emirates. India's foreign ministry said attacks on commercial shipping must stop. Separately, the US military said it destroyed an Iranian sea drone suspected of trying to lay mines in the strait.",
-    "About a fifth of the world's oil used to pass through the waterway. Iran closed it after US and Israeli attacks earlier this year. The war there and Ukrainian strikes on Russian energy sites have lifted Brent nearly 50% in 2026. India told its seafarers in July to avoid the route.",
-    "The UK agency's report on the two tankers did not name an attacker. Hopes for diplomacy are pulling the other way on prices, and oil fell on Monday as investors weighed the chance of a US-Iran breakthrough. But Iran says it will not negotiate unless sanctions are lifted and an American naval blockade ends. Washington's offer of direct talks left out both issues.",
-    "The US has less of a cushion than before. Its emergency oil reserve fell to 255.7 million barrels last week, the lowest in records going back to 1982. Rystad Energy analyst Janiv Shah said the market sees only a small chance of an immediate fix, pushing any resolution well into the first quarter of 2027. Trading is thin before the New Year's Day holiday."
+    "The latest blast was about 42 nautical miles south of Al Faw, in Iraq. The same UK agency said a tanker leaving the strait was hit off Khasab, Oman, on Monday. That started a fire, which was put out, and nobody was hurt. The Indian sailor was on a different ship, the Ocean Freedom, which carried 17 Indian seafarers. The other 16 are safe.",
+    "About a fifth of the world's oil used to pass through Hormuz. Iran closed it after US and Israeli attacks earlier this year. The war there and Ukrainian strikes on Russian energy sites have lifted Brent nearly 50% in 2026.",
+    "The UK agency's reports did not name an attacker. The US military said on Monday it destroyed an Iranian sea drone suspected of trying to lay mines in the strait. President Donald Trump says Washington has \"total control\" of the waterway, even as ships there are being hit. Iran says it will not negotiate unless sanctions are lifted and an American naval blockade ends. Washington's offer of direct talks left out both issues.",
+    "The US has less of a cushion than before. Its emergency oil reserve fell to 255.7 million barrels last week, the lowest in records going back to 1982. Analyst Sugandha Sachdeva of SS WealthStreet said the standoff over talks may persist. Trading is thin before the New Year's Day holiday, and the US blockade of Iranian ports remains in place."
    ],
-   "credit": "News from Reuters, on Yahoo and AOL",
+   "credit": "News from Reuters, on Yahoo and AOL, and Al Jazeera",
    "links": [
+    {
+     "name": "Reuters, on Yahoo: the tanker off Iraq",
+     "url": "https://www.yahoo.com/news/articles/tanker-attacked-off-iraq-another-132237676.html"
+    },
+    {
+     "name": "Reuters, on Yahoo Finance: oil prices",
+     "url": "https://finance.yahoo.com/energy/articles/oil-edges-hormuz-attacks-stoke-014404443.html"
+    },
     {
      "name": "Reuters, on Yahoo: the ship attack",
      "url": "https://www.yahoo.com/news/world/articles/drone-attack-kills-indian-seafarer-044917502.html"
     },
     {
-     "name": "Reuters, on Yahoo Finance: oil prices",
-     "url": "https://finance.yahoo.com/energy/articles/oil-prices-steady-traders-weigh-125158417.html"
-    },
-    {
      "name": "Reuters, on AOL: Iran's terms for talks",
      "url": "https://www.aol.com/articles/oil-falls-us-push-direct-022222000.html"
+    },
+    {
+     "name": "Al Jazeera: live updates",
+     "url": "https://www.aljazeera.com/news/liveblog/2026/12/29/iran-war-live-araghchi-calls-us-a-threat-to-peace-ships-hit-in-hormuz"
     }
    ],
    "tickers": [
     "XOM",
     "CVX",
     "Oil"
-   ]
+   ],
+   "change": {
+    "at": "2026-12-29T12:36:07-05:00",
+    "text": "A projectile exploded near a tanker off Iraq on Tuesday, a UK maritime agency said, with no casualties reported."
+   }
   },
   {
    "id": "1228-cuba",
    "kind": "World",
    "score": 77,
-   "headline": "Cuba cuts ties with US after American jets bomb Havana shipyard",
-   "what_is_it": "Cuba cut diplomatic ties with the US on Monday, December 28, hours after American jets bombed a naval shipyard in Havana, its capital. President Donald Trump says the site was part of an attack drone program that threatened the US, which Cuba denies.",
-   "what_it_means": "Cuba says one person was injured, and top Senate Democrat Chuck Schumer said officials who briefed congressional leaders pointed to no imminent threat.",
+   "headline": "US defends Cuba strike at UN after Havana cuts ties",
+   "what_is_it": "The US defended its bombing of a Havana naval shipyard at an emergency UN Security Council meeting on Tuesday, December 29. Cuba cut diplomatic ties after Monday's attack, which President Donald Trump says hit an attack drone program that threatened the US.",
+   "what_it_means": "Cuba denies that, and two US officials told Reuters the intelligence does not show Cuba could launch a drone attack on the US.",
    "why_it_matters": "The S&P 500 slipped 0.2% on Monday and cruise shares fell more, and a wider conflict could unsettle markets further.",
    "full_report": [
-    "Defense Secretary Pete Hegseth said F-35 jets carried out the attack. Trump said 32 precision-guided bombs destroyed four warehouses holding weapons. General Dan Caine said nobody fired at US aircraft or ships, and all the planes returned. Foreign Minister Bruno Rodriguez announced the diplomatic break at a news conference in Havana on Monday morning.",
+    "At the UN, Ambassador Mike Waltz said the US would not accept an offensive military force so close to its shores. Secretary-General Antonio Guterres said the strike broke international law. Trump said 32 precision-guided bombs destroyed four warehouses holding weapons. Cuba says one person was injured. General Dan Caine said nobody fired at US aircraft or ships, and all the planes returned.",
     "The two countries had restored formal relations in July 2015. Washington has tightened its embargo on Cuba this year, and supplies of Venezuelan oil were cut off after a US raid removed President Nicolas Maduro.",
-    "Trump said there was a very strong indication that Cuba would have acted at some point, but he acknowledged the US had found no statement that it was going to attack. President Miguel Diaz-Canel said Cuba has no offensive weapons and wants to avoid escalation. UN Secretary-General Antonio Guterres said the strike broke international law. China and Russia also condemned it. Some Republicans defended the strike, while others asked for more information.",
-    "Norwegian Cruise Line fell 3% on Monday and Royal Caribbean 2.3%. One market analyst called the strike background noise, because Cuba has little influence on world energy supply. The UN Security Council was expected to meet on Tuesday, December 29, at 10 AM. Cuba has set no deadline for US diplomats to leave. Democrats take control of Congress on January 3 and promise to move quickly to limit Trump's war powers. Trump has said the US is not finished if Cuba does not come up with the right answers."
+    "The reason for the attack is disputed. The two officials also described Cuba's drone technology as apparently outdated. Trump acknowledged the US had found no statement that Cuba was going to attack. President Miguel Diaz-Canel says his country has no offensive weapons. China and Russia condemned the strike, and Britain said it could not support it. In the Senate, 18 Democrats signed a letter asking Trump to halt further military action.",
+    "Trump said Secretary of State Marco Rubio would speak with top Cuban officials on Tuesday. US regulators extended a ban on American airlines flying over Cuba until 2 PM that day. Norwegian Cruise Line fell 3% on Monday and Royal Caribbean 2.3%. House Democrats plan to bring a resolution next week to bar military action against Cuba. Their party takes control of Congress on January 3. Trump has said the US is not finished if Cuba does not come up with the right answers."
    ],
-   "credit": "News from ABC News, AP, Al Jazeera, Yahoo News and Investing.com",
+   "credit": "News from ABC News, AP, Reuters, Al Jazeera, Yahoo News and Investing.com",
    "links": [
+    {
+     "name": "Reuters, on Yahoo: questions over the strike",
+     "url": "https://www.yahoo.com/news/politics/articles/trump-faces-mounting-questions-over-060329456.html"
+    },
     {
      "name": "Investing.com, on Yahoo: Cuba cuts ties",
      "url": "https://www.yahoo.com/news/politics/articles/cuba-severs-us-diplomatic-ties-152534384.html"
@@ -89,31 +105,57 @@
     "US stocks"
    ],
    "change": {
-    "at": "2026-12-29T09:09:46-05:00",
-    "text": "Schumer said officials who briefed congressional leaders on Monday pointed to no direct or imminent threat from Cuba."
+    "at": "2026-12-29T12:36:07-05:00",
+    "text": "At Tuesday's UN Security Council meeting, US Ambassador Mike Waltz defended the strike and Secretary-General Antonio Guterres condemned it."
    }
+  },
+  {
+   "id": "1229-gemini",
+   "kind": "Companies",
+   "score": 71,
+   "headline": "Google says a hacker stole code for two Gemini AI models",
+   "what_is_it": "Google said on Tuesday, December 29, that a hacker stole software code for two of its Gemini AI models on December 24 and 25. It has not identified the attacker, and says it found no evidence that customer or user data was accessed.",
+   "what_it_means": "Shares of Alphabet, Google's parent company, fell nearly 2% before recovering part of that by midday.",
+   "why_it_matters": "Experts told Reuters it is the first disclosed theft of AI technology from a major Silicon Valley company, which could raise questions about how well AI firms guard costly work.",
+   "full_report": [
+    "Alphabet reported the breach in a regulatory filing. The attacker used a weakness involving an employee's login to get into a cloud system for testing AI models. Copies of code were taken from Gemini 4 Hydrogen and Gemini 4 Carbon. Google says it has shut the attacker out, and that training data and its unreleased models do not appear to have been reached.",
+    "AI companies have been spending more on security and hiring former spies to guard against theft, Reuters reported last month. Google says it has seen a number of attempts to get at the models of several AI companies. One method is distillation, which means training one model on another's answers to copy its abilities at a much lower cost.",
+    "How serious this is depends on what was taken, and Google has not given details. Juan Andres Guerrero-Saade of the security firm SentinelOne said the worry is limited if it was only the software that runs the models. It is much greater if it was the model weights, the end product of expensive training. He called those \"the crown jewels of the AI trade.\"",
+    "Google is working with law enforcement to find the attacker. The FBI declined to comment. French AI company Mistral said two days earlier that it had a security incident in its own testing systems, and Reuters could not determine whether the two are related. Matt Suiche of the firm Tolmo said this is unlikely to be the last such announcement."
+   ],
+   "credit": "News from Reuters, on AOL, and Yahoo Finance",
+   "links": [
+    {
+     "name": "Reuters, on AOL: the code theft",
+     "url": "https://www.aol.com/articles/google-says-attacker-stole-code-142131000.html"
+    },
+    {
+     "name": "Yahoo Finance: what Google disclosed",
+     "url": "https://finance.yahoo.com/technology/article/google-says-hacker-stole-code-from-2-gemini-ai-models-144350942.html"
+    }
+   ],
+   "tickers": [
+    "GOOGL",
+    "GOOG"
+   ]
   }
  ],
  "others": [
   {
    "kind": "Markets",
-   "headline": "Asian stocks climb as investors look past the US strike on Cuba",
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/economy/2026/12/29/asias-stock-markets-climb-shrugging-off-us-strikes-on-cuba",
+   "headline": "10-year Treasury yield reaches 5.06%, its highest since early December, as US stocks slip",
+   "source": "Yahoo Finance",
+   "url": "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-december-29-dow-sp-500-nasdaq-123917494.html",
    "tickers": [
-    "CCL",
-    "RCL",
-    "NCLH",
-    "DAL",
-    "AAL",
-    "LUV"
+    "US bonds",
+    "US stocks"
    ]
   },
   {
    "kind": "World",
-   "headline": "Putin admits a Russian missile entered Finland and blames a technical fault",
-   "source": "Euronews, on Yahoo",
-   "url": "https://www.yahoo.com/news/world/articles/putin-blames-finland-missile-incursion-175435267.html",
+   "headline": "Houthi officials blame Saudi Arabia for a strike they say killed 28 in Yemen",
+   "source": "AP, on Yahoo",
+   "url": "https://www.yahoo.com/news/world/articles/10-old-palestinian-girl-killed-103022098.html",
    "tickers": []
   }
  ],
@@ -124,8 +166,8 @@
    "date": "2026-12-14",
    "headline": "Back to favoring US stocks as AI gains spread",
    "brief": "BlackRock's research arm said on December 14 that it again favors holding more US stocks than usual. It thinks the gains from artificial intelligence are spreading from the companies that build it to the companies that use it. Estimates of what the biggest cloud and tech companies will spend through 2030 have roughly tripled in a year to nearly $6 trillion, but few S&P 500 companies report a real benefit from AI so far.",
-   "relates": "None of today's top stories is about AI. The next test is Friday, January 1, when new US limits on advanced chip sales to China are due to take effect.",
-   "story": "",
+   "relates": "The theft of Google's Gemini code neither supports nor undercuts this view yet. It is a reminder that the companies building AI also carry security risks.",
+   "story": "1229-gemini",
    "url": "https://www.blackrock.com/corporate/insights/blackrock-investment-institute/global-weekly-commentary"
   },
   {
@@ -144,7 +186,7 @@
    "date": "2026-11-18",
    "headline": "Oil should get cheaper through 2027",
    "brief": "Goldman Sachs said on November 18 that it expects oil prices to ease in 2027. It sees Brent, a global benchmark, averaging $88 a barrel for the year and falling to $78 by early December. Its reason is that Gulf producers have found other routes around the blocked Strait of Hormuz, so supply should outgrow demand. A new escalation with Iran that badly damages oil sites would change that.",
-   "relates": "The new ship attacks cut against this view. Reuters had Brent at $90.07 early on Tuesday, above Goldman's average for 2027, and Iran is refusing talks unless its terms are met.",
+   "relates": "The new ship attacks cut against this view. Reuters had Brent at $89.92 on Tuesday morning, above Goldman's average for 2027, and Iran is refusing talks unless its terms are met.",
    "story": "1229-hormuz",
    "url": "https://www.goldmansachs.com/insights/articles/oil-is-estimated-to-ease-in-2027-as-suppliers-adapt-to-hormuz-disruption"
   }
@@ -152,22 +194,6 @@
  "ahead": {
   "checked": "2026-12-28",
   "days": [
-   {
-    "day": "Tue",
-    "date": "Dec 29",
-    "events": [
-     {
-      "title": "UN meeting on Cuba",
-      "time": "10:00 AM.",
-      "line": "The Security Council is expected to discuss the US strike. Does either side signal a next step?",
-      "iso": "2026-12-29T10:00-05:00",
-      "source": "https://abcnews.com/International/live-updates/cuba-strike-live-updates-trump-us-targeted-cuban/?id=139205514",
-      "story": "1228-cuba"
-     }
-    ],
-    "from": "2026-12-29",
-    "until": "2026-12-29"
-   },
    {
     "day": "Wed",
     "date": "Dec 30",
