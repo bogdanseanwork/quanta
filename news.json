@@ -2,60 +2,33 @@
  "schema": 1,
  "edition": {
   "date": "2026-12-30",
-  "generated_at": "2026-12-30T09:10:07-05:00"
+  "generated_at": "2026-12-30T12:35:28-05:00"
  },
  "stories": [
-  {
-   "id": "1230-yields",
-   "kind": "Markets",
-   "score": 78,
-   "headline": "10-year Treasury yield tops 5% as investors await Fed notes",
-   "what_is_it": "The yield on the 10-year US Treasury, a benchmark for borrowing costs, closed at 5.064% on Tuesday, December 29, its highest since early December. Investors are waiting for notes from the Federal Reserve's December meeting, due on Wednesday, December 30, at 2 PM.",
-   "what_it_means": "Higher yields weighed on technology shares, and the Nasdaq Composite index closed down 0.6% on Tuesday.",
-   "why_it_matters": "Yields at this level can raise the cost of loans for companies and households, and can make stocks look less attractive.",
-   "full_report": [
-    "Longer-term debt moved more than short-term debt on Tuesday. The 30-year yield ended at 5.459%, while the 2-year barely moved, at 4.868%. The S&P 500 lost 0.3% to 7,393 and the Dow slipped 0.05%. Technology and communication services were the weakest groups. Alphabet also fell after Google disclosed that a hacker had stolen Gemini code.",
-    "The Fed raised interest rates in December, its second increase of 2026, and signaled that more could follow in 2027. The two moves add up to half a percentage point. Markets widely expect another quarter-point increase in January and at least one more in March, according to StockTwits.",
-    "Economist José Torres of Interactive Brokers tied the rise in yields to the US airstrike on Havana. He said it was adding to worries about the government's deficit, because military spending may stay high. Christopher Dembik of Pictet Asset Management was calmer about the wider effect. He said action in Cuba was unlikely to matter much for the global economy.",
-    "Investors want the notes to show how Fed officials see the economy and the path of rates in 2027. Mohamed El-Erian of Allianz sees 5% to 5.25% as the most likely range for the 10-year yield for now, and is concerned the notes could point toward higher rates. US markets are closed on Friday for New Year's Day. All three main stock indexes are still on track for a fourth yearly gain in a row."
-   ],
-   "credit": "News from Kiplinger, AFP and StockTwits, on Yahoo Finance",
-   "links": [
-    {
-     "name": "Kiplinger, on Yahoo Finance: Tuesday's close",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/stocks-drop-treasury-yields-rise-211026144.html"
-    },
-    {
-     "name": "AFP, on Yahoo Finance: yields and the Fed",
-     "url": "https://finance.yahoo.com/markets/world-indices/articles/asian-markets-bounce-selloff-cuba-022839458.html"
-    },
-    {
-     "name": "StockTwits, on Yahoo Finance: what investors expect",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/dow-p-500-nasdaq-futures-034723195.html"
-    }
-   ],
-   "tickers": [
-    "GOOGL",
-    "US bonds",
-    "US stocks"
-   ]
-  },
   {
    "id": "1229-hormuz",
    "kind": "World",
    "score": 77,
-   "headline": "Oil slips as US stockpiles grow despite attacks near Hormuz",
-   "what_is_it": "Oil fell early on Wednesday, December 30, after an industry group estimated that US crude stockpiles jumped last week. Attacks on ships near the Strait of Hormuz, a key oil route, have continued, including a blast near a tanker off Iraq on Tuesday.",
-   "what_it_means": "Brent, a global benchmark, was down 1.4% at $88.15 a barrel as of 2:52 AM.",
+   "headline": "Oil falls after US crude stockpiles rise by 5 million barrels",
+   "what_is_it": "US crude stockpiles rose by 5 million barrels in the week ended December 25, government figures showed on Wednesday, December 30. Analysts had expected a drop. Attacks on ships near the Strait of Hormuz, a key oil route, have continued this week.",
+   "what_it_means": "Brent, a global benchmark, was down 2.6% at $87.07 a barrel as of about 11:40 AM.",
    "why_it_matters": "Growing supplies are holding prices down for now, but more attacks or renewed fighting with Iran could push fuel costs back up.",
    "full_report": [
-    "The American Petroleum Institute put the increase at 8.5 million barrels. If government figures due later on Wednesday confirm it, that would be the largest since early August. US crude was at $78.01, after losing more than 6% over four sessions.",
+    "Total US crude stockpiles stood at 428.3 million barrels. Analysts had forecast a decline of 2.1 million. The increase was smaller than the 8.5 million barrels estimated a day earlier by the American Petroleum Institute, an industry group. Gasoline stocks slipped by 463,000 barrels, while diesel and heating oil stocks grew by 4.4 million. US crude was down 2.6% at $76.85 as of about 11:40 AM.",
     "About a fifth of the world's oil used to pass through Hormuz. Iran closed it after US and Israeli attacks earlier this year. Brent is still up nearly 50% in 2026, though well below its wartime peak. The price has eased as supplies from the region recover and traders expect a global surplus next year.",
     "What happens next with Iran is unclear. Axios, citing two US sources, reported that President Donald Trump is weighing a return to major combat operations within weeks. Trump wrote that Tehran was \"desperate to make a Deal.\" Iran says it will not negotiate unless sanctions are lifted and an American naval blockade of its ports ends.",
     "A UK maritime agency said Tuesday's blast was about 42 nautical miles south of Al Faw, in Iraq, and reported no damage or casualties. A tanker was also hit off Khasab, Oman, on Monday. Indian officials say a drone attack on another ship that day killed an Indian sailor, and India did not say who was behind it. The US military said it destroyed an Iranian sea drone suspected of trying to lay mines. Trading is thin before Friday's New Year's Day holiday."
    ],
-   "credit": "News from Investing.com, Bloomberg and Reuters, on Yahoo and AOL",
+   "credit": "News from Investing.com, AFP, Bloomberg and Reuters, on Yahoo and AOL",
    "links": [
+    {
+     "name": "Investing.com, on Yahoo Finance: government stockpile figures",
+     "url": "https://finance.yahoo.com/energy/articles/eia-u-crude-stocks-rise-162819458.html"
+    },
+    {
+     "name": "AFP, on Yahoo Finance: Wednesday's markets",
+     "url": "https://finance.yahoo.com/markets/world-indices/articles/asian-stocks-mixed-traders-weigh-022749184.html"
+    },
     {
      "name": "Investing.com, on Yahoo Finance: oil prices",
      "url": "https://finance.yahoo.com/energy/articles/oil-falls-us-stockpile-build-012933343.html"
@@ -83,26 +56,84 @@
     "Oil"
    ],
    "change": {
-    "at": "2026-12-30T09:10:07-05:00",
-    "text": "An industry group estimated US crude stockpiles rose 8.5 million barrels last week, and Brent fell to $88.15 early on Wednesday."
+    "at": "2026-12-30T12:35:28-05:00",
+    "text": "Government figures showed US crude stockpiles rose 5 million barrels last week, when analysts had expected a drop."
+   }
+  },
+  {
+   "id": "1230-yields",
+   "kind": "Markets",
+   "score": 72,
+   "headline": "Stocks slip as 10-year yield stays above 5% before Fed notes",
+   "what_is_it": "US stocks fell on Wednesday, December 30, as investors waited for notes from the Federal Reserve's December meeting, due at 2 PM. The yield on the 10-year US Treasury, a benchmark for borrowing costs, reached 5.08% around the market open, its highest in nearly four weeks.",
+   "what_it_means": "The S&P 500 was down 0.6% as of about 11:40 AM, and Nvidia and Meta were among the large technology shares that fell.",
+   "why_it_matters": "Yields at this level can raise the cost of loans for companies and households, and can make stocks look less attractive.",
+   "full_report": [
+    "The Dow was down 0.7% at 50,125 and the Nasdaq Composite was also off 0.7% as of about 11:40 AM. Stocks had been little changed at the open. Some security software makers rose early, including Palo Alto Networks and CrowdStrike. On Tuesday, the S&P 500 closed down 0.3% at 7,393, and the 10-year yield ended at 5.064%.",
+    "The Fed raised interest rates in December, its second increase of 2026, and signaled that more could follow in 2027. The two moves add up to half a percentage point. Inflation is still well above the Fed's 2% target. Markets widely expect another quarter-point increase in January and at least one more in March, according to StockTwits.",
+    "Economist José Torres of Interactive Brokers tied the rise in yields to the US airstrike on Havana. He said it was adding to worries about the government's deficit, because military spending may stay high. Christopher Dembik of Pictet Asset Management was calmer about the wider effect. He said action in Cuba was unlikely to matter much for the global economy.",
+    "Investors want the notes to show how Fed officials see the economy and the path of rates in 2027. Mohamed El-Erian of Allianz sees 5% to 5.25% as the most likely range for the 10-year yield for now, and is concerned the notes could point toward higher rates. US markets are closed on Friday for New Year's Day."
+   ],
+   "credit": "News from Yahoo Finance, AFP, Kiplinger and StockTwits, on Yahoo Finance",
+   "links": [
+    {
+     "name": "Yahoo Finance: Wednesday's live updates",
+     "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-30-dow-sp-500-nasdaq-123530806.html"
+    },
+    {
+     "name": "AFP, on Yahoo Finance: Wednesday's markets",
+     "url": "https://finance.yahoo.com/markets/world-indices/articles/asian-stocks-mixed-traders-weigh-022749184.html"
+    },
+    {
+     "name": "Kiplinger, on Yahoo Finance: Tuesday's close",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/stocks-drop-treasury-yields-rise-211026144.html"
+    },
+    {
+     "name": "AFP, on Yahoo Finance: yields and the Fed",
+     "url": "https://finance.yahoo.com/markets/world-indices/articles/asian-markets-bounce-selloff-cuba-022839458.html"
+    },
+    {
+     "name": "StockTwits, on Yahoo Finance: what investors expect",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/dow-p-500-nasdaq-futures-034723195.html"
+    }
+   ],
+   "tickers": [
+    "NVDA",
+    "META",
+    "PANW",
+    "CRWD",
+    "US bonds",
+    "US stocks"
+   ],
+   "change": {
+    "at": "2026-12-30T12:35:28-05:00",
+    "text": "The 10-year yield reached 5.08% on Wednesday morning, and the S&P 500 was down 0.6% by about 11:40 AM."
    }
   },
   {
    "id": "1228-cuba",
    "kind": "World",
-   "score": 74,
-   "headline": "Trump says US is in talks with Cuba after Havana strike",
-   "what_is_it": "President Donald Trump said on Tuesday, December 29, that Secretary of State Marco Rubio is holding talks with Cuban officials and that they are going very well. The US bombed a Havana naval shipyard on Monday, saying a drone program there threatened the US, and Cuba cut diplomatic ties.",
+   "score": 71,
+   "headline": "Trump says US is in talks with Cuba, which had denied contact",
+   "what_is_it": "President Donald Trump said on Tuesday, December 29, that Secretary of State Marco Rubio is holding talks with Cuban officials. Cuba's foreign minister had earlier denied any discussions. The US bombed a Havana naval shipyard on Monday, saying a drone program there threatened the US, and Cuba cut diplomatic ties.",
    "what_it_means": "US regulators have reopened most of Cuba's airspace to American airlines, after a temporary closure.",
    "why_it_matters": "Airline and cruise shares have been under pressure since the strike, and a deal or a wider conflict could move them again.",
    "full_report": [
-    "Trump said Rubio had been sent to deliver US terms and was speaking with Cuban officials every day. The New York Times reported that Rubio spoke with Raúl Guillermo Rodríguez Castro, a grandson of Raúl Castro. Rubio said Cubans deserve to choose who leads them and that Washington does not want domination.",
+    "Trump said Rubio had been sent to deliver US terms and was speaking with Cuban officials every day. Rubio declined to say who they are. The New York Times reported that he spoke with Raúl Guillermo Rodríguez Castro, a grandson of Raúl Castro. Before Trump's remarks, Foreign Minister Bruno Rodríguez had denied any talks before, during or since the attack.",
     "The attack was the first direct US military strike on Cuba since the Bay of Pigs invasion in 1961. Cuban officials reported one person injured. Washington has tightened its embargo on the island this year.",
     "The reason for the strike is disputed. Trump said Cuba was making powerful weapons at the shipyard and that some technology could have come from Iran, but gave no public proof. President Miguel Díaz-Canel called the drone claims \"ridiculous.\" Two US officials told Reuters the intelligence does not show Cuba could launch a drone attack on the US. China, Russia and Britain are among the countries that criticized the strike, while Argentina and El Salvador backed US security concerns.",
-    "Flight limits in southeastern Cuba, including Guantánamo Bay, were due to last until at least 2 PM on Wednesday. UN Ambassador Mike Waltz said the CIA director and the director of national intelligence will appear before the House Intelligence Committee next week. House Democrats, whose party takes control of Congress on January 3, plan a resolution to bar military action against Cuba."
+    "Flight limits in eastern Cuba, including Guantánamo, were due to last until 2 PM on Wednesday. American Airlines has paused its Cuba flights and expects to resume them on January 2. House Democrats, whose party takes control of Congress on January 3, are considering a January 5 vote to limit further military action. Senator Chris Coons plans to ask Rubio to testify on January 27."
    ],
-   "credit": "News from Euronews, ABC News, Al Jazeera, Reuters and AP",
+   "credit": "News from Yahoo News, Newsweek, Euronews, ABC News, Al Jazeera, Reuters and AP",
    "links": [
+    {
+     "name": "Yahoo News: live updates",
+     "url": "https://www.yahoo.com/news/politics/live/trump-says-he-ordered-us-to-launch-precision-strike-on-cuba-live-updates-143038679.html"
+    },
+    {
+     "name": "Newsweek, on Yahoo: Cuba's denial",
+     "url": "https://www.yahoo.com/news/politics/articles/trumps-cuba-strikes-may-first-110000421.html"
+    },
     {
      "name": "Euronews, on Yahoo: Trump on the talks",
      "url": "https://www.yahoo.com/news/politics/articles/trump-hails-extremely-good-cuba-075519575.html"
@@ -147,28 +178,18 @@
  "others": [
   {
    "kind": "World",
-   "headline": "Russia fires missiles and drones at Kyiv and other cities hours before New Year truce",
-   "source": "ABC News",
-   "url": "https://abcnews.com/International/russia-bombards-kyiv-missiles-hours-2nd-holiday-ceasefire/story?id=139255932",
+   "headline": "Russia and Ukraine each free 350 prisoners ahead of 48-hour New Year truce",
+   "source": "Reuters, on Yahoo",
+   "url": "https://www.yahoo.com/news/articles/russian-air-attack-strikes-buildings-231211811.html",
    "tickers": []
   },
   {
    "kind": "Companies",
-   "headline": "Google says a hacker stole code for two Gemini 4 AI models over Christmas",
-   "source": "AP, on ABC News",
-   "url": "https://abcnews.com/Technology/wireStory/hacker-stole-gemini-4-ai-code-christmas-intrusion-139255166",
+   "headline": "Snap to pay states about $350 million, and possibly $500 million, over child safety claims",
+   "source": "ABC News",
+   "url": "https://abcnews.com/US/snap-settles-states-child-safety-claims/story?id=139262200",
    "tickers": [
-    "GOOGL",
-    "GOOG"
-   ]
-  },
-  {
-   "kind": "Markets",
-   "headline": "Judge says Trump likely violates Constitution by selling Wall Street early access to his posts",
-   "source": "AP, on ABC News",
-   "url": "https://abcnews.com/Business/wireStory/judge-trump-violates-constitution-truth-social-posts-fed-139244590",
-   "tickers": [
-    "DJT"
+    "SNAP"
    ]
   }
  ],
@@ -179,7 +200,7 @@
    "date": "2026-12-14",
    "headline": "Back to favoring US stocks as AI gains spread",
    "brief": "BlackRock's research arm said on December 14 that it again favors holding more US stocks than usual. It thinks the gains from artificial intelligence are spreading from the companies that build it to the companies that use it. Estimates of what the biggest cloud and tech companies will spend through 2030 have roughly tripled in a year to nearly $6 trillion, but few S&P 500 companies report a real benefit from AI so far.",
-   "relates": "Tuesday's rise in Treasury yields cuts against this view for now. Kiplinger reported that higher borrowing costs weighed most on growth stocks, with technology among the weakest groups.",
+   "relates": "Wednesday's market cuts against this view for now. US stocks were lower as of late morning, with Nvidia and Meta among those falling, while the 10-year Treasury yield stayed above 5%, Yahoo Finance reported.",
    "story": "1230-yields",
    "url": "https://www.blackrock.com/corporate/insights/blackrock-investment-institute/global-weekly-commentary"
   },
@@ -199,7 +220,7 @@
    "date": "2026-11-18",
    "headline": "Oil should get cheaper through 2027",
    "brief": "Goldman Sachs said on November 18 that it expects oil prices to ease in 2027. It sees Brent, a global benchmark, averaging $88 a barrel for the year and falling to $78 by early December. Its reason is that Gulf producers have found other routes around the blocked Strait of Hormuz, so supply should outgrow demand. A new escalation with Iran that badly damages oil sites would change that.",
-   "relates": "Wednesday's price drop supports this view. Investing.com had Brent at $88.15 early on Wednesday, close to Goldman's average for 2027, as US stockpiles grew. A return to major fighting with Iran could undercut it.",
+   "relates": "Wednesday's price drop supports this view. AFP had Brent at $87.07 as of about 11:40 AM, just under Goldman's average for 2027, after US stockpiles grew. A return to major fighting with Iran could undercut it.",
    "story": "1229-hormuz",
    "url": "https://www.goldmansachs.com/insights/articles/oil-is-estimated-to-ease-in-2027-as-suppliers-adapt-to-hormuz-disruption"
   }
