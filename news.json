@@ -2,25 +2,33 @@
  "schema": 1,
  "edition": {
   "date": "2026-12-31",
-  "generated_at": "2026-12-31T09:11:33-05:00"
+  "generated_at": "2026-12-31T12:34:52-05:00"
  },
  "stories": [
   {
    "id": "1229-hormuz",
    "kind": "World",
-   "score": 95,
-   "headline": "Oil jumps on reports Trump is weighing new strikes on Iran",
-   "what_is_it": "President Donald Trump met his security team on Wednesday, December 30, to discuss restarting major attacks on Iran, The New York Times and Axios reported. US officials said he had not decided. Iran's foreign minister said on Thursday that its forces are ready for war.",
-   "what_it_means": "Brent crude, a global oil benchmark, rose more than 6% to $89.46 a barrel on Thursday morning.",
+   "score": 97,
+   "headline": "Oil jumps almost 7% as Trump weighs new strikes on Iran",
+   "what_is_it": "President Donald Trump's top security officials met on Wednesday, December 30, to discuss options for restarting attacks on Iran, Reuters reported, citing two people familiar with the talks. Iran's foreign minister said on Thursday that the country is ready for a return to all-out war.",
+   "what_it_means": "Brent crude, a global oil benchmark, was up 6.7% at $89.96 a barrel as of 11:39 AM on Thursday.",
    "why_it_matters": "New fighting could disrupt Gulf oil shipments further, which may raise fuel costs and make inflation harder to bring down.",
    "full_report": [
-    "The meeting took place at Mar-a-Lago, Trump's Florida home, and included Defense Secretary Pete Hegseth and General Dan Caine. It followed US frustration over stalled peace talks and attacks on ships near the Strait of Hormuz. US crude also climbed, reaching $81.12 a barrel.",
+    "The meeting took place at Mar-a-Lago, Trump's Florida home, and included Defense Secretary Pete Hegseth and General Dan Caine. It followed US frustration over stalled peace talks and attacks on ships near the Strait of Hormuz. US crude also climbed, gaining 6% to $80.90 a barrel.",
     "The war began on February 28 with a joint US and Israeli attack on Iran. A preliminary deal to end it was reached in June but collapsed within weeks. Iran went back to attacking commercial ships, and Washington again blockaded Iranian ports. The strait carried about a fifth of the world's oil supply before the war.",
-    "Trump's advisers are reported to be split on whether more strikes would push Tehran back to talks. Treasury Secretary Scott Bessent has warned that Iranian retaliation could lift energy prices, Investing.com said. Iran's army claims 13 ships hit naval mines over two nights. Experts told AFP that drones and missiles are probably being used as well. Washington and Tehran also disagree about whether Iran properly answered a recent US offer of direct talks.",
-    "The timing and size of any attack are unclear. Foreign Minister Abbas Araghchi warned that \"the whole region should be careful.\" Trading is thin around the New Year holiday, so headlines can move prices quickly, according to June Goh, an analyst at Sparta Commodities. Expectations of a large oil surplus in 2027 have been pulling prices the other way, and crude had fallen about 3% on Wednesday."
+    "US officials said Trump had not decided, and his advisers are reported to be split on whether more strikes would push Tehran back to talks. Iran's military said nine tankers caught fire after hitting sea mines. Reuters could not verify that, and the US military has disputed similar claims before. Separately, the Saudi-led coalition in Yemen said it destroyed a missile that the Houthis, a Yemeni armed group, fired at Riyadh. That also helped push oil prices up.",
+    "Qatar and Oman are mediating new talks. Foreign Minister Abbas Araghchi warned that \"the whole region should be careful.\" Thin holiday trading probably made Thursday's price move larger, said Ole Hansen of Saxo Bank. Democrats take control of both houses of Congress next week and have promised to limit Trump's power to wage war."
    ],
-   "credit": "News from the BBC, Al Jazeera, Euronews and Investing.com, some of it on Yahoo",
+   "credit": "News from Reuters, the BBC, Al Jazeera and Investing.com, some of it on Yahoo",
    "links": [
+    {
+     "name": "Reuters, on Yahoo Finance: oil prices",
+     "url": "https://finance.yahoo.com/news/oil-prices-rise-more-2-015302131.html"
+    },
+    {
+     "name": "Reuters, on Yahoo: Iran's warning",
+     "url": "https://www.yahoo.com/news/articles/iran-says-us-attack-threaten-085154309.html"
+    },
     {
      "name": "BBC, on Yahoo: Iran's warning",
      "url": "https://www.yahoo.com/news/world/articles/iran-locked-loaded-fm-warns-123322035.html"
@@ -28,10 +36,6 @@
     {
      "name": "Al Jazeera: oil prices",
      "url": "https://www.aljazeera.com/economy/2026/12/31/oil-prices-spike-after-reports-trump-considering-new-strikes-on-iran"
-    },
-    {
-     "name": "Euronews, on Yahoo Finance: Thursday's markets",
-     "url": "https://finance.yahoo.com/energy/articles/oil-prices-jump-more-4-084154987.html"
     },
     {
      "name": "Investing.com, on Yahoo: the debate over strikes",
@@ -44,26 +48,34 @@
     "Oil"
    ],
    "change": {
-    "at": "2026-12-31T09:11:33-05:00",
-    "text": "The New York Times and Axios reported Trump is weighing new strikes on Iran, and Brent rose above $89."
+    "at": "2026-12-31T12:34:52-05:00",
+    "text": "Brent's gain widened to 6.7%, at $89.96 a barrel, by late Thursday morning."
    }
   },
   {
    "id": "1230-yields",
    "kind": "Markets",
-   "score": 72,
-   "headline": "Stocks fall a third day as Fed signals more rate increases",
-   "what_is_it": "US stocks closed lower on Wednesday, December 30, for a third straight session. Notes from the Federal Reserve's December meeting, released that afternoon, showed almost all officials think more interest rate increases will probably be needed.",
-   "what_it_means": "The S&P 500 lost 0.8% to end at 7,331, and the yield on the 10-year US Treasury, a benchmark for borrowing costs, later reached a six-week high of 5.145%.",
+   "score": 74,
+   "headline": "Stocks fall over 1% on 2026's last day as oil jumps",
+   "what_is_it": "US stocks were lower around 12:30 PM on Thursday, December 31, the final trading day of the year, as oil prices jumped. They had already fallen for three straight sessions. Federal Reserve notes released on Wednesday showed almost all officials think more interest rate increases will probably be needed.",
+   "what_it_means": "The S&P 500 was down 1.3% at 7,234, and the yield on the 10-year US Treasury, a benchmark for borrowing costs, was about 5.19%.",
    "why_it_matters": "Higher rates can make loans more expensive for companies and households, and can weigh on stock prices.",
    "full_report": [
-    "The Dow fell 1% to 49,962.5 and the Nasdaq Composite dropped 0.8% to 24,729.82. All 11 groups of companies in the S&P 500 declined, with makers of raw materials down the most. Before Thursday's open, futures, which are bets on where indexes will trade, pointed to further losses of about half a percent.",
+    "The Dow was down about 1.3% and the Nasdaq Composite about 1.6% at the same point on Thursday. Losses had been smaller at the open, at less than half a percent. On Wednesday, the S&P 500 closed at 7,331, and all 11 groups of companies in the index declined.",
     "The Fed voted 12-0 in December to lift its main rate by a quarter point, to a range of 4% to 4.25%. A couple of officials saw some merit in a half-point move but backed the smaller one. They said bigger steps could become appropriate if inflation does not show convincing progress toward the Fed's 2% goal.",
-    "Officials are not agreed on how far to go in 2027. The middle forecast is for two more quarter-point increases, but eight of the 19 officials expect three. Traders put the chance of increases in both January and March at about 60%, up from about 40% a month earlier, Euronews reported. A jump in oil prices on Thursday added to worries about inflation.",
-    "The next Fed meeting is on January 26 and 27. Thursday is the last trading day of 2026, and the bond market closes early, at 2 PM. Stock and bond markets are shut on Friday for New Year's Day. The main stock indexes were on track to finish the year with single-digit gains."
+    "Officials are not agreed on how far to go in 2027. The middle forecast is for two more quarter-point increases, but eight of the 19 officials expect three. Traders were pricing in at least two, with an 85% chance of one in January, Reuters reported. Fed Governor Michelle Bowman said lower energy prices and a slower build-out of artificial intelligence could change her view.",
+    "The next Fed meeting is on January 26 and 27. The bond market closes early on Thursday, at 2 PM, while stocks trade for the full session. Both are shut on Friday for New Year's Day. Through Wednesday's close, the S&P 500 was up 6.9% for the year and the Nasdaq 6.4%."
    ],
-   "credit": "News from the Federal Reserve, and from Zacks, Euronews and Yahoo Finance",
+   "credit": "News from the Federal Reserve, and from Yahoo Finance, Reuters and Zacks",
    "links": [
+    {
+     "name": "Yahoo Finance: Thursday's live updates",
+     "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-31-dow-sp-500-nasdaq-final-trading-day-123612599.html"
+    },
+    {
+     "name": "Reuters, on Yahoo Finance: yields and rate bets",
+     "url": "https://finance.yahoo.com/markets/articles/stocks-dip-dollar-stands-tall-031513327.html"
+    },
     {
      "name": "Federal Reserve: notes from the December meeting",
      "url": "https://www.federalreserve.gov/monetarypolicy/fomcminutes20261209.htm"
@@ -71,14 +83,6 @@
     {
      "name": "Zacks, on Yahoo Finance: Wednesday's close",
      "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-news-dec-31-072000614.html"
-    },
-    {
-     "name": "Euronews, on Yahoo Finance: yields and rate bets",
-     "url": "https://finance.yahoo.com/energy/articles/oil-prices-jump-more-4-084154987.html"
-    },
-    {
-     "name": "Yahoo Finance: Thursday's live updates",
-     "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-31-dow-sp-500-nasdaq-final-trading-day-123612599.html"
     }
    ],
    "tickers": [
@@ -86,20 +90,20 @@
     "US bonds"
    ],
    "change": {
-    "at": "2026-12-31T09:11:33-05:00",
-    "text": "The Fed's notes showed almost all officials expect more rate increases, and the S&P 500 closed down 0.8% on Wednesday."
+    "at": "2026-12-31T12:34:52-05:00",
+    "text": "The S&P 500 was down 1.3% around 12:30 PM on Thursday, after losing 0.8% on Wednesday."
    }
   },
   {
    "id": "1231-copper",
    "kind": "Markets",
-   "score": 70,
+   "score": 72,
    "headline": "Trump puts 15% tariff on refined copper, and prices jump",
    "what_is_it": "President Donald Trump signed an order late on Wednesday, December 30, placing a 15% tariff, or import tax, on refined copper. It starts on Friday, January 1, and the rate doubles a year later.",
-   "what_it_means": "US copper prices rose as much as 19% on Thursday, and shares of the miner Freeport-McMoRan were sharply higher before the market opened.",
+   "what_it_means": "US copper prices rose as much as 18% overnight and were still up about 10% on Thursday morning, while shares of the miner Freeport-McMoRan gained about 13%.",
    "why_it_matters": "US miners and refiners could benefit, but American makers of cars and electrical equipment may have to pay more for the metal.",
    "full_report": [
-    "The order also covers copper alloys. In London, copper for delivery in three months was up 8.05% at $12,972 a metric ton late on Wednesday, New York time. In Shanghai, the price rose by the 9% daily limit. Before the news, US copper had been heading for its first losing year since 2022.",
+    "The order also covers copper alloys. In London, copper jumped as much as 9% but had given back most of that by Thursday morning, when it was up less than 2%. In Shanghai, the price rose by the 9% daily limit. Before the news, US copper had been heading for its first losing year since 2022.",
     "The White House wants to rely less on foreign supply and expand refining at home. The US imports roughly half the copper it uses each year and has only two working smelters, plants that turn ore into metal. Chile provides 46% of its refined copper imports. Trump opened a national security investigation into copper imports in February 2025.",
     "Some facts could limit the rally. Traders spent nearly two years shipping copper to the US ahead of a possible tariff, and the country now holds about a year's worth of refined metal, according to CRU analyst Craig Lang. The International Copper Study Group expects the world's surplus to grow in 2027. Supplies in China and elsewhere are tight, however, and Reuters reported that the tariff is expected to deepen shortages there.",
     "Lang expects Chile and other suppliers to ask for exemptions. Rates can be paused or changed for countries that reach a trade agreement with the US by January 1, 2028. The Commerce Department also plans to propose adding more copper products, which it has not named yet."
@@ -109,6 +113,10 @@
     {
      "name": "Reuters, on Yahoo Finance: the tariff",
      "url": "https://finance.yahoo.com/economy/policy/articles/trump-signs-proclamation-imposing-15-025544416.html"
+    },
+    {
+     "name": "Reuters, on Yahoo Finance: Thursday's markets",
+     "url": "https://finance.yahoo.com/markets/articles/stocks-dip-dollar-stands-tall-031513327.html"
     },
     {
      "name": "24/7 Wall St., on Yahoo Finance: copper prices",
@@ -124,40 +132,37 @@
     "SCCO",
     "RIO",
     "Copper"
-   ]
+   ],
+   "change": {
+    "at": "2026-12-31T12:34:52-05:00",
+    "text": "US copper's gain narrowed to about 10% on Thursday morning, from as much as 18% overnight."
+   }
   }
  ],
  "others": [
   {
-   "kind": "Companies",
-   "headline": "Trump signs law banning Chinese-made cars from the US until at least 2042",
-   "source": "InsideEVs, on Yahoo",
-   "url": "https://www.yahoo.com/news/politics/articles/trump-signs-law-banning-chinese-094509124.html",
-   "tickers": [
-    "GM",
-    "F"
-   ]
-  },
-  {
    "kind": "World",
-   "headline": "Cuba says it is not negotiating with the US, contradicting Trump",
+   "headline": "US intelligence has not found that Cuba is building missiles Trump cited, sources tell Reuters",
    "source": "Yahoo News",
    "url": "https://www.yahoo.com/news/politics/live/trump-says-he-ordered-us-to-launch-precision-strike-on-cuba-live-updates-143038679.html",
    "tickers": []
   },
   {
    "kind": "World",
-   "headline": "Russia and Ukraine swap 350 more prisoners each as New Year truce begins",
+   "headline": "Russia and Ukraine swap 700 prisoners in total as New Year truce begins",
    "source": "AP, on ABC News",
    "url": "https://abcnews.com/International/wireStory/russia-ukraine-enter-2-day-new-year-ceasefire-139277131",
    "tickers": []
   },
   {
-   "kind": "World",
-   "headline": "Avalanche in Indian-controlled Kashmir kills at least 65 people, minister says",
-   "source": "AP, on Yahoo",
-   "url": "https://www.yahoo.com/news/world/articles/least-60-trapped-avalanche-sweeps-090241938.html",
-   "tickers": []
+   "kind": "Companies",
+   "headline": "Trump signs law banning Chinese-made cars from the US for at least 15 years",
+   "source": "AP, on ABC News",
+   "url": "https://abcnews.com/Business/wireStory/trump-signs-bill-banning-chinese-autos-us-15-139280257",
+   "tickers": [
+    "GM",
+    "F"
+   ]
   }
  ],
  "banks": [
@@ -167,7 +172,7 @@
    "date": "2026-12-14",
    "headline": "Back to favoring US stocks as AI gains spread",
    "brief": "BlackRock's research arm said on December 14 that it again favors holding more US stocks than usual. It thinks the gains from artificial intelligence are spreading from the companies that build it to the companies that use it. Estimates of what the biggest cloud and tech companies will spend through 2030 have roughly tripled in a year to nearly $6 trillion, but few S&P 500 companies report a real benefit from AI so far.",
-   "relates": "Wednesday's market cuts against this view for now. The S&P 500 fell for a third straight session and all 11 of its company groups declined, Zacks reported, as the Fed's notes pointed to higher rates.",
+   "relates": "Thursday's market cuts against this view for now. The S&P 500 was down 1.3% around 12:30 PM, Yahoo Finance reported, after three straight losing sessions.",
    "story": "1230-yields",
    "url": "https://www.blackrock.com/corporate/insights/blackrock-investment-institute/global-weekly-commentary"
   },
@@ -177,7 +182,7 @@
    "date": "2026-12-07",
    "headline": "JP Morgan expects stocks to hold up in 2027",
    "brief": "JP Morgan's research team said in an outlook dated December 7 that it remains positive on stocks and other riskier investments for 2027, despite changing financial conditions. The bank targets 8,200 for the S&P 500 index in 2027 and, as of that date, expected the Federal Reserve to raise rates to 4.5% to 4.75% by March.",
-   "relates": "The Fed's notes support the bank's call on rates, since almost all officials expect more increases. The S&P 500 closed at 7,331 on Wednesday, Zacks reported, well below the bank's 2027 target.",
+   "relates": "The Fed's notes support the bank's call on rates, since almost all officials expect more increases. The S&P 500 was near 7,234 around 12:30 PM on Thursday, Yahoo Finance reported, well below the bank's 2027 target.",
    "story": "1230-yields",
    "url": "https://www.jpmorgan.com/insights/global-research/outlook/market-outlook"
   },
@@ -187,7 +192,7 @@
    "date": "2026-11-18",
    "headline": "Oil should get cheaper through 2027",
    "brief": "Goldman Sachs said on November 18 that it expects oil prices to ease in 2027. It sees Brent, a global benchmark, averaging $88 a barrel for the year and falling to $78 by early December. Its reason is that Gulf producers have found other routes around the blocked Strait of Hormuz, so supply should outgrow demand. A new escalation with Iran that badly damages oil sites would change that.",
-   "relates": "Thursday's jump cuts against this view for now. The BBC had Brent at $89.46 in the morning, just above Goldman's 2027 average, after reports that Trump is weighing new strikes on Iran.",
+   "relates": "Thursday's jump cuts against this view for now. Reuters had Brent at $89.96 late in the morning, above Goldman's 2027 average, after reports that Trump is weighing new strikes on Iran.",
    "story": "1229-hormuz",
    "url": "https://www.goldmansachs.com/insights/articles/oil-is-estimated-to-ease-in-2027-as-suppliers-adapt-to-hormuz-disruption"
   }
