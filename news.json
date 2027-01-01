@@ -2,24 +2,24 @@
  "schema": 1,
  "edition": {
   "date": "2027-01-01",
-  "generated_at": "2027-01-01T09:10:08-05:00"
+  "generated_at": "2027-01-01T12:36:03-05:00"
  },
  "stories": [
   {
    "id": "1229-hormuz",
    "kind": "World",
-   "score": 94,
+   "score": 91,
    "headline": "Trump says no Iran strike is imminent after oil jumps 7%",
-   "what_is_it": "President Donald Trump said on Thursday, December 31, that nothing was imminent against Iran and no decision had been made. Reuters had reported that his security officials met on Wednesday to discuss options for new strikes. Iran's foreign minister said the country is ready for war.",
+   "what_is_it": "President Donald Trump said on Thursday, December 31, that nothing was imminent against Iran and no decision had been made, after Reuters reported that his security officials had discussed new strikes. On Friday, January 1, Iranian naval forces said four tankers exploded after hitting mines around the Strait of Hormuz.",
    "what_it_means": "Brent crude, a global oil benchmark, rose 7.1% on Thursday to $90.33 a barrel.",
    "why_it_matters": "New fighting could disrupt Gulf oil shipments further, which may raise fuel costs and make inflation harder to bring down.",
    "full_report": [
-    "Trump spoke to reporters at Mar-a-Lago, his Florida home. He accused Iran of misbehaving and said he would not necessarily announce a strike in advance. US crude rose 5.9% to $80.87 a barrel. For 2026 as a whole, Brent gained about 48% and US crude about 41%, the biggest yearly rises for both since 2021.",
+    "Trump spoke to reporters at Mar-a-Lago, his Florida home. He accused Iran of misbehaving and said he would not necessarily announce a strike in advance. US crude rose 5.9% to $80.87 a barrel. For 2026 as a whole, Brent gained about 48% and US crude about 41%, the biggest yearly rises for both since 2021. Iran's foreign minister said the country is ready for war.",
     "The war began in February with US and Israeli strikes on Iran. A June ceasefire meant to reopen the Strait of Hormuz fell apart within weeks over its terms. Iran has kept attacking ships there, and its own ports are under blockade. The strait normally carries roughly a fifth of the world's oil supply.",
-    "Iran's military said on Thursday that nine tankers caught fire after hitting sea mines in the strait. Reuters could not verify that, and the US military has disputed similar claims before. Separately, Saudi authorities said they destroyed a missile that the Houthis, a Yemeni armed group, fired at Riyadh. Thin holiday trading probably made the oil move larger, said Ole Hansen of Saxo Bank.",
+    "Three of the four tankers were east of the strait and one was north of Oman's Ghanam Island, Iran's forces said. They had made a similar claim about nine tankers on Thursday. Reuters could not verify that one, and the US military has disputed similar claims before. Separately, Saudi authorities said they destroyed a missile that the Houthis, a Yemeni armed group, fired at Riyadh. Thin holiday trading probably made the oil move larger, said Ole Hansen of Saxo Bank.",
     "Tehran is due to host the foreign ministers of Turkey, Saudi Arabia, Qatar, Egypt and Pakistan on Sunday, January 3, for talks on regional security. Qatar's emir also spoke with Trump by phone on Thursday about calming the conflict. Democrats take control of both houses of Congress next week and have promised to limit the president's power to wage war."
    ],
-   "credit": "News from Reuters, on Yahoo, and from RFE/RL",
+   "credit": "News from Reuters, on Yahoo, and from RFE/RL and Al Jazeera",
    "links": [
     {
      "name": "Reuters, on Yahoo: Trump's comments",
@@ -32,6 +32,10 @@
     {
      "name": "RFE/RL: the talks in Tehran",
      "url": "https://www.rferl.org/a/trump-says-nothing-imminent-on-iran-as-regional-powers-prepare-to-meet/33931687.html"
+    },
+    {
+     "name": "Al Jazeera: live updates on Friday",
+     "url": "https://www.aljazeera.com/news/liveblog/2027/1/1/iran-war-live-tehran-warns-of-immediate-response-as-trump-mulls-strikes"
     }
    ],
    "tickers": [
@@ -40,14 +44,14 @@
     "Oil"
    ],
    "change": {
-    "at": "2027-01-01T09:10:08-05:00",
-    "text": "Trump said nothing was imminent against Iran, and Brent ended Thursday up 7.1% at $90.33 a barrel."
+    "at": "2027-01-01T12:36:03-05:00",
+    "text": "Iranian naval forces said on Friday that four tankers exploded after hitting mines around the Strait of Hormuz."
    }
   },
   {
    "id": "0101-canada-autos",
    "kind": "World",
-   "score": 71,
+   "score": 72,
    "headline": "Trump raises tariffs on Canadian cars and parts to 35%",
    "what_is_it": "President Donald Trump signed an order on Thursday, December 31, raising tariffs, or import taxes, on Canadian passenger vehicles and core auto parts. Canadian Prime Minister Mark Carney said the move was unjustified and that Canada would respond if it takes effect.",
    "what_it_means": "The rate goes from 25% to 35%, though vehicles that qualify under the North American trade deal pay only on their non-US content.",
@@ -78,93 +82,65 @@
    ]
   },
   {
-   "id": "1230-yields",
-   "kind": "Markets",
-   "score": 70,
-   "headline": "US stocks end 2026 with a fourth straight daily loss",
-   "what_is_it": "US stocks fell on Thursday, December 31, the final trading day of the year, as oil prices jumped on reports that the US is weighing new strikes on Iran. It was the fourth loss in a row.",
-   "what_it_means": "The S&P 500 closed down 0.9% at 7,265.61, leaving it up 6.1% for 2026.",
-   "why_it_matters": "Costlier oil could keep inflation high and push the Federal Reserve to raise interest rates further, which can weigh on stock prices and make loans more expensive.",
+   "id": "0101-chips",
+   "kind": "Companies",
+   "score": 71,
+   "headline": "US chip limits on China set to become law without Trump's signature",
+   "what_is_it": "A bill tightening US limits on sales of advanced chips and chipmaking equipment to China was set to become law on Friday, January 1, Reuters reported. Congress passed it in December, and President Donald Trump said he would neither sign nor block it.",
+   "what_it_means": "China has promised countermeasures, and US officials will have 150 days to seek agreement from allies before key equipment limits start.",
+   "why_it_matters": "Chip companies could lose sales in China, and retaliation could strain a trade truce that runs to July.",
    "full_report": [
-    "The Dow lost 0.88% to 49,520.78 and the Nasdaq Composite lost 0.96% to 24,493.17. For the year, the Nasdaq gained 5.3% and the Dow 3%. The S&P 500 fell in each of the last four months of 2026, the first time that has happened since 1941, NBC News reported.",
-    "Borrowing costs also rose. The yield on the 10-year US Treasury, a benchmark for mortgages and company loans, reached about 5.2%, its highest since mid-October. The Fed voted in December to lift its main rate by a quarter point, to a range of 4% to 4.25%. Notes from that meeting showed almost all officials think more increases will probably be needed.",
-    "Officials are not agreed on how far to go in 2027. The middle forecast is for two more quarter-point increases, but eight of the 19 officials expect three. Fed Governor Michelle Bowman said lower energy prices or a slower build-out of artificial intelligence could change her view. Wall Street expects stocks to rise in 2027, but analysts' targets vary widely.",
-    "US stock and bond markets are closed on Friday, January 1, for New Year's Day. The next Fed meeting is on January 26 and 27. Tension around Iran and Cuba, and the path of oil prices, are the main unknowns for now."
+    "The package joins three measures: the MATCH Act, the AI Overwatch Act and the Chip Security Act. Companies would have to track advanced chips sent abroad, to stop smuggling. Lawmakers would get at least 15 days' notice before some advanced AI chip exports are approved. Reports differ slightly on timing: Bloomberg gave January 2 as the date it becomes law.",
+    "Older US rules already kept China from buying the most advanced chips and machines directly. The new ones reach further, to suppliers in allied countries. ASML of the Netherlands might have to stop selling or servicing some older machines in China, AP reported. Reuters said AMD and Broadcom could also see lower sales. Tokyo Electron makes more than a third of its sales in China.",
+    "How hard the law will bite is unclear. Some parts could take up to a year to apply, and officials can waive certain requirements. Trump has said the bill does serious damage to relations with Beijing. The Netherlands and Japan have both raised objections. Congress, though, passed it by large margins.",
+    "Beijing has not said what it will do. Reuters reported that China was considering wide new limits on exports of rare earths, metals used in products from phones to aircraft, and possibly a full ban. Wu Xinbo, who advises China's Foreign Ministry, expects an early warning first and stronger steps only if Washington enforces the law. The trade truce was recently extended to July 10."
    ],
-   "credit": "News from Yahoo Finance, NBC News and the Federal Reserve",
+   "credit": "News from Reuters and Bloomberg, on Yahoo Finance, and from AP, on ABC News",
    "links": [
     {
-     "name": "Yahoo Finance: Thursday's close",
-     "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-31-dow-sp-500-nasdaq-final-trading-day-123612599.html"
+     "name": "Reuters, on Yahoo Finance: the law",
+     "url": "https://finance.yahoo.com/news/us-chip-curbs-china-set-143115081.html"
     },
     {
-     "name": "NBC News, on AOL: the year in markets",
-     "url": "https://www.aol.com/articles/trump-shocks-markets-copper-tariffs-130058000.html"
+     "name": "AP, on ABC News: what it could change",
+     "url": "https://abcnews.com/International/wireStory/new-us-chip-export-curbs-impact-china-world-139205989"
     },
     {
-     "name": "Federal Reserve: notes from the December meeting",
-     "url": "https://www.federalreserve.gov/monetarypolicy/fomcminutes20261209.htm"
+     "name": "Bloomberg, on Yahoo Finance: China's options",
+     "url": "https://finance.yahoo.com/technology/ai/articles/china-set-start-measured-retaliation-120000855.html"
     }
    ],
    "tickers": [
+    "NVDA",
+    "AMD",
+    "AVGO",
+    "ASML"
+   ]
+  }
+ ],
+ "others": [
+  {
+   "kind": "Markets",
+   "headline": "S&P 500 falls 0.9% on the last trading day of 2026 but ends the year up 6.1%",
+   "source": "Yahoo Finance",
+   "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-31-dow-sp-500-nasdaq-final-trading-day-123612599.html",
+   "tickers": [
     "US stocks",
     "US bonds"
-   ],
-   "change": {
-    "at": "2027-01-01T09:10:08-05:00",
-    "text": "The S&P 500 closed Thursday down 0.9% at 7,265.61, ending 2026 with a 6.1% gain."
-   }
+   ]
   },
   {
-   "id": "1231-copper",
    "kind": "Markets",
-   "score": 70,
-   "headline": "Trump puts 15% tariff on refined copper, and prices jump",
-   "what_is_it": "President Donald Trump signed an order late on Wednesday, December 30, placing a 15% tariff, or import tax, on refined copper. It starts on Friday, January 1, and the rate doubles a year later.",
-   "what_it_means": "US copper prices ended Thursday up about 10%, their largest one-day gain since July 2025, and shares of the miner Freeport-McMoRan rose about 12%.",
-   "why_it_matters": "US miners and refiners could benefit, but American makers of cars and electrical equipment may have to pay more for the metal.",
-   "full_report": [
-    "The order also covers copper alloys. US copper had risen as much as 18% overnight before giving back part of the gain. In London, copper jumped as much as 9% but had lost most of that by Thursday morning. In Shanghai, the price rose by the 9% daily limit. Before the news, US copper had been heading for its first losing year since 2022.",
-    "The White House wants to rely less on foreign supply and expand refining at home. The US imports roughly half the copper it uses each year and has only two working smelters, plants that turn ore into metal. Chile provides 46% of its refined copper imports. Trump opened a national security investigation into copper imports in February 2025.",
-    "Some facts could limit the rally. Traders spent nearly two years shipping copper to the US ahead of a possible tariff, and the country now holds about a year's worth of refined metal, according to CRU analyst Craig Lang. The International Copper Study Group expects the world's surplus to grow in 2027. Supplies in China and elsewhere are tight, however, and Reuters reported that the tariff is expected to deepen shortages there.",
-    "Lang expects Chile and other suppliers to ask for exemptions. Rates can be paused or changed for countries that reach a trade agreement with the US by January 1, 2028. The Commerce Department also plans to propose adding more copper products, which it has not named yet."
-   ],
-   "credit": "News from Reuters, NBC News, 24/7 Wall St. and Yahoo Finance",
-   "links": [
-    {
-     "name": "Reuters, on Yahoo Finance: the tariff",
-     "url": "https://finance.yahoo.com/economy/policy/articles/trump-signs-proclamation-imposing-15-025544416.html"
-    },
-    {
-     "name": "NBC News, on AOL: Thursday's close",
-     "url": "https://www.aol.com/articles/trump-shocks-markets-copper-tariffs-130058000.html"
-    },
-    {
-     "name": "Reuters, on Yahoo Finance: Thursday's markets",
-     "url": "https://finance.yahoo.com/markets/articles/stocks-dip-dollar-stands-tall-031513327.html"
-    },
-    {
-     "name": "24/7 Wall St., on Yahoo Finance: copper prices",
-     "url": "https://finance.yahoo.com/markets/commodities/articles/trump-tariff-flipped-copper-whole-123728989.html"
-    },
-    {
-     "name": "Yahoo Finance: Thursday's live updates",
-     "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-31-dow-sp-500-nasdaq-final-trading-day-123612599.html"
-    }
-   ],
+   "headline": "New 15% US tariff on refined copper starts on Friday, January 1",
+   "source": "Reuters, on Yahoo Finance",
+   "url": "https://finance.yahoo.com/economy/policy/articles/trump-signs-proclamation-imposing-15-025544416.html",
    "tickers": [
     "FCX",
     "SCCO",
     "RIO",
     "Copper"
-   ],
-   "change": {
-    "at": "2027-01-01T09:10:08-05:00",
-    "text": "US copper ended Thursday up about 10%, its largest one-day gain since July 2025."
-   }
-  }
- ],
- "others": [
+   ]
+  },
   {
    "kind": "World",
    "headline": "Ukraine says Russia killed six civilians during New Year truce, as Moscow alleges Ukrainian violations",
@@ -173,17 +149,17 @@
    "tickers": []
   },
   {
+   "kind": "World",
+   "headline": "Israeli attacks kill at least 17 people in Gaza at the start of the new year",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2027/1/1/israeli-attacks-in-gaza-kill-13-including-two-children",
+   "tickers": []
+  },
+  {
    "kind": "Companies",
    "headline": "China promises countermeasures after US bans sales of Chinese cars",
    "source": "AFP, on Yahoo News",
    "url": "https://www.yahoo.com/news/us/articles/beijing-vows-countermeasures-us-bans-054226144.html",
-   "tickers": []
-  },
-  {
-   "kind": "World",
-   "headline": "Trump orders enforcement of a 1954 anti-communist law against people tied to Cuba's government",
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/news/2027/1/1/why-is-trump-invoking-a-cold-war-era-anti-communist-law-after-cuba-attack",
    "tickers": []
   }
  ],
@@ -195,7 +171,7 @@
    "headline": "Back to favoring US stocks as AI gains spread",
    "brief": "BlackRock's research arm said on December 14 that it again favors holding more US stocks than usual. It thinks the gains from artificial intelligence are spreading from the companies that build it to the companies that use it. Estimates of what the biggest cloud and tech companies will spend through 2030 have roughly tripled in a year to nearly $6 trillion, but few S&P 500 companies report a real benefit from AI so far.",
    "relates": "The year's last session cut against this view for now. The S&P 500 closed down 0.9% on Thursday, Yahoo Finance reported, its fourth loss in a row.",
-   "story": "1230-yields",
+   "story": "",
    "url": "https://www.blackrock.com/corporate/insights/blackrock-investment-institute/global-weekly-commentary"
   },
   {
@@ -205,7 +181,7 @@
    "headline": "JP Morgan expects stocks to hold up in 2027",
    "brief": "JP Morgan's research team said in an outlook dated December 7 that it remains positive on stocks and other riskier investments for 2027, despite changing financial conditions. The bank targets 8,200 for the S&P 500 index in 2027 and, as of that date, expected the Federal Reserve to raise rates to 4.5% to 4.75% by March.",
    "relates": "The Fed's notes support the bank's call on rates, since almost all officials expect more increases. The S&P 500 ended 2026 at 7,265.61, Yahoo Finance reported, well below the bank's 2027 target.",
-   "story": "1230-yields",
+   "story": "",
    "url": "https://www.jpmorgan.com/insights/global-research/outlook/market-outlook"
   },
   {
@@ -234,11 +210,12 @@
       "source": "https://www.nyse.com/markets/hours-calendars"
      },
      {
-      "title": "China chip limits become law",
+      "title": "China chip limits due to become law",
       "time": "All day.",
-      "line": "New US limits on advanced chip sales to China take effect. How does Beijing respond?",
+      "line": "New US limits on advanced chip sales to China are due. How does Beijing respond?",
       "iso": "2027-01-01",
-      "source": "https://abcnews.com/International/wireStory/new-us-chip-export-curbs-impact-china-world-139205989"
+      "source": "https://finance.yahoo.com/news/us-chip-curbs-china-set-143115081.html",
+      "story": "0101-chips"
      },
      {
       "title": "New Year truce in Ukraine ends",
